@@ -105,7 +105,7 @@ scrivono ancora nel riquadro Amministrazione;</li>
 </tr>
 <tr>
 <td>Codice fiscale</td>
-<td>Viene controllato (formato e carattere finale).</td>
+<td>Viene controllato (formato e carattere finale). Accetta anche un <strong>codice STP o ENI</strong> per i pazienti stranieri senza codice fiscale (vedi sotto).</td>
 </tr>
 <tr>
 <td>Data di nascita, Sesso, Indirizzo</td>
@@ -134,6 +134,12 @@ valori, e salvando sostituisci quelli dell&#39;altra postazione. Con <strong>Usa
 suoi.</p>
 <p>I numeri di telefono si
 possono scrivere come vuoi (per esempio «333 123 4567»): Enident li salva con il prefisso +39.</p>
+<h3 id="pazienti-stranieri-senza-codice-fiscale-stpeni">Pazienti stranieri senza codice fiscale (STP/ENI)</h3>
+<p>Un paziente extracomunitario senza codice fiscale ha un codice <strong>STP</strong> (Straniero Temporaneamente
+Presente), e un cittadino UE senza tessera sanitaria un codice <strong>ENI</strong> (Europeo Non Iscritto). Scrivi
+quel codice nel campo <strong>Codice fiscale</strong>: Enident lo riconosce (STP o ENI seguiti da 13 cifre), lo
+accetta e mostra accanto l&#39;etichetta «Codice STP» o «Codice ENI». Per questi codici Enident non prova
+a ricalcolare né a leggere data e luogo di nascita, e non li segnala come «non validi».</p>
 <h3 id="whatsapp-sui-numeri">WhatsApp sui numeri</h3>
 <p>Ogni numero salvato ha uno stato WhatsApp, accanto al numero: <strong>Non lo so</strong> (all&#39;inizio, senza
 icona), <strong>Funzionante</strong> (icona di WhatsApp verde) o <strong>Non funzionante</strong> (icona rossa). Passandoci
@@ -309,7 +315,7 @@ stanze, messaggi, relazioni e richieste online in formato CSV (si apre con Excel
 48 ore.</p>
 <hr>
 <p><a href="02-agenda.html">← Agenda</a> · <a href="index.html">Indice</a> · <a href="04-in-sospeso.html">In sospeso →</a></p>
-<p class="versione">Guida aggiornata alla versione 2.0.22 di Enident.</p>
+<p class="versione">Guida aggiornata alla versione 2.0.23 di Enident.</p>
 </main>
 <footer>
   <span>© <span id="anno"></span> Francesco Paolo Enia</span>
