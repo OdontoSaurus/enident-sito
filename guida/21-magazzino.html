@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>21. Magazzino – Guida di Enident</title>
+<meta name="description" content="Guida di Enident, l'agenda per studi dentistici: 21. Magazzino.">
+<link rel="icon" type="image/svg+xml" href="/icona.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/stile.css">
+<style>
+main{max-width:52rem}
+.brand{max-width:52rem;display:flex;gap:.6rem;align-items:baseline}
+.brand .sez{font-weight:500;color:var(--ink)}
+footer{max-width:52rem}
+main img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:.5rem;box-shadow:0 1px 3px rgba(34,27,22,.08)}
+main p img{vertical-align:top;margin:0 .4rem .4rem 0}
+a.img{display:inline-block}
+main a{overflow-wrap:anywhere}
+code{background:#FFF4EC;border-radius:.25rem;padding:.05rem .3rem;font-size:.9em}
+pre{background:#FFF4EC;border-radius:.5rem;padding:.8rem 1rem;overflow-x:auto;white-space:pre-wrap}
+pre code{padding:0;background:none}
+blockquote{background:#FFF4EC;border-left:4px solid var(--brand);padding:.6rem 1rem;margin:1rem 0;border-radius:0 .5rem .5rem 0}
+blockquote p{margin:.3rem 0}
+.tabella{overflow-x:auto}
+h3{font-size:1.08rem;margin:1.6rem 0 .4rem}
+h4{font-size:1rem;margin:1.3rem 0 .3rem}
+hr{border:0;border-top:1px solid var(--line);margin:2.5rem 0 1rem}
+.versione{color:var(--ink-soft);font-size:.9rem}
+</style>
+</head>
+<body>
+<header><div class="brand"><a href="/">Enident</a><a class="sez" href="./">Guida</a></div></header>
+<main>
+<!-- flag: magazzino -->
+<h1 id="21-magazzino">21. Magazzino</h1>
+<p>Il magazzino tiene in ordine i materiali d&#39;uso dello studio: cosa c&#39;è, quanto ne resta, quando
+scade, da chi si ricompra e a che prezzo. L&#39;anagrafica si prepara qui, dal computer; il carico e lo
+scarico di tutti i giorni si fanno dall&#39;app <strong>Enident Magazzino</strong>, pensata per il telefono con la
+fotocamera che legge i codici a barre. Prepara anche gli ordini ai fornitori e segue la merce fino all&#39;arrivo.</p>
+<blockquote>
+<p>Il magazzino si vede solo se è stato attivato per il tuo studio.</p>
+</blockquote>
+<h2 id="come-è-organizzato">Come è organizzato</h2>
+<p>Un materiale si descrive su tre livelli, dal generico al concreto:</p>
+<ol>
+<li><strong>Materiale d&#39;uso</strong> — cosa serve, in generale: «Guanti in nitrile», «Aghi». Qui scegli come si
+conta (pezzi, ml, scatole…), la scorta minima sotto la quale vuoi essere avvisato e la categoria;
+puoi aggiungere delle note.</li>
+<li><strong>Variante</strong> — il prodotto preciso, con la marca e la confezione: «Guanti nitrile Acme, scatola
+da 100». Qui metti il <strong>codice a barre (EAN)</strong>, i pezzi per confezione e l&#39;unità con cui carichi
+(per esempio «scatola»).</li>
+<li><strong>Offerta del fornitore</strong> — quanto costa quella variante da un certo fornitore: il codice
+articolo, il prezzo, lo sconto e i giorni di consegna. Puoi avere più offerte della stessa
+variante da fornitori diversi e confrontarle.</li>
+</ol>
+<p>La <strong>giacenza</strong> non si scrive sul materiale: vive nei <strong>lotti</strong>. Ogni lotto ha la quantità in
+pezzi, il numero di lotto e la scadenza; la giacenza del materiale è la somma dei suoi lotti, e si
+aggiorna da sola.</p>
+<h2 id="cosa-puoi-fare-adesso">Cosa puoi fare adesso</h2>
+<ul>
+<li>Creare e modificare <strong>categorie</strong>, <strong>fornitori</strong>, <strong>materiali</strong>, <strong>varianti</strong>, <strong>offerte</strong> e
+<strong>lotti</strong>.</li>
+<li>Vedere la <strong>scheda di un materiale</strong> con tutte le sue varianti, i lotti (con la scadenza) e le
+offerte dei fornitori, la <strong>giacenza totale</strong> e il <strong>consumo medio mensile</strong>.</li>
+<li><strong>Cercare</strong> un materiale per nome o per categoria.</li>
+<li>Ritrovare una variante dal suo <strong>codice a barre</strong>.</li>
+</ul>
+<h2 id="carico-scarico-e-rettifiche">Carico, scarico e rettifiche</h2>
+<p>La giacenza cambia <strong>solo</strong> con un movimento, così resta sempre tracciata.</p>
+<ul>
+<li><strong>Scarico</strong>: togli il materiale che usi. Se non scegli il lotto, il magazzino prende per primo
+quello che <strong>scade prima</strong> (poi quelli senza scadenza), e se un lotto non basta divide lo scarico
+su più lotti. Puoi scaricare a pezzi o a confezioni. Se la giacenza non basta te lo dice e non
+tocca niente; un lotto scaduto si può scaricare, ma viene segnalato.</li>
+<li><strong>Carico</strong>: ricevi il materiale. Indichi la quantità, il lotto e la scadenza (il magazzino
+ritrova il lotto giusto o lo crea). Se indichi <strong>fornitore e prezzo</strong>, aggiorna anche il prezzo
+di quel fornitore per quella variante.</li>
+<li><strong>Rettifica</strong>: quando il conteggio fisico non torna, porti la giacenza di un lotto al numero
+giusto, con un motivo.</li>
+<li><strong>Annullare un movimento</strong>: crea uno «storno» che lo riporta indietro. Puoi annullare un tuo
+movimento entro 24 ore; chi gestisce l&#39;anagrafica può sempre.</li>
+</ul>
+<h2 id="avvisi">Avvisi</h2>
+<ul>
+<li><strong>Sotto scorta</strong>: i materiali scesi sotto la scorta minima, con quanto manca.</li>
+<li><strong>Scadenze</strong>: i lotti scaduti o in scadenza, dal più vicino.</li>
+<li>Una <strong>schermata iniziale</strong> riassume materiali, sotto scorta, in scadenza e scaduti, con gli
+ultimi movimenti.</li>
+</ul>
+<h2 id="chi-può-usarlo">Chi può usarlo</h2>
+<p>Oltre al titolare e agli amministratori, c&#39;è un ruolo apposta, <strong>Responsabile del magazzino</strong>, per
+un collaboratore che si occupa solo di questo. I permessi sono separati: vedere, scaricare,
+caricare, vedere i <strong>costi</strong> (i prezzi delle offerte), gestire gli ordini e modificare
+l&#39;anagrafica. Così, per esempio, puoi dare a qualcuno di scaricare il materiale senza fargli vedere
+i prezzi. I permessi si regolano, come per gli altri membri, dalle impostazioni dello studio.</p>
+<h2 id="il-magazzino-dal-computer">Il magazzino dal computer</h2>
+<p>Oltre all&#39;app del telefono, il magazzino ha una pagina completa nell&#39;app sul computer: nel menu a
+sinistra, <strong>Magazzino</strong>. È pensata per chi tiene l&#39;anagrafica in ordine e controlla scorte e costi.
+In alto a destra ci sono comunque <strong>Scarica</strong> e <strong>Carica</strong>, con le stesse regole del telefono (il
+campo del codice accetta anche un lettore di codici a barre collegato al computer, che scrive e manda
+Invio). La pagina ha sette schede:</p>
+<ul>
+<li><strong>Catalogo</strong>: l&#39;elenco dei materiali con ricerca, filtri (categoria, fornitore, «Solo sotto
+scorta», «In scadenza», «Senza codice a barre») e le colonne giacenza, scorta, consumo medio,
+marche, fornitori e stato; con il permesso dei costi anche il <strong>valore</strong> della giacenza. Si ordina
+cliccando l&#39;intestazione di una colonna, si crea un materiale con <strong>Nuovo materiale</strong> e si scarica
+tutto con <strong>Esporta CSV</strong>. Quando apri un materiale e torni indietro, il catalogo si ritrova
+<strong>com&#39;era</strong> — ricerca, filtri, ordinamento, le righe già caricate e il punto in cui eri arrivato con
+lo scorrimento —; lo stesso vale per le schede Scorte e Movimenti e per l&#39;elenco Materiali dell&#39;app
+del telefono. (Cambiando studio si riparte da capo.)</li>
+<li><strong>Scheda di un materiale</strong> (clic su una riga): se il materiale ha delle <strong>note</strong>, sono in alto, a
+scomparsa (un clic su «mostra tutto» le apre); poi i dati con le etichette — categoria,
+<strong>«Si conta in: …»</strong> (l&#39;unità scelta, per esempio pezzi, ml o scatole), reparto (se c&#39;è), <strong>IVA</strong> e
+l&#39;<strong>ultimo acquisto</strong> (data, fornitore, quantità e, se puoi vedere i costi, il prezzo con l&#39;IVA) —, poi
+i riquadri <strong>Giacenza totale</strong> e <strong>Scorta minima</strong>: per un materiale che si conta in un contenitore
+sono scritti con quel contenitore («5 scatole da 50») e i pezzi sotto in piccolo («= 250 pezzi»). Poi le <strong>marche</strong> con i codici a
+barre, i <strong>lotti</strong> (giacenza e scadenza, con i colori) e i <strong>fornitori</strong> (con il più conveniente in
+evidenza), e un&#39;unica lista <strong>Movimenti</strong> dal più recente: i carichi e gli scarichi fatti in Enident
+insieme a quelli ripresi dal vecchio gestionale (segnati «vecchio gestionale»), con data, fornitore,
+documento, quantità e — se puoi vedere i costi — il costo con e senza IVA; gli scarichi del vecchio
+gestionale mostrano anche chi ha prelevato. I carichi e gli scarichi del vecchio gestionale contano
+nella giacenza come gli altri movimenti (non si possono annullare); dove quello che risulta dai
+movimenti non torna con la giacenza del vecchio gestionale compare una riga <strong>«Rettifica dal vecchio
+gestionale»</strong> che pareggia. Così la giacenza che vedi è sempre la somma dei movimenti elencati. La
+lista dei movimenti si può <strong>filtrare</strong> per tipo (carichi, scarichi, rettifiche) e per periodo
+(«Ultimo mese», «Ultimi 12 mesi» o date a scelta); con un filtro attivo, sopra la lista compaiono il
+<strong>totale dei carichi e degli scarichi</strong> del periodo (in pezzi). Il
+«Valore della giacenza» in alto è sempre <strong>senza IVA</strong>. L&#39;IVA, le <strong>note</strong> e il <strong>«Si conta in»</strong> del
+materiale si impostano in <strong>Modifica</strong> o in <strong>Nuovo materiale</strong>, e al carico ti fa vedere subito il
+prezzo con l&#39;IVA. Con il permesso dell&#39;anagrafica puoi modificare il materiale e le marche,
+aggiungere lotti e fornitori, <strong>correggere la giacenza</strong>, e sistemare i doppioni dell&#39;import:
+<strong>Sposta una marca</strong> in un altro materiale, oppure <strong>Unisci con un altro materiale</strong> (così «Guanti S
+Reflexx» e «Guanti S Sensicare» diventano due marche di «Guanti nitrile S»). Se uno dei due materiali
+aveva la quantità <strong>in confezioni</strong> (per esempio importato dal vecchio gestionale come «conf. da 20»),
+prima di unire la finestra chiede in quanti <strong>pezzi</strong> convertire la confezione, così la giacenza resta
+giusta e tutto finisce in pezzi. Scegliendo il materiale da unire non compare il materiale stesso, e
+prima di confermare un testo ti dice quale materiale resta e quale sparisce.</li>
+<li><strong>Si conta in</strong>: in <strong>Modifica</strong> (o in <strong>Nuovo materiale</strong>) scegli da un solo menù come si conta il
+materiale: un&#39;<strong>unità sfusa</strong> (pezzi, ml, litri, grammi, kg — la quantità si scrive così com&#39;è) oppure
+un <strong>contenitore</strong> (confezioni, scatole, bottiglie, flaconi, siringhe, rotoli, taniche, buste,
+barattoli, kit, paia, risme, sacchi). La parola scelta compare ovunque accanto alle quantità —
+catalogo, scheda, scarico, carico, movimenti, scorte, ordini, inventario, etichette e app del
+magazzino. Per un contenitore la giacenza e le quantità si leggono e si scrivono in quel contenitore
+della marca, con l&#39;eventuale resto in pezzi («2 scatole da 50 e 30 pezzi»); la <strong>scorta minima e
+obiettivo</strong> si scrivono «N scatole da M pezzi» (sotto il campo trovi «= … pezzi») e il confronto
+«sotto scorta» resta sempre in pezzi. Allo scarico e al carico la quantità parte dal contenitore, ma
+puoi passare ai pezzi per la confezione aperta.</li>
+<li><strong>Movimenti</strong>: tutti i carichi, scarichi e correzioni, con i filtri e l&#39;esportazione; i movimenti
+recenti si possono annullare. I movimenti vecchi importati senza una data si mostrano «senza data» e
+restano in fondo.</li>
+<li><strong>Scorte</strong>: cosa è sotto scorta e cosa scade (entro 30, 60 o 90 giorni).</li>
+<li><strong>Fornitori</strong> e <strong>Categorie</strong>: gli elenchi con nuovo, modifica, elimina; due categorie si possono
+<strong>unire</strong>. Aprendo un fornitore vedi la sua scheda con partita IVA, indirizzo, i <strong>telefoni</strong> (uno
+per riga, con una nota come «amministrazione» o «agente»; telefono ed email si possono toccare per
+chiamare o scrivere), codice cliente, banca e conto, note. Con <strong>Modifica</strong> cambi questi dati e, nei
+telefoni, aggiungi o togli numeri scegliendo quello <strong>principale</strong>. Un fornitore che non usi più lo
+puoi <strong>disattivare</strong> (dalla sua scheda): non comparirà più nelle proposte d&#39;ordine e non lo potrai
+scegliere per un carico, un&#39;offerta o come fornitore preferito, ma resta in tutto lo storico e gli
+ordini già aperti verso di lui restano gestibili; le sue offerte restano visibili, segnate «fornitore
+non attivo». Di serie l&#39;elenco nasconde i fornitori non attivi: «Mostra anche i non attivi» li fa
+vedere. Puoi <strong>riattivarlo</strong> in ogni momento.</li>
+</ul>
+<p>I prezzi e i valori si vedono solo con il permesso <strong>Vede costi e prezzi</strong>; ogni funzione compare
+solo se hai il permesso giusto.</p>
+<h2 id="lapp-enident-magazzino">L&#39;app «Enident Magazzino»</h2>
+<p>Il magazzino ha un&#39;<strong>app a sé</strong>, pensata per il telefono o il tablet, separata da Enident ma con lo
+stesso account. Per usarla:</p>
+<ol>
+<li>Apri l&#39;app (il titolare ti dà l&#39;indirizzo) e accedi con la tua <strong>email e password</strong> di Enident;
+se hai l&#39;autenticazione a due fattori, inserisci il codice.</li>
+<li>Scegli lo <strong>studio</strong> (se ne hai uno solo, entri subito).</li>
+<li>In basso trovi <strong>Home</strong> (i numeri del magazzino e gli ultimi movimenti), <strong>Materiali</strong> (ricerca,
+categorie, «solo sotto scorta»), <strong>Scorte</strong> (sotto scorta e scadenze) e <strong>Altro</strong> (account,
+studio, i tuoi permessi, Esci).</li>
+</ol>
+<p>Per vedere il magazzino ti serve il permesso <strong>Vede materiali e giacenze</strong>; i prezzi solo con
+<strong>Vede costi e prezzi</strong>, lo scarico con <strong>Scarico</strong>, il carico con <strong>Carico</strong>, le correzioni e le
+modifiche con <strong>Modifica l&#39;anagrafica del magazzino</strong>. Se l&#39;app dice che non hai l&#39;accesso, chiedi
+al titolare di abilitarti.</p>
+<h2 id="scaricare-il-materiale-dal-telefono">Scaricare il materiale dal telefono</h2>
+<p>Lo scarico toglie dal magazzino quello che usi in studio. Dalla <strong>Home</strong> premi <strong>Scarico</strong> (o, dalla
+scheda di un materiale, <strong>Scarica</strong>).</p>
+<ol>
+<li><strong>Leggi i codici a barre.</strong> Premi <strong>Inquadra un codice</strong> e inquadra il codice sulla confezione:
+a ogni lettura si aggiunge una riga (lo stesso codice letto due volte diventa «due»). Senza
+fotocamera usa <strong>Scrivi un codice</strong> (va bene anche un lettore collegato) o <strong>Cerca il materiale</strong>.</li>
+<li><strong>Controlla le righe.</strong> Per ogni materiale scegli la <strong>quantità</strong> con − e +, e se è in <strong>pezzi</strong>
+o in <strong>confezioni</strong>. Vedi la giacenza prima e dopo e il <strong>lotto</strong> che verrà usato (il primo a
+scadere); con <strong>Scegli un altro lotto</strong> ne prendi un altro. Con <strong>Togli</strong> elimini una riga.</li>
+<li><strong>Conferma.</strong> Premi <strong>Conferma scarico</strong>: parte tutto insieme. Se un materiale sta finendo sotto
+scorta te lo dice, e per mezzo minuto puoi <strong>Annullare</strong> lo scarico appena fatto.</li>
+</ol>
+<p>Se leggi un codice che non è in magazzino l&#39;app lo dice: con il permesso giusto puoi <strong>associarlo</strong>
+a un materiale (così la volta dopo si riconosce), altrimenti cerchi il materiale e avvisi il titolare.</p>
+<blockquote>
+<p>La sessione di scarico resta sul telefono anche se chiudi l&#39;app o manca la rete: quando torna la
+linea, confermi.</p>
+</blockquote>
+<h2 id="caricare-il-materiale-dal-telefono">Caricare il materiale dal telefono</h2>
+<p>Il carico aggiunge quello che arriva dal fornitore. Dalla <strong>Home</strong> premi <strong>Carico</strong> (o <strong>Carica</strong>
+dalla scheda).</p>
+<ol>
+<li>Scegli la <strong>variante</strong> leggendo il codice o cercando il materiale.</li>
+<li>Indica la <strong>quantità</strong> (pezzi o confezioni) e, se vuoi, <strong>lotto</strong> e <strong>scadenza</strong>.</li>
+<li>Scegli il <strong>fornitore</strong>; con il permesso dei costi puoi scrivere il <strong>prezzo</strong> (se è cambiato,
+l&#39;app te lo dice) e il codice articolo. Premi <strong>Registra carico</strong>.</li>
+<li>Con <strong>Carica un altro</strong> continui con lo stesso fornitore.</li>
+</ol>
+<h2 id="correggere-e-sistemare">Correggere e sistemare</h2>
+<ul>
+<li><strong>Correggi la giacenza:</strong> dalla scheda del materiale, su un lotto, premi <strong>Correggi la giacenza</strong>,
+scrivi la quantità giusta e il motivo (serve il permesso dell&#39;anagrafica).</li>
+<li><strong>Movimenti:</strong> da <strong>Vedi i movimenti</strong> (o dalla Home) scorri carichi, scarichi e correzioni, con i
+filtri per tipo e periodo; i tuoi movimenti recenti si possono <strong>annullare</strong>.</li>
+</ul>
+<h2 id="carico-da-fattura">Carico da fattura</h2>
+<p>Quando arriva la merce con la sua fattura, non serve battere le righe a mano: Enident legge la
+fattura elettronica e prepara il carico.</p>
+<p><strong>Dall&#39;app Enident Magazzino (telefono):</strong></p>
+<ol>
+<li>In <strong>Home</strong> premi <strong>Carico da fattura</strong> (o la voce <strong>Fatture</strong> in basso).</li>
+<li>Scegli come partire: <strong>Scegli il file XML</strong> della fattura elettronica, <strong>Fotografa la fattura</strong>
+cartacea (se il tuo studio ha attivato la lettura dalla foto) oppure <strong>Scrivi a mano</strong>.</li>
+<li>Enident apre la fattura in <strong>bozza</strong> con il fornitore e le righe. Ogni riga ha un colore:<ul>
+<li><strong>verde</strong> (agganciata): Enident ha riconosciuto il materiale, perché l&#39;avevi già comprato da
+quel fornitore o perché il codice a barre coincide;</li>
+<li><strong>ambra</strong> (da abbinare): tocca a te dire qual è il materiale. Premi <strong>Leggi il codice</strong> per
+inquadrare il codice a barre, <strong>Cerca</strong> per trovarlo per nome, oppure segui una delle
+<strong>proposte</strong>; se non ti interessa, <strong>Ignora</strong> la riga.</li>
+</ul>
+</li>
+<li>Per ogni riga agganciata controlla la quantità e se è in <strong>pezzi</strong> o in <strong>confezioni</strong>, e il lotto
+con la scadenza se la fattura li riporta.</li>
+<li>Quando non restano righe ambra, premi <strong>Conferma carico</strong>. Enident carica i materiali e ti mostra
+quanti ne ha caricati e gli eventuali <strong>aumenti di prezzo</strong> rispetto all&#39;ultima volta (quelli
+grossi, oltre il 5%, in rosso).</li>
+</ol>
+<p>La prima volta che abbini una riga a mano, Enident <strong>impara</strong>: la volta dopo quella stessa riga di
+quel fornitore si aggancia da sola.</p>
+<p><strong>Dal computer:</strong> nella pagina Magazzino apri la scheda <strong>Fatture dei fornitori</strong>. Da lì vedi tutte
+le fatture (con il filtro per stato), premi <strong>Carica fatture XML</strong> per caricarne anche più d&#39;una in
+un colpo (puoi trascinarle nell&#39;area tratteggiata), apri una bozza per verificarla e confermarla, e
+vedi gli aumenti di prezzo. Una fattura confermata per sbaglio si può <strong>annullare</strong>: il carico si
+storna se la merce non è ancora stata usata. Nella scheda di un materiale, se puoi vedere i costi,
+trovi lo <strong>storico dei prezzi</strong> di ogni marca, fornitore per fornitore.</p>
+<h2 id="ordini-ai-fornitori">Ordini ai fornitori</h2>
+<p>Quando le scorte calano, Enident ti dice cosa ordinare e da chi, prepara l&#39;ordine e, quando la merce
+arriva, la carica in magazzino.</p>
+<p><strong>Preparare l&#39;ordine:</strong></p>
+<ol>
+<li>Dal computer, nella pagina Magazzino, apri la scheda <strong>Ordini</strong> e premi <strong>Prepara gli ordini</strong> (oppure,
+dall&#39;app Enident Magazzino, in <strong>Scorte → Sotto scorta</strong>, lo stesso pulsante).</li>
+<li>Enident mostra la <strong>proposta</strong> raggruppata per fornitore: per ogni materiale sotto scorta propone la
+marca, il fornitore più conveniente (con le alternative) e quante confezioni servono per tornare alla
+scorta obiettivo, tenendo conto di ciò che hai già ordinato.</li>
+<li>Nel riquadro di un fornitore lascia spuntati i materiali che vuoi ordinargli (di serie ci sono tutti),
+correggi le quantità con − e + e premi <strong>Crea l&#39;ordine</strong>. Si apre la pagina dell&#39;ordine con quel
+fornitore e solo quei materiali; gli altri fornitori restano nella proposta per dopo.</li>
+</ol>
+<p><strong>La pagina dell&#39;ordine:</strong></p>
+<ul>
+<li><strong>Aggiungi materiale</strong> (cerchi nel catalogo del magazzino dell&#39;ordine), <strong>Togli</strong> una riga, cambia la
+quantità: con <strong>Quantità in</strong> scegli se scriverla in confezioni o in pezzi (i pezzi diventano le
+confezioni che li contengono). Con il permesso dei costi cambi anche il <strong>prezzo</strong> e vedi il <strong>totale
+indicativo</strong>.</li>
+<li><strong>Salva come bozza</strong>: le modifiche sono già salvate; la bozza la ritrovi negli ordini e la riapri
+quando vuoi.</li>
+<li><strong>Invia al fornitore</strong>: vedi il testo dell&#39;ordine <strong>senza prezzi né totale</strong> (i prezzi servono solo
+allo studio), puoi aprire l&#39;email già pronta, copiare il testo o scaricare il PDF per il fornitore
+(anche lui senza prezzi); poi <strong>Segna come inviato</strong> e indica come l&#39;hai inviato. Da quel momento
+l&#39;ordine ha un numero e le sue righe risultano «in ordine».</li>
+</ul>
+<p><strong>Cambiare un ordine già inviato</strong> (un materiale che il fornitore non vende più, una quantità
+cambiata): dalla stessa pagina aggiungi, togli o cambi le righe. Le righe già arrivate (anche in
+parte) non si tolgono e la loro quantità non scende sotto l&#39;arrivato. Dopo una modifica compare
+«Ordine cambiato dopo l&#39;invio»: premi <strong>Rimanda al fornitore</strong> per mandargli il testo o il PDF
+aggiornato, poi <strong>Segna come rimandato</strong>.</p>
+<p><strong>Gli stati dell&#39;ordine:</strong> <strong>Bozza</strong>, <strong>Inviato</strong>, <strong>Parzialmente evaso</strong> (è arrivata solo una parte:
+per ogni riga vedi ordinato, arrivato e mancante), <strong>Evaso</strong> (è arrivato tutto: lo diventa da solo),
+<strong>Chiuso</strong> (chiuso con <strong>Chiudi l&#39;ordine</strong> quando il resto non arriverà più) e <strong>Annullato</strong>. Nell&#39;elenco
+degli ordini puoi filtrare per stato. Nel catalogo e nelle scorte, «in ordine» conta solo quello che
+manca ancora.</p>
+<p><strong>Quando arriva la merce:</strong></p>
+<ol>
+<li>Apri l&#39;ordine e premi <strong>Segna arrivati</strong>: trovi le righe che mancano, tutte spuntate e con la
+quantità piena. Togli la spunta a quelle non arrivate o riduci le quantità; scrivi lotto e scadenza
+se servono (dall&#39;app puoi leggere il codice a barre del lotto).</li>
+<li>Premi <strong>Carica la merce arrivata</strong>: Enident carica il magazzino.</li>
+<li>Enident ti chiede (facoltativo) <strong>numero e data della fattura</strong> del fornitore: con il numero la
+registra in <strong>Fatture dei fornitori</strong>, collegata a questo arrivo e all&#39;ordine. Quando poi importerai
+l&#39;XML della stessa fattura (stesso fornitore, numero e data) Enident la riconosce e <strong>non carica due
+volte</strong> la merce. Se una fattura con quel numero c&#39;è già, la collega senza rifarla.</li>
+</ol>
+<p><strong>Un carico di un materiale che è in un ordine:</strong> se fai un carico (dal computer o dall&#39;app) di un
+materiale che è in un ordine in attesa dello stesso fornitore (o senza fornitore scelto), Enident te lo
+dice: «C&#39;è un ordine in attesa per questo materiale (n. …, del …, mancano …)». Scegli <strong>Segna come
+arrivato nell&#39;ordine</strong> (il carico va sulla riga dell&#39;ordine, che si aggiorna) oppure <strong>Carica senza
+collegarlo</strong>. Con più ordini in attesa scegli quale.</p>
+<blockquote>
+<p>Se carichi la <strong>fattura</strong> di un fornitore (vedi «Carico da fattura») e corrisponde a un suo ordine
+aperto, Enident evade l&#39;ordine da sola e non carica due volte la stessa merce.</p>
+</blockquote>
+<p>Nella scheda di un materiale puoi impostare la <strong>scorta obiettivo</strong> (a quanto riportare la giacenza
+quando riordini), il <strong>fornitore preferito</strong> e la <strong>marca preferita</strong>, e vedere gli <strong>ordini aperti</strong>.</p>
+<h2 id="tenere-sotto-controllo-le-scorte">Tenere sotto controllo le scorte</h2>
+<p>Il magazzino ti propone <strong>quanto tenere</strong> di ogni materiale, guardando quanto ne usi di solito:</p>
+<ul>
+<li>la <strong>scorta minima</strong> è la quantità sotto cui conviene riordinare;</li>
+<li>la <strong>scorta obiettivo</strong> è quanto riportare in casa quando riordini.</li>
+</ul>
+<p>Nella scheda del materiale trovi la proposta e il pulsante <strong>«Usa la proposta»</strong>. Per rivederle tutte
+insieme, nella scheda <strong>Scorte</strong> usa <strong>«Rivedi le scorte»</strong>: vedi solo i materiali dove la proposta è
+molto diversa da quella attuale, spunti quelli da aggiornare e li applichi in un colpo solo. Nella
+scheda del materiale c&#39;è anche la <strong>copertura</strong>: fra quanti giorni, con il consumo di oggi, finirà la
+scorta.</p>
+<h2 id="il-cruscotto-del-valore">Il cruscotto del valore</h2>
+<p>Se puoi vedere i costi, la prima scheda del magazzino è il <strong>Cruscotto</strong>: il valore totale di quello che
+hai in casa, il valore per categoria, quanto hai acquistato mese per mese e per fornitore, i materiali
+che ti costano di più, quelli fermi da tempo, il valore <strong>scaduto</strong> e <strong>in scadenza</strong> e gli <strong>aumenti di
+prezzo</strong> recenti. Puoi esportare i numeri in CSV.</p>
+<h2 id="avvisi-ed-etichette">Avvisi ed etichette</h2>
+<p>In cima al magazzino un avviso ti ricorda quanti materiali sono <strong>sotto la scorta</strong>, <strong>in scadenza</strong> o
+hanno <strong>ordini in ritardo</strong>. Puoi anche farti mandare un&#39;<strong>email di riepilogo</strong> (di serie è spenta: la
+accendi nelle impostazioni del magazzino).</p>
+<p>Per ritrovare al volo un materiale puoi assegnargli un <strong>codice interno</strong> e stampare le <strong>etichette</strong> su
+un foglio A4, con il codice a barre e il QR: leggendole con la fotocamera ritrovi subito il materiale.</p>
+<h2 id="cosa-arriva-più-avanti">Cosa arriva più avanti</h2>
+<ul>
+<li>La lettura della fattura dalla <strong>foto</strong> del cartaceo e l&#39;invio automatico dell&#39;ordine via email.</li>
+<li>Le notifiche push degli avvisi (per ora arrivano come avviso nel programma e come email).</li>
+</ul>
+<p class="versione">Guida aggiornata alla versione 2.0.25 di Enident.</p>
+</main>
+<footer>
+  <span>© <span id="anno"></span> Francesco Paolo Enia</span>
+  <a href="./">Indice della guida</a>
+  <a href="/download/">Scarica l'app</a>
+  <a href="/termini">Termini di servizio</a>
+  <a href="/privacy">Informativa privacy</a>
+</footer>
+<script>document.getElementById('anno').textContent=new Date().getFullYear();</script>
+</body>
+</html>

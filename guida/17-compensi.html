@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>17. Compensi dei collaboratori – Guida di Enident</title>
+<meta name="description" content="Guida di Enident, l'agenda per studi dentistici: 17. Compensi dei collaboratori.">
+<link rel="icon" type="image/svg+xml" href="/icona.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/stile.css">
+<style>
+main{max-width:52rem}
+.brand{max-width:52rem;display:flex;gap:.6rem;align-items:baseline}
+.brand .sez{font-weight:500;color:var(--ink)}
+footer{max-width:52rem}
+main img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:.5rem;box-shadow:0 1px 3px rgba(34,27,22,.08)}
+main p img{vertical-align:top;margin:0 .4rem .4rem 0}
+a.img{display:inline-block}
+main a{overflow-wrap:anywhere}
+code{background:#FFF4EC;border-radius:.25rem;padding:.05rem .3rem;font-size:.9em}
+pre{background:#FFF4EC;border-radius:.5rem;padding:.8rem 1rem;overflow-x:auto;white-space:pre-wrap}
+pre code{padding:0;background:none}
+blockquote{background:#FFF4EC;border-left:4px solid var(--brand);padding:.6rem 1rem;margin:1rem 0;border-radius:0 .5rem .5rem 0}
+blockquote p{margin:.3rem 0}
+.tabella{overflow-x:auto}
+h3{font-size:1.08rem;margin:1.6rem 0 .4rem}
+h4{font-size:1rem;margin:1.3rem 0 .3rem}
+hr{border:0;border-top:1px solid var(--line);margin:2.5rem 0 1rem}
+.versione{color:var(--ink-soft);font-size:.9rem}
+</style>
+</head>
+<body>
+<header><div class="brand"><a href="/">Enident</a><a class="sez" href="./">Guida</a></div></header>
+<main>
+<!-- flag: compensi -->
+<h1 id="17-compensi-dei-collaboratori">17. Compensi dei collaboratori</h1>
+<p>Enident calcola i <strong>compensi dei collaboratori</strong> (medici, igienisti) in base al lavoro fatto: una
+percentuale o una quota fissa per prestazione, sull&#39;eseguito o sull&#39;incassato. Le regole le decide
+il <strong>titolare</strong>, operatore per operatore.</p>
+<p>Si impostano le <strong>regole</strong>, si vede il <strong>resoconto</strong> di quanto è maturato e si preparano le
+<strong>liquidazioni</strong>, con il prospetto in PDF.</p>
+<h2 id="chi-li-vede">Chi li vede</h2>
+<ul>
+<li>Le <strong>regole e le quote</strong> le vedono il titolare e gli <strong>amministratori</strong>; le modifica solo il
+<strong>titolare</strong>.</li>
+<li>I <strong>compensi calcolati</strong> (quanto è maturato e le liquidazioni) li vede
+di norma <strong>solo il titolare</strong>.</li>
+<li>Da <strong>Impostazioni → Membri → Permessi</strong> il titolare può cambiare queste regole per ogni membro:
+«Vedere le impostazioni dei compensi (regole e quote)», «Vedere i compensi calcolati di tutti i
+collaboratori» e «Modificare regole e quote dei compensi e gestire le liquidazioni».</li>
+<li>Un collaboratore può vedere <strong>solo i propri</strong> compensi, se il titolare lo abilita e se il suo
+operatore è collegato al suo account.</li>
+</ul>
+<h2 id="impostare-la-regola-di-un-collaboratore">Impostare la regola di un collaboratore</h2>
+<p><a class="img" href="img/compensi-regola.png"><img src="img/compensi-regola.png" alt="La sezione Compensi nella finestra dell'operatore: criterio, base, data e quota del listino" loading="lazy"></a></p>
+<ol>
+<li>Apri <strong>Impostazioni → Operatori</strong> e premi <strong>Modifica</strong> sul collaboratore.</li>
+<li>Scorri fino alla sezione <strong>Compensi</strong>.</li>
+<li>Scegli <strong>quando matura</strong> il compenso:<ul>
+<li><strong>Sull&#39;eseguito</strong>: quando la prestazione è segnata eseguita, anche se il paziente non ha ancora
+pagato;</li>
+<li><strong>Sull&#39;incassato dell&#39;eseguito</strong>: con i pagamenti del paziente, in proporzione, sulle
+prestazioni eseguite.</li>
+</ul>
+</li>
+<li>Scegli la <strong>base del calcolo</strong>:<ul>
+<li>il <strong>prezzo applicato al paziente</strong> (con gli sconti fatti);</li>
+<li>oppure il <strong>prezzo di listino in una fascia</strong>: scrivi il nome della fascia (per esempio
+«Fascia B»), che vale in tutti i listini. Dove un listino non ha quella fascia si usa la sua
+fascia base. Con «sull&#39;incassato» la base è sempre il prezzo applicato.</li>
+</ul>
+</li>
+<li>Indica la data in <strong>Compensi dal</strong>: prima di quella data non matura nulla. Sull&#39;eseguito contano
+le prestazioni eseguite da quella data; sull&#39;incassato i pagamenti da quella data, anche su
+prestazioni eseguite prima (per esempio quelle venute dal vecchio gestionale).</li>
+<li>Spunta <strong>Togli il costo della prestazione prima del calcolo</strong> se il compenso si calcola al netto
+dei costi (per esempio il laboratorio).</li>
+<li>Spunta <strong>Il collaboratore vede i propri compensi</strong> se vuoi che li veda dal suo account. Si può
+solo se l&#39;operatore è collegato a un account (campo <strong>Account collegato</strong> più in alto).</li>
+<li>In <strong>Quota per listino</strong> scegli per ogni listino:<ul>
+<li><strong>Percentuale</strong> (per esempio 30%);</li>
+<li><strong>Quota fissa</strong> per ogni prestazione (per esempio 25 €);</li>
+<li><strong>Nessuna tariffa</strong>: le prestazioni di quel listino matureranno 0 €, e un avviso lo ricorda.
+Se invece vuoi proprio zero, scegli una percentuale o una quota di <strong>0</strong>: l&#39;avviso non compare.</li>
+</ul>
+</li>
+<li>Premi <strong>Salva i compensi</strong>.</li>
+</ol>
+<p>Per togliere la regola di un collaboratore premi <strong>Togli la regola</strong> e conferma: si tolgono anche
+le quote dei listini e delle singole prestazioni.</p>
+<h2 id="quote-singole-prestazioni">Quote singole prestazioni</h2>
+<p><a class="img" href="img/compensi-quote-singole.png"><img src="img/compensi-quote-singole.png" alt="La finestra Quote singole prestazioni, con i generi a sinistra e le quote delle prestazioni" loading="lazy"></a></p>
+<p>Se alcune prestazioni hanno una quota diversa da quella del loro listino:</p>
+<ol>
+<li>Nella sezione <strong>Compensi</strong> del collaboratore premi <strong>Quote singole prestazioni</strong>.</li>
+<li>In alto scegli il <strong>listino</strong>. Accanto vedi la <strong>quota del listino</strong>; con <strong>cambia</strong> la modifichi
+anche da qui.</li>
+<li>A sinistra scegli un <strong>genere</strong> (per esempio «Chirurgia implantare»): accanto al nome c&#39;è il
+numero di prestazioni e, se ce ne sono, quante hanno la quota personalizzata. Per trovare una
+prestazione in tutti i generi scrivi il nome o il codice in <strong>Cerca prestazione</strong>.</li>
+<li>Nella tabella ogni prestazione ha il <strong>prezzo</strong>, la <strong>quota</strong> (percentuale o quota fissa) e il
+<strong>compenso su una prestazione</strong>. L&#39;etichetta dice da dove viene la quota:<ul>
+<li><strong>dal listino</strong>: segue la quota del listino, e se la cambi cambia anche lei;</li>
+<li><strong>personalizzata</strong>: hai scritto una quota diversa (la riga è evidenziata);</li>
+<li><strong>0 voluto</strong>: la quota personalizzata è zero di proposito.</li>
+</ul>
+</li>
+<li>Per cambiare una quota cambia il tipo o il valore nella riga: diventa personalizzata. Se rimetti
+la stessa quota del listino torna «dal listino». <strong>come il listino</strong> la riporta subito alla quota
+del listino.</li>
+<li>Per cambiare molte righe insieme usa <strong>Valorizza tutte le righe</strong> in basso: scegli tipo e valore,
+poi <strong>Applica a questo genere</strong> o <strong>Applica a tutto il listino</strong>. <strong>Riporta il genere come il
+listino</strong> toglie le quote personalizzate del genere. Prima di applicare ti chiede conferma.</li>
+<li>Premi <strong>Salva le quote</strong>. Se chiudi con <strong>Annulla</strong> e ci sono modifiche, ti chiede se chiudere
+senza salvarle.</li>
+</ol>
+<p>Il prezzo mostrato è quello su cui si calcola il compenso: il prezzo di listino nella fascia base,
+oppure quello della fascia scelta nella base del calcolo.</p>
+<h2 id="da-sapere">Da sapere</h2>
+<ul>
+<li>Le regole valgono per il <strong>collaboratore dell&#39;agenda</strong> (l&#39;operatore), anche se non ha un account.</li>
+<li>Quando cambi una tariffa, vale subito per tutto ciò che non è ancora stato liquidato; le
+liquidazioni già chiuse non cambiano.</li>
+<li>Il prospetto riporterà solo il <strong>compenso lordo</strong>, senza ritenute né contributi.</li>
+</ul>
+<h2 id="costi-delle-prestazioni">Costi delle prestazioni</h2>
+<p>Le <strong>fasi</strong> delle prestazioni (per esempio la chirurgia e la protesi di un impianto) non sono solo dei
+compensi: si impostano nel listino e si eseguono nel piano di cura anche senza i compensi.
+Vedi <a href="13-piani-di-cura.html#fasi-delle-prestazioni">Fasi delle prestazioni</a>.
+Con i compensi ogni fase
+matura la sua parte (per le fasi scritte in euro, sull&#39;importo esatto della fase); se i compensi si
+accendono dopo, le fasi già eseguite non maturano nulla prima del giorno «Attiva dal» della regola,
+come le altre prestazioni.</p>
+<ol>
+<li>Apri <strong>Impostazioni → Listino prestazioni</strong> e premi <strong>Modifica</strong> sulla prestazione.</li>
+<li>In fondo, in <strong>Fasi e costi</strong>, in <strong>Costo standard</strong> scrivi il costo della prestazione (per esempio il
+laboratorio), per elemento come il prezzo. Con <strong>Aggiungi un costo per operatore</strong> indichi un costo
+diverso per un collaboratore (un laboratorio diverso). Premi <strong>Salva i costi</strong>.</li>
+</ol>
+<p>I costi li vedono solo il titolare e chi ha il permesso di vedere le impostazioni dei compensi; li
+modifica chi ha il permesso di modificarle.</p>
+<p><strong>Il costo del laboratorio.</strong> Con i laboratori, se la prestazione ha un ordine al laboratorio (non
+annullato), il costo tolto è quello dei lavori dell&#39;ordine, al posto del costo standard. Vale
+quest&#39;ordine: il costo scritto a mano sull&#39;esecuzione, poi quello del laboratorio, poi lo standard.
+Più ordini sulla stessa prestazione si sommano; un lavoro dell&#39;ordine senza prestazione (per esempio
+un bite aggiunto all&#39;ordine dal piano) si divide tra le prestazioni dell&#39;ordine in proporzione al loro
+prezzo. Gli ordini liberi, senza piano, non entrano nei compensi. Nel dettaglio dell&#39;esecuzione la
+nota «Costo del laboratorio: … (ordine n. …)»; scrivendo un costo a mano vale quello.</p>
+<h2 id="le-fasi-e-i-compensi">Le fasi e i compensi</h2>
+<p>Le fasi si segnano eseguite dal piano di cura.
+Vedi <a href="13-piani-di-cura.html#fasi-delle-prestazioni">Fasi delle prestazioni</a>.
+Ogni fase matura il suo compenso per il collaboratore che l&#39;ha eseguita, anche con <strong>Eseguita
+tutta</strong> e da <strong>Registra seduta</strong> dell&#39;appuntamento. Nella finestra dello stato, chi lo vede può
+scrivere il costo di una singola esecuzione. Se una fase eseguita si annulla, o la prestazione torna
+<strong>da eseguire</strong>, i compensi si correggono: per un periodo già liquidato la correzione diventa una
+rettifica nella liquidazione successiva.</p>
+<h2 id="dividere-una-prestazione-tra-più-collaboratori">Dividere una prestazione tra più collaboratori</h2>
+<p>Per una prestazione senza fasi fatta da più collaboratori:</p>
+<ol>
+<li>Segnandola eseguita, spunta <strong>Dividi tra più operatori</strong>, scegli i collaboratori e le percentuali
+(devono fare 100% e comprendere il collaboratore indicato sopra).</li>
+<li>Puoi farlo anche dopo: riapri il cambio di stato di una prestazione eseguita e, in <strong>Esecuzione e
+compensi</strong>, cambia la divisione o il costo e premi <strong>Salva divisione e costo</strong>. Nel piano la
+correzione si scrive con <strong>Salva</strong> del piano. Se la prestazione è già in una liquidazione chiusa,
+l&#39;avviso compare al salvataggio, insieme agli altri.</li>
+</ol>
+<p>Divisione e costo li modifica chi ha il permesso di modificare i compensi.</p>
+<h2 id="il-resoconto-dei-compensi">Il resoconto dei compensi</h2>
+<p><a class="img" href="img/compensi-resoconto.png"><img src="img/compensi-resoconto.png" alt="La pagina Compensi dei collaboratori con il maturato dell'anno e il dettaglio delle voci" loading="lazy"></a></p>
+<ol>
+<li>Apri <strong>Contabilità</strong> e premi <strong>Compensi dei collaboratori</strong> (oppure dal menu sul tuo nome).</li>
+<li>Scegli il <strong>periodo</strong> e, se vuoi, un collaboratore.</li>
+<li>In alto vedi per ogni collaboratore quanto è <strong>maturato</strong> nel periodo, il <strong>già liquidato</strong> (le
+liquidazioni chiuse o pagate) e il <strong>da liquidare</strong>, con gli avvisi: listini senza tariffa, voci a 0
+e perché.</li>
+<li>Sotto c&#39;è il <strong>dettaglio</strong>: data, paziente, prestazione, dente, fase, base, quota, costo e compenso.
+Con <strong>Mostra anche le voci a 0</strong> vedi anche quelle che non maturano, con il motivo (prima della data
+d&#39;inizio, listino senza tariffa, prezzo 0).</li>
+<li><strong>Esporta CSV</strong> scarica tutte le voci del periodo, per Excel.</li>
+</ol>
+<p>Sotto il costo di ogni voce c&#39;è da dove viene: <strong>a mano</strong>, <strong>standard</strong> oppure, con i laboratori,
+<strong>laboratorio</strong> (passando sopra con il mouse il laboratorio e il numero dell&#39;ordine). Nel CSV è la
+colonna «Origine del costo». Un costo di laboratorio che cambia dopo una liquidazione chiusa (lavoro
+corretto, ordine annullato o aggiunto) diventa una rettifica, come gli altri cambiamenti.</p>
+<p>Il calcolo usa le regole e le quote di oggi; ciò che è già in una liquidazione chiusa resta con le
+quote di allora. Sull&#39;eseguito il compenso matura alla data della
+prestazione (o della fase); sull&#39;incassato matura con i pagamenti del paziente sulle prestazioni
+eseguite, alla data del pagamento.</p>
+<p>Il resoconto lo vede di norma solo il titolare (permesso «Vedere i compensi calcolati di tutti i
+collaboratori»). Un collaboratore con <strong>Il collaboratore vede i propri compensi</strong> trova nel menu sul
+suo nome <strong>I miei compensi</strong>, con solo i propri.</p>
+<h2 id="le-liquidazioni">Le liquidazioni</h2>
+<p><a class="img" href="img/compensi-liquidazione.png"><img src="img/compensi-liquidazione.png" alt="La liquidazione chiusa di ottobre di un collaboratore" loading="lazy"></a></p>
+<ol>
+<li>Nella pagina <strong>Compensi dei collaboratori</strong> premi <strong>Prepara liquidazione</strong>, scegli il collaboratore
+e il periodo (di solito il mese) e premi <strong>Prepara la bozza</strong>. Due liquidazioni dello stesso
+collaboratore non possono avere periodi che si sovrappongono.</li>
+<li>La <strong>bozza</strong> mostra i compensi del periodo e, a parte, le <strong>rettifiche</strong> delle liquidazioni
+precedenti (vedi sotto), con il totale lordo. Finché è una bozza si ricalcola ogni volta che la apri.</li>
+<li>Premi <strong>Chiudi la liquidazione</strong>: le voci si congelano con le quote di quel momento e non si
+ricalcolano più. Se ti accorgi di un errore prima di pagare, <strong>Riapri</strong> la riporta in bozza.</li>
+<li>Quando paghi il collaboratore premi <strong>Segna pagata</strong> e indica data, metodo (bonifico, contanti,
+assegno, altro) e, se vuoi, una nota. Una liquidazione pagata non si modifica: se l&#39;hai segnata per
+sbaglio, <strong>Annulla il pagamento</strong>.</li>
+<li><strong>PDF del prospetto</strong> apre il prospetto per il collaboratore (con i nomi dei pazienti, le voci, le
+rettifiche e il totale lordo): puoi <strong>Scaricarlo</strong> o <strong>Stamparlo</strong>. Resta anche tra i documenti dello
+studio.</li>
+</ol>
+<p>Una bozza che non serve si elimina con <strong>Elimina la bozza</strong>.</p>
+<h3 id="le-rettifiche">Le rettifiche</h3>
+<p>Se dopo una liquidazione chiusa o pagata cambia qualcosa (la prestazione torna indietro, il prezzo
+cambia, un incasso viene tolto, il costo o la divisione tra collaboratori cambiano, oppure una
+prestazione di quel periodo viene registrata dopo), la differenza compare come <strong>rettifica</strong>, anche
+negativa, nella liquidazione successiva dello stesso collaboratore, con il motivo e il periodo.</p>
+<ul>
+<li><strong>Ignora</strong> (con il motivo) lascia la rettifica nell&#39;elenco, barrata, senza farla entrare nel totale;
+chiusa la liquidazione non verrà più proposta. <strong>Non ignorare</strong> la rimette nel totale.</li>
+<li>Cambiare la <strong>tariffa</strong> di un collaboratore non crea rettifiche: le liquidazioni chiuse restano con
+la tariffa di allora, la nuova vale per quello che non è ancora liquidato.</li>
+<li>Se provi a cambiare la divisione o il costo di una prestazione già in una liquidazione chiusa o
+pagata, Enident te lo dice e chiede conferma (<strong>Cambia lo stesso</strong>): la differenza diventerà una
+rettifica.</li>
+</ul>
+<h3 id="per-il-collaboratore">Per il collaboratore</h3>
+<p>Il collaboratore con <strong>Il collaboratore vede i propri compensi</strong> trova in <strong>I miei compensi</strong> anche
+<strong>Le mie liquidazioni</strong>: le sue liquidazioni chiuse o pagate, con stato, totale e PDF, in sola lettura.</p>
+<p class="versione">Guida aggiornata alla versione 2.0.25 di Enident.</p>
+</main>
+<footer>
+  <span>© <span id="anno"></span> Francesco Paolo Enia</span>
+  <a href="./">Indice della guida</a>
+  <a href="/download/">Scarica l'app</a>
+  <a href="/termini">Termini di servizio</a>
+  <a href="/privacy">Informativa privacy</a>
+</footer>
+<script>document.getElementById('anno').textContent=new Date().getFullYear();</script>
+</body>
+</html>

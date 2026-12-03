@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>14. Contabilità – Guida di Enident</title>
+<meta name="description" content="Guida di Enident, l'agenda per studi dentistici: 14. Contabilità.">
+<link rel="icon" type="image/svg+xml" href="/icona.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/stile.css">
+<style>
+main{max-width:52rem}
+.brand{max-width:52rem;display:flex;gap:.6rem;align-items:baseline}
+.brand .sez{font-weight:500;color:var(--ink)}
+footer{max-width:52rem}
+main img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:.5rem;box-shadow:0 1px 3px rgba(34,27,22,.08)}
+main p img{vertical-align:top;margin:0 .4rem .4rem 0}
+a.img{display:inline-block}
+main a{overflow-wrap:anywhere}
+code{background:#FFF4EC;border-radius:.25rem;padding:.05rem .3rem;font-size:.9em}
+pre{background:#FFF4EC;border-radius:.5rem;padding:.8rem 1rem;overflow-x:auto;white-space:pre-wrap}
+pre code{padding:0;background:none}
+blockquote{background:#FFF4EC;border-left:4px solid var(--brand);padding:.6rem 1rem;margin:1rem 0;border-radius:0 .5rem .5rem 0}
+blockquote p{margin:.3rem 0}
+.tabella{overflow-x:auto}
+h3{font-size:1.08rem;margin:1.6rem 0 .4rem}
+h4{font-size:1rem;margin:1.3rem 0 .3rem}
+hr{border:0;border-top:1px solid var(--line);margin:2.5rem 0 1rem}
+.versione{color:var(--ink-soft);font-size:.9rem}
+</style>
+</head>
+<body>
+<header><div class="brand"><a href="/">Enident</a><a class="sez" href="./">Guida</a></div></header>
+<main>
+<!-- flag: contabilita -->
+<h1 id="14-contabilità">14. Contabilità</h1>
+<p>La <strong>contabilità</strong> di un piano di cura dice quanto il paziente deve pagare, quanto ha già pagato e
+su quali prestazioni, e registra gli incassi. Si apre da un piano <strong>accettato</strong>: nel piano aperto,
+subito sotto l&#39;intestazione e sopra le note, c&#39;è il riquadro <strong>Contabilità</strong>: nella prima riga listino,
+sconto e preventivo, poi pagato, da pagare, da pagare sull&#39;eseguito, scaduto, prossima scadenza e
+modalità, con il pulsante <strong>Contabilità</strong>. Un piano in bozza mai accettato mostra solo listino, sconto
+e preventivo; chi non vede la contabilità vede le tre cifre da sole.</p>
+<p>La contabilità <strong>di un piano</strong> la vede chi ha il permesso di leggere la contabilità o di registrare
+gli incassi. Registra gli incassi chi ha il permesso degli incassi (di norma titolare, amministratori
+e segreteria).</p>
+<p>La <strong>pagina Contabilità dello studio</strong> (riepiloghi, elenchi di incassi, fatture emesse, da fatturare,
+insoluti e preventivi: tutti i totali e gli elenchi che riguardano lo studio, non il singolo piano) è
+un&#39;altra cosa: la vede <strong>solo chi ha il permesso «Vedere la contabilità»</strong>. Senza quel permesso la voce
+Contabilità non compare nel menu, e aprendo la pagina da un link si legge «Non hai il permesso per
+vedere la contabilità dello studio». Chi registra gli incassi o emette fatture continua a farlo dal
+piano del paziente, ma non vede gli elenchi dello studio finché non ha anche «Vedere la contabilità».
+Per questo il link <strong>Tutte le fatture dello studio</strong> nella finestra del piano compare solo con quel
+permesso.</p>
+<h2 id="la-finestra-contabilità">La finestra «Contabilità»</h2>
+<p><a class="img" href="img/contabilita-piano.png"><img src="img/contabilita-piano.png" alt="La finestra Contabilità di un piano: cifre, prestazioni, piano di pagamento e incassi" loading="lazy"></a></p>
+<p>La finestra è grande, quasi a tutto schermo. Sotto il titolo ci sono la data di accettazione e la
+modalità di pagamento.</p>
+<h3 id="le-cifre-del-piano">Le cifre del piano</h3>
+<p>In alto, in un riquadro:</p>
+<div class="tabella"><table>
+<thead>
+<tr>
+<th>Cifra</th>
+<th>Cosa vuol dire</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Totale</td>
+<td>Quanto costa il piano (le prestazioni da pagare, senza quelle che non si eseguono)</td>
+</tr>
+<tr>
+<td>Pagato</td>
+<td>Quanto il paziente ha pagato sulle prestazioni del piano</td>
+</tr>
+<tr>
+<td>Fatturato</td>
+<td>Quanto è già nelle fatture (con la fatturazione attiva)</td>
+</tr>
+<tr>
+<td>Da pagare</td>
+<td>Quanto resta da pagare, in arancione quando manca qualcosa</td>
+</tr>
+<tr>
+<td>Da pagare sull&#39;eseguito</td>
+<td>Quanto resta da pagare delle sole prestazioni già eseguite: con il meno (verde) il paziente ha pagato in anticipo</td>
+</tr>
+<tr>
+<td>Scaduto</td>
+<td>Le rate scadute e non pagate, se ce ne sono</td>
+</tr>
+<tr>
+<td>Credito del paziente</td>
+<td>Soldi pagati che non sono ancora andati su nessuna prestazione, se ce ne sono</td>
+</tr>
+</tbody></table>
+</div><h3 id="le-prestazioni">Le prestazioni</h3>
+<p>La tabella <strong>Prestazioni</strong> ha tutte le prestazioni da pagare del piano, con la sede (i denti vicini
+in breve, per esempio «11–18, 21–22»), lo stato, il prezzo, il pagato, il fatturato, quanto resta da
+fatturare e il <strong>residuo</strong> da pagare (in arancione). Le prestazioni già pagate del tutto sono
+grigie, con «saldata».</p>
+<h3 id="la-selezione">La selezione</h3>
+<p>Con le caselle a sinistra selezioni una o più prestazioni (la casella in alto le seleziona tutte).
+La barra sotto la tabella dice quante sono selezionate e il loro residuo, con <strong>Togli la
+selezione</strong>.</p>
+<ul>
+<li>Le azioni della barra (<strong>Registra incasso</strong>, <strong>Usa il credito</strong>, <strong>Fattura acconto</strong>, <strong>Fattura
+saldo</strong>) si aprono con spuntate <strong>solo le prestazioni selezionate</strong>.</li>
+<li><strong>Senza selezione</strong> valgono per tutte le prestazioni.</li>
+<li>Dopo un incasso, una fattura o un abbinamento la selezione si azzera.</li>
+</ul>
+<h2 id="riepilogo-contabile-del-paziente">Riepilogo contabile del paziente</h2>
+<p>Nella scheda <strong>Piani di cura</strong> del paziente, accanto al riepilogo dei pagamenti, c&#39;è il pulsante
+<strong>Riepilogo contabile</strong> (lo vede chi può leggere la contabilità o registrare gli incassi). Apre una
+finestra con il quadro contabile di <strong>tutto il paziente</strong>, non di un solo piano:</p>
+<ul>
+<li>In alto i <strong>totali</strong> (totale, pagato, da pagare, da pagare sull&#39;eseguito, scaduto e credito) e un
+<strong>filtro per tipologia</strong> di piano: scegliendo una o più tipologie i totali si ricalcolano sui soli
+piani mostrati, mentre il <strong>credito</strong> resta sempre quello intero del paziente (lo ricorda una nota).</li>
+<li>Sotto, i <strong>piani</strong> dal più recente, ognuno con nome, lettera della tipologia, stato, le sue cifre e
+<strong>tutti i suoi incassi</strong> (data, importo, metodo ed eventuale fattura; gli incassi annullati sono
+barrati). <strong>Apri il piano</strong> chiude la finestra e apre quel piano.</li>
+<li>In fondo, se ce ne sono, gli <strong>Incassi senza piano</strong> (acconti liberi).</li>
+<li><strong>Stampa PDF</strong> genera il riepilogo in PDF (con l&#39;intestazione dello studio), da stampare o salvare;
+il PDF segue il filtro per tipologia scelto.</li>
+</ul>
+<h2 id="registrare-un-incasso">Registrare un incasso</h2>
+<p><a class="img" href="img/contabilita-incasso.png"><img src="img/contabilita-incasso.png" alt="La finestra Registra incasso con le quote proposte sulle prestazioni" loading="lazy"></a></p>
+<ol>
+<li>Premi <strong>Registra incasso</strong>.</li>
+<li>Scrivi l&#39;<strong>importo</strong>, la <strong>data</strong> e il <strong>metodo</strong> (contanti, carta, bancomat, bonifico, …).</li>
+<li>Se il paziente ha del credito puoi spuntare <strong>Usa anche il credito disponibile</strong> e scrivere
+quanto usarne.</li>
+<li><strong>Su quali rate</strong> (solo con un piano di pagamento): dalla rata più vecchia da pagare, sulle rate
+che scegli, oppure come acconto libero.</li>
+<li><strong>Su quali prestazioni</strong>: la tabella con, per ogni prestazione, la <strong>quota</strong> dell&#39;incasso.<ul>
+<li>Le quote si propongono da sole, in proporzione a quanto resta da pagare di ogni prestazione.</li>
+<li>Puoi cambiarle a mano: le altre non cambiano più. <strong>Ripartisci in proporzione</strong> rifà il
+calcolo.</li>
+<li>Una quota non può superare il residuo della prestazione, e la somma delle quote non può
+superare l&#39;importo: altrimenti <strong>Registra</strong> resta disattivato.</li>
+<li>Sotto la tabella: «Su prestazioni: … · A credito: …». Quello che non va sulle prestazioni
+resta credito del paziente.</li>
+</ul>
+</li>
+<li>Se ci sono fatture non pagate su quelle prestazioni, la casella <strong>Usa questo incasso per pagare
+le fatture …</strong> le salda, dalla più vecchia.</li>
+<li>Premi <strong>Registra</strong>.</li>
+</ol>
+<p><strong>«Sembra un doppione».</strong> Se negli ultimi 10 minuti è già stato registrato un incasso uguale per lo
+stesso paziente (stesso importo, stessa data, stesso metodo), magari da un&#39;altra postazione, Enident
+lo dice prima di registrare: «Sembra un doppione: alle 10:42 Anna ha registrato un incasso di
+150,00 € in contanti per questo paziente. Registrarlo comunque?». <strong>Annulla</strong> lascia la finestra
+aperta con i dati, senza registrare nulla; <strong>Registra comunque</strong> lo registra lo stesso (per esempio
+due rate uguali pagate davvero). L&#39;uso del credito non dà l&#39;avviso.</p>
+<p>Nell&#39;elenco <strong>Incassi e fatture</strong> ogni incasso ha <strong>Annulla</strong> (con il motivo); un incasso già in una
+fattura non si annulla.</p>
+<p><strong>Correggere o eliminare un incasso.</strong> Il titolare (e chi ha il permesso «Correggere ed eliminare
+gli incassi non fatturati», da Impostazioni → Membri → Permessi) ha anche <strong>Correggi</strong> ed
+<strong>Elimina</strong> sugli incassi che non sono in una fattura:</p>
+<ul>
+<li><strong>Correggi</strong> cambia importo, data e metodo, con il motivo. L&#39;incasso non risulta annullato: la
+ripartizione sulle prestazioni si rifà in proporzione, e con lei rate, credito e compensi (una
+liquidazione già chiusa riceve la rettifica, come sempre).</li>
+<li><strong>Elimina</strong> toglie l&#39;incasso del tutto, con il motivo: le prestazioni che pagava (anche dove era
+usato come credito) tornano da pagare.</li>
+<li>Su un incasso in una fattura (o mandato al Sistema TS con la fattura) non si può: prima va fatta
+la nota di credito. Il motivo, i valori di prima e chi l&#39;ha fatto restano nella cronologia.</li>
+</ul>
+<h2 id="insoluti">Insoluti</h2>
+<p>Nella pagina <strong>Contabilità</strong> la scheda <strong>Insoluti</strong> elenca i piani con prestazioni <strong>eseguite e non
+ancora pagate</strong> («da pagare sull&#39;eseguito»), con le cifre del piano (listino, sconto, preventivo,
+pagato, da pagare, sull&#39;eseguito, scaduto, credito) e i totali in fondo.</p>
+<ul>
+<li>Si ordinano per «da pagare sull&#39;eseguito» (dal più alto o dal più basso), per lo scaduto o per
+paziente; si filtrano per tipologia e per paziente; <strong>Esporta CSV</strong> scarica le stesse righe.</li>
+<li>Un clic sul paziente apre la scheda, uno sul piano apre il piano.</li>
+<li><strong>Credito irrecuperabile</strong> (con il motivo, per esempio decesso o contenzioso, e il giorno) toglie
+il piano dall&#39;elenco; la contabilità del piano non cambia. <strong>Mostra anche gli irrecuperabili</strong> li
+fa rivedere, segnati, con <strong>Togli il segno</strong>.</li>
+<li>Se dopo il segno il «da pagare sull&#39;eseguito» del piano <strong>sale</strong> (una prestazione nuova eseguita,
+un incasso annullato), il piano torna nell&#39;elenco con «di nuovo da incassare». Se scende (un
+pagamento) resta nascosto.</li>
+<li>È diversa da <strong>Da incassare</strong> (barra In sospeso dell&#39;agenda), che elenca le <strong>rate scadute</strong> dei
+piani di pagamento: un piano senza rate, o con le rate non ancora scadute, può avere prestazioni
+eseguite e non pagate; una rata scaduta può riguardare prestazioni non ancora eseguite.</li>
+</ul>
+<h2 id="usare-il-credito">Usare il credito</h2>
+<p>Il <strong>credito</strong> sono soldi pagati che non sono andati su nessuna prestazione (per esempio un acconto
+prima del piano). <strong>Usa il credito</strong> apre la finestra dell&#39;incasso con il credito già spuntato:
+scegli su quali prestazioni metterlo e premi <strong>Registra</strong>, senza un pagamento nuovo.</p>
+<h2 id="piano-di-pagamento-e-rate">Piano di pagamento e rate</h2>
+<p><a class="img" href="img/contabilita-modifica-rate.png"><img src="img/contabilita-modifica-rate.png" alt="La finestra Modifica rate di un piano con acconto e quattro rate mensili" loading="lazy"></a></p>
+<p>Il <strong>piano di pagamento</strong> divide il totale in rate: si sceglie con la modalità di pagamento al
+preventivo o all&#39;accettazione (le modalità si preparano in <strong>Impostazioni → Modalità di pagamento</strong>,
+dove per ogni quota scegli quando si paga: all&#39;accettazione, a metà delle cure, <strong>prima della fine dei
+lavori</strong>, a fine lavori o dopo un numero di giorni).</p>
+<p>Nel riquadro <strong>Piano di pagamento</strong> ci sono le rate con importo, pagato e stato (pagata, da pagare,
+in attesa, scaduta). Se nel preventivo gli importi o il «quando» delle rate sono stati scritti a mano,
+il piano di pagamento ha proprio quelle rate, con i loro testi.</p>
+<p>Quando una rata «a evento» diventa da pagare:</p>
+<ul>
+<li><strong>all&#39;accettazione</strong>: il giorno dell&#39;accettazione;</li>
+<li><strong>a metà delle cure</strong>: quando le prestazioni eseguite arrivano a metà del totale;</li>
+<li><strong>prima della fine dei lavori</strong>: quando resta da finire una sola prestazione (da eseguire o in
+corso) e il lavoro è cominciato, cioè prima della consegna dell&#39;ultimo lavoro. In un piano con una
+sola prestazione, quando la prestazione è in corso. Le prestazioni non contabilizzate e quelle
+«Non eseguire» non contano;</li>
+<li><strong>a fine lavori</strong>: quando il piano è completato.</li>
+</ul>
+<p>Se il piano torna indietro (una prestazione riportata da eseguire) una rata non ancora pagata
+torna in attesa.</p>
+<ul>
+<li><strong>Modifica rate</strong> cambia importi e scadenze: il totale deve restare quello del piano, e una rata
+già pagata non si toglie.</li>
+<li><strong>Crea il piano di pagamento</strong> c&#39;è per un piano accettato che non ne ha uno.</li>
+</ul>
+<p>Le rate scadute di tutti i pazienti sono anche in agenda, nella barra <strong>In sospeso</strong>, scheda <strong>Da
+incassare</strong>.</p>
+<h2 id="da-abbinare">Da abbinare</h2>
+<p>Se ci sono incassi senza fattura e fatture non pagate sulle stesse prestazioni, compare il riquadro
+<strong>Da abbinare</strong> con <strong>Abbina</strong>: l&#39;app collega gli incassi alle fatture, dalla più vecchia.</p>
+<p class="versione">Guida aggiornata alla versione 2.0.25 di Enident.</p>
+</main>
+<footer>
+  <span>© <span id="anno"></span> Francesco Paolo Enia</span>
+  <a href="./">Indice della guida</a>
+  <a href="/download/">Scarica l'app</a>
+  <a href="/termini">Termini di servizio</a>
+  <a href="/privacy">Informativa privacy</a>
+</footer>
+<script>document.getElementById('anno').textContent=new Date().getFullYear();</script>
+</body>
+</html>

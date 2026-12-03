@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>19. Laboratori – Guida di Enident</title>
+<meta name="description" content="Guida di Enident, l'agenda per studi dentistici: 19. Laboratori.">
+<link rel="icon" type="image/svg+xml" href="/icona.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/stile.css">
+<style>
+main{max-width:52rem}
+.brand{max-width:52rem;display:flex;gap:.6rem;align-items:baseline}
+.brand .sez{font-weight:500;color:var(--ink)}
+footer{max-width:52rem}
+main img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:.5rem;box-shadow:0 1px 3px rgba(34,27,22,.08)}
+main p img{vertical-align:top;margin:0 .4rem .4rem 0}
+a.img{display:inline-block}
+main a{overflow-wrap:anywhere}
+code{background:#FFF4EC;border-radius:.25rem;padding:.05rem .3rem;font-size:.9em}
+pre{background:#FFF4EC;border-radius:.5rem;padding:.8rem 1rem;overflow-x:auto;white-space:pre-wrap}
+pre code{padding:0;background:none}
+blockquote{background:#FFF4EC;border-left:4px solid var(--brand);padding:.6rem 1rem;margin:1rem 0;border-radius:0 .5rem .5rem 0}
+blockquote p{margin:.3rem 0}
+.tabella{overflow-x:auto}
+h3{font-size:1.08rem;margin:1.6rem 0 .4rem}
+h4{font-size:1rem;margin:1.3rem 0 .3rem}
+hr{border:0;border-top:1px solid var(--line);margin:2.5rem 0 1rem}
+.versione{color:var(--ink-soft);font-size:.9rem}
+</style>
+</head>
+<body>
+<header><div class="brand"><a href="/">Enident</a><a class="sez" href="./">Guida</a></div></header>
+<main>
+<!-- flag: laboratori -->
+<h1 id="19-laboratori">19. Laboratori</h1>
+<p>Il modulo segue i lavori che lo studio manda ai laboratori odontotecnici, in quest&#39;ordine: il
+laboratorio e il suo listino, l&#39;ordine (dal piano di cura o libero), la prescrizione, l&#39;invio e le
+prove, il rientro e la consegna al paziente, la dichiarazione di conformità, i costi nei compensi
+dei collaboratori e le fatture del laboratorio.</p>
+<h2 id="prima-di-iniziare">Prima di iniziare</h2>
+<ul>
+<li><strong>Impostazioni → Laboratori</strong> (titolare e amministratori):<ul>
+<li><strong>Come la prescrizione indica il paziente:</strong> nome e cognome, solo il numero di cartella, entrambi,
+oppure le <strong>iniziali e il numero di cartella</strong> (per esempio «G. E. — cartella 1234»);</li>
+<li><strong>Operatore predefinito per le prescrizioni:</strong> il medico proposto come prescrittore (si cambia in
+ogni ordine);</li>
+<li><strong>Se il prescrittore non ha l&#39;iscrizione all&#39;Albo:</strong> non generare la prescrizione, oppure
+generarla con un avviso;</li>
+<li><strong>Avviso del lavoro non rientrato:</strong> quante ore prima dell&#39;appuntamento collegato avvisare se il
+lavoro non è ancora tornato (di base 48);</li>
+<li><strong>Numero progressivo per anno sugli ordini</strong>;</li>
+<li><strong>Mostra sesso ed età del paziente nella prescrizione</strong> (accesa di base; mai la data di nascita)
+e il <strong>metodo di disinfezione predefinito delle impronte</strong>, proposto negli ordini con le impronte
+tradizionali.</li>
+</ul>
+</li>
+<li><strong>Impostazioni → Operatori:</strong> nella scheda di ogni medico <strong>Iscrizione all&#39;Albo</strong> (numero e sigla
+della provincia dell&#39;Ordine), stampata sulle prescrizioni di cui è il prescrittore insieme al
+nome con il titolo (il campo <strong>Titolo</strong>, come «Dott.», è accanto al nome).</li>
+<li><strong>Impostazioni → Tipi di appuntamento:</strong> la casella <strong>Lavoro di laboratorio</strong> per i tipi come
+«Prova protesica» (vedi <a href="#seguire-il-lavoro">Seguire il lavoro</a>).</li>
+<li><strong>Impostazioni → Listino prestazioni:</strong> nella finestra della prestazione la casella <strong>Richiede il
+laboratorio</strong> (per esempio sulle corone): nel piano di cura, per quelle prestazioni, «Ordina al
+laboratorio» è proposto in cima al menu della riga.</li>
+</ul>
+<h2 id="il-laboratorio-e-il-suo-listino">Il laboratorio e il suo listino</h2>
+<ol>
+<li>Apri <strong>Laboratori</strong> dal menu, scheda <strong>Laboratori</strong>, e premi <strong>Nuovo laboratorio</strong>.</li>
+<li>Scrivi il nome e, se vuoi, ragione sociale, partita IVA, indirizzo (nei campi, come per lo
+studio), telefono, email, PEC e referente.</li>
+<li><strong>Numero di registrazione del fabbricante:</strong> il numero con cui il laboratorio è registrato al
+Ministero della Salute; va sulle prescrizioni.</li>
+<li><strong>Giorni di lavorazione:</strong> quanti giorni impiega di solito; propone la data di rientro dei lavori.</li>
+<li>Premi <strong>Salva</strong>.</li>
+</ol>
+<p>Per ogni laboratorio ci sono <strong>Modifica</strong>, <strong>Disattiva</strong> (resta nell&#39;elenco ma non si propone negli
+ordini nuovi; <strong>Attiva</strong> lo riporta) ed <strong>Elimina</strong>, che toglie anche il suo listino.</p>
+<p><strong>Listino:</strong> premi <strong>Listino</strong> sul laboratorio, poi <strong>Nuova voce</strong>:</p>
+<ul>
+<li><strong>Lavoro</strong> (per esempio «Corona in zirconia» o «Ribasatura»), con un codice e il materiale se servono;</li>
+<li><strong>Prezzo concordato</strong> e <strong>Prezzo per ogni elemento</strong> (per esempio ogni corona di un ponte);</li>
+<li><strong>Prestazione del listino dello studio</strong> a cui corrisponde: scegli il <strong>listino dello studio</strong>
+(proposto il predefinito), poi cerca la prestazione scrivendo una parte del nome, la sigla o il
+codice (senza badare a maiuscole e accenti) e premila nell&#39;elenco; la prestazione scelta è scritta
+sopra, <strong>Nessuna</strong> toglie il collegamento. Ordinando dal piano il lavoro si propone da solo.</li>
+</ul>
+<p>I prezzi li vede e li cambia solo chi ha il permesso dei <strong>costi dei laboratori</strong>; gli altri vedono
+le voci senza prezzi.</p>
+<h2 id="lordine">L&#39;ordine</h2>
+<p>Un ordine contiene uno o più lavori per lo stesso paziente e lo stesso laboratorio.</p>
+<p><strong>Dal piano di cura:</strong></p>
+<ol>
+<li>Nel piano spunta le prestazioni da mandare al laboratorio (anche le righe di un ponte) e premi
+<strong>Ordina al laboratorio</strong>; per una prestazione sola c&#39;è anche la voce <strong>Ordina al laboratorio</strong>
+nel menu della riga (clic destro o «⋮»).</li>
+<li>Scegli il laboratorio e premi <strong>Crea l&#39;ordine in bozza</strong>: nasce un lavoro per ogni prestazione,
+con i suoi elementi (i ruoli del ponte compresi) e il lavoro del listino del laboratorio
+collegato a quella prestazione.</li>
+</ol>
+<p>Nella riga del piano compare «Laboratorio:» con lo stato dell&#39;ordine: un clic apre la finestra
+dell&#39;ordine (con più ordini sulla stessa riga, un piccolo menu per scegliere quale).</p>
+<p><strong>Ordine libero</strong> (riparazioni, ribasature): nella scheda del paziente apri <strong>Laboratorio</strong> e premi
+<strong>Nuovo ordine</strong>.</p>
+<p><strong>Gli elementi di un lavoro</strong> si scelgono con lo schema dei denti (permanenti e decidui): un clic su
+un dente lo aggiunge, un altro clic lo toglie; i pulsanti <strong>Arcata superiore</strong>, <strong>Arcata inferiore</strong> e
+<strong>Bocca</strong> scelgono una zona al posto dei denti. Con due o più denti, la casella <strong>Ponte</strong> chiede il
+ruolo di ogni dente (pilastro o intermedio). Chi preferisce la tastiera può scrivere gli elementi nel
+campo sotto lo schema: i denti FDI separati da virgole (per esempio «11, 21»), oppure «superiore»,
+«inferiore» o «bocca».</p>
+<p><strong>Nella finestra dell&#39;ordine:</strong></p>
+<ul>
+<li><strong>Laboratorio</strong> e <strong>Prescrittore</strong> (proposto quello delle impostazioni);</li>
+<li><strong>Data dell&#39;ordine:</strong> il giorno in cui è stato creato. La cambiano solo il titolare,
+l&#39;amministratore o chi ha il permesso <strong>Cambiare la data degli ordini al laboratorio</strong>; non può
+essere nel futuro. È la data stampata sulla prescrizione. Il <strong>numero</strong> dell&#39;ordine e il suo anno
+<strong>non cambiano</strong> cambiando la data;</li>
+<li><strong>Data di consegna richiesta</strong> (proposta da oggi più i giorni di lavorazione del laboratorio);</li>
+<li><strong>Scansione intraorale inviata</strong> con la data, <strong>Impronte tradizionali</strong>: spuntandole compaiono
+<strong>Rilevate il</strong> (proposto oggi), <strong>Rilevate in:</strong> (scelta rapida <strong>Alginato</strong> o <strong>Silicone</strong>,
+oppure un testo libero come «polietere» o «silicone per addizione») e <strong>Disinfettate con</strong>
+(proposto il metodo predefinito delle impostazioni, modificabile). Togliendo la spunta il
+materiale si cancella;</li>
+<li><strong>Istruzioni per il laboratorio</strong> e <strong>Informazioni cliniche utili</strong> (le scrive solo chi ha il
+permesso delle prescrizioni);</li>
+<li>per ogni lavoro: il lavoro del listino o una descrizione, gli elementi, il materiale, il <strong>tipo
+di lega</strong>, il <strong>colore</strong> (scala VITA classical o VITA 3D-Master, la tinta, comprese le bleach, e le
+note), le caratteristiche di progettazione, il <strong>costo</strong> (vuoto = dal listino; solo con il permesso
+dei costi) e, per un lavoro su impianto, <strong>Su impianto</strong> (sistema, piattaforma, connessione,
+avvitata o cementata, moncone). <strong>Aggiungi un lavoro</strong> ne mette un altro nello stesso ordine;</li>
+<li>due parti che si aprono solo quando servono: <strong>Paziente e precauzioni</strong> (bruxista, altri
+dispositivi presenti, precauzioni nella fabbricazione come le allergie ai metalli, forma del viso;
+i primi tre con il permesso delle prescrizioni) e <strong>Materiali e registrazioni</strong> (foto, ceratura,
+modelli, registrazioni occlusali).</li>
+</ul>
+<p>Un ordine in bozza si modifica aprendolo; <strong>Annulla l&#39;ordine</strong> chiede il motivo.</p>
+<p><strong>I numeri degli ordini:</strong> con il numero progressivo acceso, ogni ordine prende il suo numero quando
+viene creato. Il numero di un ordine annullato <strong>resta suo</strong> e non viene dato a un altro ordine; un
+ordine che non si riesce a creare (per un errore) non consuma nessun numero.</p>
+<h2 id="la-prescrizione">La prescrizione</h2>
+<p>La prescrizione è il foglio per il laboratorio che accompagna il lavoro (dispositivo medico su
+misura). Enident la prepara in PDF dall&#39;ordine salvato.</p>
+<ol>
+<li>Apri l&#39;ordine e, nella parte <strong>Prescrizione</strong>, premi <strong>Genera prescrizione</strong>. Le modifiche
+all&#39;ordine non ancora salvate si salvano prima, così la prescrizione le comprende; se il
+salvataggio non riesce, la prescrizione non si genera e compare il motivo. Lo stesso vale per i
+passaggi come <strong>Segna inviato</strong>.</li>
+<li>Premi <strong>Stampa</strong> per vederla, stamparla o scaricarla.</li>
+</ol>
+<p>In alto due colonne: <strong>Mittente</strong> (il prescrittore con l&#39;iscrizione all&#39;Albo e lo studio con
+indirizzo, telefono, partita IVA e codice fiscale dei dati fiscali) e <strong>Destinatario</strong> (il
+laboratorio con partita IVA, numero di registrazione, indirizzo, telefono e PEC). Poi il paziente
+(con sesso ed età, se l&#39;impostazione è accesa, e «Bruxista»), lo schema dei denti con gli elementi
+evidenziati, i lavori con materiale, lega, colore e «Su impianto», le istruzioni, le informazioni
+cliniche (solo se scritte), i materiali allegati con «Impronte tradizionali in alginato rilevate
+il … e disinfettate con …» (solo le parti compilate; il materiale com&#39;è scelto o scritto), le registrazioni, la tabella <strong>1ª, 2ª, 3ª prova
+per</strong> e <strong>Consegna per</strong> (dalle date degli appuntamenti collegati o dal rientro atteso), la richiesta
+della dichiarazione di conformità, luogo, data e firma. Non riporta mai i prezzi, né la data di
+nascita, il codice fiscale o i recapiti del paziente.</p>
+<p>Il file è un PDF/A, adatto anche alla firma digitale con un programma esterno, e si salva tra i
+<strong>Documenti</strong> del paziente; negli elenchi degli ordini l&#39;icona <strong>PDF</strong> la apre.</p>
+<ul>
+<li><strong>In bozza</strong> puoi correggere l&#39;ordine e premere <strong>Rigenera prescrizione</strong>: la nuova sostituisce la
+precedente.</li>
+<li><strong>Iscrizione all&#39;Albo:</strong> se il prescrittore non l&#39;ha, secondo l&#39;impostazione la prescrizione non
+si genera (con il rimando a Impostazioni → Operatori) oppure si genera con un avviso.</li>
+<li><strong>Prescrizione firmata:</strong> se la firmi a mano, scansionala e premi <strong>Carica prescrizione firmata</strong>
+(PDF, JPEG o PNG, fino a 20 MB).</li>
+<li><strong>Eliminazione:</strong> la prescrizione dell&#39;ordine (e la sua copia firmata) non si elimina finché
+l&#39;ordine non è annullato. Quelle inviate e poi superate restano tra i documenti e le elimina solo
+il <strong>proprietario</strong> o chi ha il permesso <strong>Eliminare le prescrizioni al laboratorio inviate e
+superate</strong>. Una prescrizione eliminata non compare più: niente icona <strong>PDF</strong> né <strong>Stampa</strong>, finché
+non se ne genera una nuova.</li>
+</ul>
+<p>Il testo della prescrizione si cambia in <strong>Impostazioni → Modulistica documenti → Altri documenti</strong>,
+modello <strong>Prescrizione al laboratorio</strong>, con l&#39;anteprima.</p>
+<h2 id="seguire-il-lavoro">Seguire il lavoro</h2>
+<p>Nella finestra dell&#39;ordine la parte <strong>Passaggi</strong> segue il lavoro dalla partenza alla consegna:</p>
+<div class="tabella"><table>
+<thead>
+<tr>
+<th>Passaggio</th>
+<th>Quando</th>
+<th>Stato dopo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Segna inviato</strong></td>
+<td>il lavoro parte per il laboratorio</td>
+<td>in lavorazione</td>
+</tr>
+<tr>
+<td><strong>Rientrato per la prova</strong></td>
+<td>torna per una prova in bocca</td>
+<td>in prova</td>
+</tr>
+<tr>
+<td><strong>Rinviato con le correzioni</strong></td>
+<td>riparte dopo la prova</td>
+<td>in lavorazione</td>
+</tr>
+<tr>
+<td><strong>Rientrato finito</strong></td>
+<td>il lavoro è pronto</td>
+<td>pronto</td>
+</tr>
+<tr>
+<td><strong>Consegnato al paziente</strong></td>
+<td>il lavoro è messo in bocca</td>
+<td>consegnato</td>
+</tr>
+</tbody></table>
+</div><ol>
+<li>Premi il pulsante del passaggio (Enident propone solo quelli possibili).</li>
+<li>Controlla giorno e ora (proposti adesso).</li>
+<li>Per un invio o un rinvio scegli, se vuoi, il <strong>rientro atteso</strong> (vuoto: oggi più i giorni di
+lavorazione) e l&#39;<strong>appuntamento previsto</strong> per la prova o la consegna, tra quelli futuri del
+paziente. Se non c&#39;è ancora, <strong>Salva e prenota</strong> porta in agenda e collega l&#39;appuntamento creato.</li>
+<li>Le <strong>note</strong> (le correzioni per il laboratorio) le scrive chi ha il permesso delle prescrizioni.</li>
+<li>Premi <strong>Salva</strong>.</li>
+</ol>
+<p>Un passaggio sbagliato si toglie con <strong>Annulla l&#39;ultimo passaggio</strong> (solo l&#39;ultimo, entro 24 ore).
+<strong>Annulla l&#39;ordine</strong> è anch&#39;esso un passaggio, possibile finché il lavoro non è consegnato.</p>
+<p><strong>Dopo l&#39;invio</strong> l&#39;ordine si modifica ancora: data di consegna, scansione, impronte e materiali
+subito; lavori, testi clinici e prescrittore con una conferma, perché serve una nuova prescrizione
+(quella inviata resta tra i documenti). Il laboratorio non si cambia più.</p>
+<p><strong>Avvisi in agenda.</strong> Se mancano meno ore di quelle dell&#39;impostazione all&#39;appuntamento collegato e il
+lavoro non è rientrato, sull&#39;appuntamento compare l&#39;icona rossa con il dente e l&#39;orologio. Nel
+dettaglio dell&#39;appuntamento il riquadro <strong>Laboratorio</strong> mostra l&#39;ordine e i pulsanti per segnare il
+rientro. I lavori in ritardo (anche con il rientro atteso già passato) sono nella barra <strong>In
+sospeso</strong>, scheda <strong>Laboratorio</strong>.</p>
+<p>Creando un appuntamento di un tipo «Lavoro di laboratorio» per un paziente con un lavoro in
+laboratorio senza appuntamento, Enident propone di collegarli (<strong>Collega</strong> o <strong>Non collegare</strong>). Se
+l&#39;appuntamento collegato viene spostato l&#39;avviso si ricalcola; se viene annullato il collegamento si
+toglie.</p>
+<h2 id="la-dichiarazione-di-conformità">La dichiarazione di conformità</h2>
+<p>Per ogni dispositivo su misura il laboratorio rilascia la dichiarazione di conformità (allegato XIII
+del Regolamento europeo 2017/745), spesso con il lavoro finito, a volte dopo la consegna.</p>
+<ol>
+<li>Apri l&#39;ordine (inviato, non in bozza né annullato) e, nel riquadro <strong>Dichiarazione di
+conformità</strong>, premi <strong>Carica dichiarazione</strong>.</li>
+<li>Scegli un PDF, oppure una o più foto (JPEG o PNG) che Enident unisce in un PDF; al massimo 20 MB.</li>
+<li>La dichiarazione va nei documenti del paziente; un nuovo caricamento la sostituisce (quella di
+prima resta nella cronologia come «Sostituita il …»).</li>
+</ol>
+<p><strong>Dai al paziente:</strong> <strong>Stampa</strong> apre la finestra di stampa, <strong>WhatsApp</strong> la manda come gli altri PDF.</p>
+<p><strong>Consegna senza dichiarazione:</strong> segnando «Consegnato al paziente» senza la dichiarazione Enident
+chiede la conferma. L&#39;ordine ha allora l&#39;etichetta <strong>Dichiarazione mancante</strong> e compare tra le
+dichiarazioni mancanti (In sospeso, scheda Laboratorio; pagina Laboratori, scheda <strong>Dichiarazioni
+mancanti</strong>), con un avviso nella scheda del paziente finché non la carichi.</p>
+<p><strong>Conservazione:</strong> la dichiarazione non si elimina a mano, nemmeno dal titolare, e resta anche con
+la cancellazione definitiva del paziente, come le fatture (regola in attesa di conferma dal
+consulente privacy).</p>
+<h2 id="la-pagina-laboratori">La pagina Laboratori</h2>
+<ul>
+<li><strong>Ordini:</strong> tutti gli ordini dello studio, con i filtri per stato, laboratorio, prescrittore e
+periodo di creazione. Per ogni ordine stato, prescrizione, «atteso il» (in <strong>rosso</strong> se il rientro
+atteso è passato) e il <strong>prossimo passaggio</strong>.</li>
+<li><strong>Dichiarazioni mancanti:</strong> la stessa lista della barra In sospeso.</li>
+<li><strong>Laboratori:</strong> anagrafica e listino.</li>
+<li><strong>Costi e fatture:</strong> solo con il permesso dei costi (vedi sotto).</li>
+</ul>
+<p>In tutti gli elenchi degli ordini (Ordini, Dichiarazioni mancanti, Costi e fatture e la scheda
+Laboratorio della barra In sospeso) il <strong>nome del paziente</strong> apre la sua scheda direttamente su
+<strong>Laboratorio</strong>; accanto a ogni ordine c&#39;è la sua data.</p>
+<p>Nella scheda <strong>Laboratorio</strong> del paziente ci sono i suoi ordini, con lo stato, il rientro atteso e il
+prossimo passaggio, e <strong>Nuovo ordine</strong>.</p>
+<h2 id="i-costi-nei-compensi">I costi nei compensi</h2>
+<p>Con i compensi dei collaboratori, il costo dei lavori di laboratorio collegati a una prestazione del
+piano prende il posto del costo standard, per i collaboratori la cui regola toglie i costi; il costo
+scritto a mano sull&#39;esecuzione vale comunque di più. Più ordini sulla stessa prestazione si sommano;
+un lavoro dell&#39;ordine senza prestazione si divide tra le prestazioni dell&#39;ordine in proporzione al
+prezzo; un ordine annullato non conta più; gli ordini liberi restano un costo dello studio. Nel
+resoconto dei compensi il costo ha accanto «laboratorio», con il laboratorio e l&#39;ordine.</p>
+<h2 id="costi-e-fatture-del-laboratorio">Costi e fatture del laboratorio</h2>
+<p>Con il permesso dei costi, nella pagina <strong>Laboratori</strong> la scheda <strong>Costi e fatture</strong> ha in alto il
+periodo (come nella contabilità) e il laboratorio, oppure tutti:</p>
+<ul>
+<li><strong>Da fatturare:</strong> i lavori rientrati che il laboratorio non ha ancora fatturato, di qualunque
+periodo, dal più vecchio, con i giorni passati dal rientro e il totale per laboratorio;</li>
+<li><strong>Lavori del periodo:</strong> i lavori rientrati finiti nel periodo, con data del rientro, paziente,
+ordine, elementi, costo e fattura («n. 12 del 05/06/2026», «da fatturare» o «senza fattura»);</li>
+<li><strong>Fatture registrate</strong>, con l&#39;importo e quanti lavori comprendono.</li>
+</ul>
+<p>Le fatture dei laboratori servono a sapere cosa è stato fatturato: non sono documenti contabili.</p>
+<ol>
+<li>In <strong>Da fatturare</strong> spunta i lavori della fattura, tutti dello stesso laboratorio.</li>
+<li>Premi <strong>Segna come fatturati</strong>.</li>
+<li>Scrivi numero, data e importo (e, se vuoi, una nota), oppure scegli <strong>Aggiungi a una fattura già
+registrata</strong>.</li>
+<li>Un importo diverso dalla somma dei costi, o numero e data già usati per lo stesso laboratorio,
+danno solo un avviso.</li>
+</ol>
+<p>Una fattura si annulla entro 24 ore con <strong>Annulla</strong>; dopo, <strong>Togli dalla fattura</strong> toglie un lavoro
+alla volta, e una fattura rimasta vuota si elimina. Un lavoro che il laboratorio non fattura
+(rifacimento in garanzia, lavoro gratuito) si segna <strong>Senza fattura</strong> con il motivo; <strong>Togli il
+segno</strong> lo riporta da fatturare. Nell&#39;ordine rientrato la parte <strong>Fatture del laboratorio</strong> dice la
+fattura di ogni lavoro. <strong>Esporta CSV</strong> scarica le due liste per Excel.</p>
+<h2 id="sul-telefono">Sul telefono</h2>
+<p>Nella scheda <strong>Laboratorio</strong> del paziente gli ordini si vedono in sola lettura: laboratorio, lavori,
+stato, rientro atteso e «Dichiarazione mancante». Per un ordine in lavorazione, chi gestisce i
+lavori ha <strong>Rientrato per la prova</strong> e <strong>Rientrato finito</strong>, con una conferma. Dal telefono non si
+creano ordini e non si vedono costi né testi clinici.</p>
+<h2 id="permessi">Permessi</h2>
+<p>Nella finestra <strong>Permessi</strong> di ogni membro, nell&#39;area Laboratori:</p>
+<ul>
+<li><strong>Vedere</strong> e <strong>gestire i lavori dei laboratori</strong> (ordini, passaggi, prescrizioni, dichiarazioni,
+anagrafica e listino senza prezzi);</li>
+<li><strong>Vedere e modificare i prezzi e i costi</strong>, comprese le fatture del laboratorio (di base solo
+titolare e amministratori);</li>
+<li><strong>Scrivere istruzioni e informazioni cliniche degli ordini</strong> (di base anche medici e segreteria);</li>
+<li><strong>Eliminare le prescrizioni al laboratorio inviate e superate</strong> (di base solo il titolare);</li>
+<li><strong>Cambiare la data degli ordini al laboratorio</strong> (di base titolare e amministratori).</li>
+</ul>
+<hr>
+<p><a href="18-leggi-cie.html">← Leggere un documento d&#39;identità</a> · <a href="index.html">Indice</a></p>
+<p class="versione">Guida aggiornata alla versione 2.0.25 di Enident.</p>
+</main>
+<footer>
+  <span>© <span id="anno"></span> Francesco Paolo Enia</span>
+  <a href="./">Indice della guida</a>
+  <a href="/download/">Scarica l'app</a>
+  <a href="/termini">Termini di servizio</a>
+  <a href="/privacy">Informativa privacy</a>
+</footer>
+<script>document.getElementById('anno').textContent=new Date().getFullYear();</script>
+</body>
+</html>

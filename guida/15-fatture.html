@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>15. Fatture – Guida di Enident</title>
+<meta name="description" content="Guida di Enident, l'agenda per studi dentistici: 15. Fatture.">
+<link rel="icon" type="image/svg+xml" href="/icona.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/stile.css">
+<style>
+main{max-width:52rem}
+.brand{max-width:52rem;display:flex;gap:.6rem;align-items:baseline}
+.brand .sez{font-weight:500;color:var(--ink)}
+footer{max-width:52rem}
+main img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:.5rem;box-shadow:0 1px 3px rgba(34,27,22,.08)}
+main p img{vertical-align:top;margin:0 .4rem .4rem 0}
+a.img{display:inline-block}
+main a{overflow-wrap:anywhere}
+code{background:#FFF4EC;border-radius:.25rem;padding:.05rem .3rem;font-size:.9em}
+pre{background:#FFF4EC;border-radius:.5rem;padding:.8rem 1rem;overflow-x:auto;white-space:pre-wrap}
+pre code{padding:0;background:none}
+blockquote{background:#FFF4EC;border-left:4px solid var(--brand);padding:.6rem 1rem;margin:1rem 0;border-radius:0 .5rem .5rem 0}
+blockquote p{margin:.3rem 0}
+.tabella{overflow-x:auto}
+h3{font-size:1.08rem;margin:1.6rem 0 .4rem}
+h4{font-size:1rem;margin:1.3rem 0 .3rem}
+hr{border:0;border-top:1px solid var(--line);margin:2.5rem 0 1rem}
+.versione{color:var(--ink-soft);font-size:.9rem}
+</style>
+</head>
+<body>
+<header><div class="brand"><a href="/">Enident</a><a class="sez" href="./">Guida</a></div></header>
+<main>
+<!-- flag: fiscale -->
+<h1 id="15-fatture">15. Fatture</h1>
+<p>Enident emette le <strong>fatture</strong> (e, senza partita IVA, le ricevute per prestazione occasionale) sulle
+prestazioni dei piani di cura, con il PDF da stampare o mandare al paziente.</p>
+<p>Le emette chi ha il permesso delle fatture (di norma titolare e amministratori). Le regole fiscali
+(IVA, imposta di bollo, ritenuta, Sistema Tessera Sanitaria) vanno <strong>confermate con il
+commercialista</strong>: Enident applica quelle che imposti.</p>
+<h2 id="prima-di-iniziare-i-dati-fiscali-dello-studio">Prima di iniziare: i dati fiscali dello studio</h2>
+<p><a class="img" href="img/impostazioni-fiscale.png"><img src="img/impostazioni-fiscale.png" alt="Impostazioni, Dati fiscali: chi emette le fatture e la sede" loading="lazy"></a></p>
+<p>In <strong>Impostazioni → Dati fiscali</strong>:</p>
+<ol>
+<li>Chi emette le fatture: ditta individuale, società o persona fisica; denominazione, partita IVA
+(non per la persona fisica), codice fiscale, regime (ordinario o forfettario), sede, IBAN.</li>
+<li><strong>Imposta di bollo</strong> proposta: addebitata al paziente, <strong>Marca da bollo sull&#39;originale</strong> oppure
+nessuna.</li>
+<li><strong>Emetti la fattura solo dopo il pagamento</strong> (acceso all&#39;inizio): la fattura si emette solo con
+un incasso collegato o registrato insieme.</li>
+<li>Le <strong>diciture</strong> stampate in fondo alla fattura (da cambiare solo se serve).</li>
+<li>La <strong>numerazione</strong>: se avevi già emesso fatture con un altro programma, scrivi l&#39;ultimo numero
+usato quest&#39;anno, così Enident continua da lì.</li>
+</ol>
+<h2 id="il-referente-per-le-fatture">Il referente per le fatture</h2>
+<p>Se le fatture di un paziente vanno intestate a un&#39;altra persona (un genitore, il coniuge), nella
+scheda del paziente, sezione <strong>Amministrazione</strong>, scegli il <strong>Referente per le fatture</strong>: una persona
+collegata al paziente oppure una scritta a mano, con codice fiscale e indirizzo. Le fatture si
+intestano a lei e il paziente compare come beneficiario.</p>
+<h2 id="emettere-una-fattura-di-acconto-o-di-saldo">Emettere una fattura di acconto o di saldo</h2>
+<p><a class="img" href="img/fattura-dal-piano.png"><img src="img/fattura-dal-piano.png" alt="La finestra della fattura di saldo dal piano, con il numero 3 mancante e le prestazioni" loading="lazy"></a></p>
+<p>Nella finestra <strong>Contabilità</strong> del piano premi <strong>Fattura acconto</strong> o <strong>Fattura saldo</strong> (se hai
+selezionato delle prestazioni, la fattura parte da quelle).</p>
+<p>Prima di aprire la finestra l&#39;app controlla che ci siano i dati: dello studio e dell&#39;intestatario
+(codice fiscale e indirizzo). Se manca qualcosa compare l&#39;elenco, con <strong>Apri la scheda del
+paziente</strong> o <strong>Apri i dati fiscali</strong> per completarli.</p>
+<p>Nella finestra della fattura:</p>
+<ol>
+<li>In alto: <strong>Tipo di fattura</strong> (acconto o saldo), <strong>Numero</strong> (il prossimo della serie), <strong>Data</strong> e,
+per l&#39;acconto, <strong>Importo dell&#39;acconto</strong>.</li>
+<li><strong>Intestatario</strong>: il paziente, il referente, un genitore o tutore, oppure un&#39;altra persona. A
+fianco un riquadro verde dice che i dati ci sono; altrimenti l&#39;elenco di cosa manca.</li>
+<li><strong>Su quali prestazioni</strong>: per ogni prestazione prezzo, già fatturato, da fatturare e l&#39;importo
+<strong>In questa fattura</strong>.<ul>
+<li><strong>Acconto</strong>: l&#39;importo si divide da solo sulle prestazioni spuntate, in proporzione a quanto
+resta da fatturare. Ogni importo si può cambiare a mano; <strong>Ripartisci in proporzione</strong> rifà il
+calcolo. Se la somma non fa l&#39;importo dell&#39;acconto, <strong>Emetti fattura</strong> resta disattivato e dice
+perché.</li>
+<li><strong>Saldo</strong>: ogni prestazione spuntata parte con tutto quello che resta da fatturare.</li>
+</ul>
+</li>
+<li>In basso a sinistra <strong>Imposta di bollo</strong>, tracciabilità del pagamento e le righe della fattura
+(si possono cambiare, aggiungere righe e mettere l&#39;IVA a una riga).</li>
+<li><strong>Pagamento</strong>: un incasso già registrato da collegare, oppure <strong>Registra l&#39;incasso qui</strong> con il
+metodo, la data e, se servono, le <strong>Note dell&#39;incasso</strong> (come nella finestra dell&#39;incasso). La
+frase sotto dice l&#39;incasso che verrà registrato; va sulle stesse prestazioni e con gli stessi
+importi della fattura. Se l&#39;incasso collegato copre già le prestazioni e manca solo il bollo,
+i 2 € si aggiungono a quell&#39;incasso («di cui imposta di bollo»): non nasce un secondo incasso.</li>
+<li>A destra i <strong>Totali</strong> (esente IVA, imponibile, IVA, imposta di bollo, totale) e le <strong>Note</strong>
+stampate sulla fattura.</li>
+<li><strong>Anteprima PDF</strong> mostra la fattura com&#39;è, senza emetterla: al posto del numero c&#39;è
+«Anteprima» e la scritta «ANTEPRIMA – NON VALIDA». Non consuma numeri e non salva nulla.</li>
+<li>Premi <strong>Emetti fattura</strong>.</li>
+</ol>
+<p><strong>Il bollo addebitato al paziente.</strong> L&#39;incasso si registra con l&#39;importo delle <strong>prestazioni</strong>
+(per esempio 150 €). Se la fattura addebita al paziente il bollo (2 € sopra 77,47 € esenti) e
+l&#39;incasso collegato non lo comprende, alla pressione di <strong>Emetti fattura</strong> Enident chiede:
+«Il bollo di 2,00 € è a carico del paziente: l&#39;incasso diventa 152,00 €?».</p>
+<ul>
+<li><strong>Sì</strong>: l&#39;incasso sale di 2 €, che vanno sul bollo; la fattura è di 152 € ed è pagata.</li>
+<li><strong>No, il bollo è già nell&#39;incasso</strong> (solo con una riga, per esempio un acconto): l&#39;incasso resta
+com&#39;è e 2 € passano dalle prestazioni al bollo; la riga della fattura scende di 2 €.</li>
+<li><strong>Emetti senza incassare il bollo</strong>: come prima, la fattura resta da pagare per 2 €.</li>
+</ul>
+<p>Un incasso registrato con il bollo dentro non fa domande, sia con 2 € rimasti credito sia con
+tutti i 152 € sulle prestazioni: i 2 € vanno da soli sul bollo, le prestazioni restano pagate per
+150 € e la fattura è pagata. Lo stesso quando paghi una fattura già emessa con un incasso già
+registrato (<strong>Paga</strong>, «paga le fatture» o <strong>Abbina</strong>): se l&#39;incasso paga tutta la fattura, il bollo
+esce dalle prestazioni. Un pagamento parziale non tocca il bollo. Con il bollo a carico dello studio (marca sull&#39;originale) o sotto la soglia nulla
+cambia. Le fatture già emesse restano come sono.</p>
+<p><strong>«Sembra un doppione».</strong> Se negli ultimi 10 minuti è già stata emessa una fattura con lo stesso
+intestatario, lo stesso totale e la stessa data, magari da un&#39;altra postazione, Enident lo dice
+prima di emettere (con l&#39;ora, chi l&#39;ha emessa, l&#39;importo e il numero). <strong>Annulla</strong> lascia la
+finestra aperta senza consumare numeri; <strong>Registra comunque</strong> la emette lo stesso. Lo stesso vale
+per una nota di credito uguale sulla stessa fattura e per un pagamento uguale (importo e metodo)
+aggiunto alla stessa fattura.</p>
+<h3 id="numero-e-salto-di-numero">Numero e salto di numero</h3>
+<p>Il numero proposto è il prossimo della serie. Se ne scrivi uno più alto l&#39;app avvisa del salto e
+chiede conferma; un numero già usato non è ammesso, e la data deve essere coerente con le fatture
+prima e dopo.</p>
+<h3 id="numeri-mancanti">Numeri mancanti</h3>
+<p>Se nella serie dell&#39;anno mancano dei numeri (saltati, o di fatture eliminate) la finestra della
+fattura nuova lo dice, per esempio «Manca il numero 12 (e 15)», e propone due scelte:</p>
+<ul>
+<li><strong>Usa il numero 12</strong>: la fattura prende quel numero e una data tra quella della fattura prima e
+quella dopo (la data si sistema da sola se la tua non ci sta);</li>
+<li><strong>Continua con il prossimo</strong>: come sempre, con il numero dopo l&#39;ultimo.</li>
+</ul>
+<p>I numeri fino all&#39;«ultimo numero già usato» scritto nei dati fiscali e quelli delle fatture
+importate dal vecchio gestionale non si propongono.</p>
+<h2 id="fatture-non-pagate">Fatture non pagate</h2>
+<p>Con <strong>Emetti la fattura solo dopo il pagamento</strong> spento si può emettere una fattura senza incasso:
+resta <strong>non pagata</strong>. Nella Contabilità del piano c&#39;è l&#39;elenco delle fatture non pagate con
+<strong>Registra pagamento</strong>. Registrando un incasso su quelle prestazioni l&#39;app propone di usarlo per
+pagarle.</p>
+<h2 id="note-di-credito">Note di credito</h2>
+<p>Per correggere una fattura già emessa: nell&#39;elenco delle fatture, <strong>Nota di credito</strong>. Può essere
+<strong>totale</strong> (annulla tutta la fattura) o <strong>parziale</strong> (scrivi le righe da stornare). Una fattura si
+elimina solo se è l&#39;ultima della serie, senza note di credito e non inviata al Sistema TS.</p>
+<h3 id="il-proprietario-dello-studio">Il proprietario dello studio</h3>
+<ul>
+<li><strong>Elimina</strong> anche una fattura che non è l&#39;ultima: una finestra spiega cosa succede (il numero
+resta libero e sarà proposto come numero mancante, gli incassi tornano da fatturare, il PDF e il
+collegamento con le prestazioni si tolgono) e chiede il <strong>motivo</strong>, che resta nel registro delle
+attività. Non si può se la fattura è stata inviata al Sistema TS e non è ancora stata cancellata
+lì, o se ha note di credito: prima va annullato quello.</li>
+<li>Nella <strong>Modifica</strong> cambia anche la <strong>data</strong>: deve stare tra quella della fattura con il numero
+prima e quella con il numero dopo, e non nel futuro; se non ci sta, l&#39;app dice l&#39;intervallo
+ammesso.</li>
+</ul>
+<h2 id="la-pagina-contabilità-periodo-riepilogo-fatture-e-incassi">La pagina Contabilità: periodo, riepilogo, fatture e incassi</h2>
+<p><a class="img" href="img/contabilita-riepilogo.png"><img src="img/contabilita-riepilogo.png" alt="La pagina Contabilità con il riepilogo delle fatture e degli incassi dell'anno" loading="lazy"></a></p>
+<p><a class="img" href="img/fatture-emesse.png"><img src="img/fatture-emesse.png" alt="La scheda Fatture emesse, con una nota di credito e le fatture dell'anno" loading="lazy"></a></p>
+<p><a class="img" href="img/contabilita-incassi.png"><img src="img/contabilita-incassi.png" alt="La scheda Incassi della pagina Contabilità" loading="lazy"></a></p>
+<p>Dalla Contabilità del piano, <strong>Tutte le fatture</strong>, oppure dalla voce <strong>Contabilità</strong> del menu. Questa
+pagina e il link <strong>Tutte le fatture</strong> li vede solo chi ha il permesso <strong>«Vedere la contabilità»</strong>: senza
+quel permesso la voce non compare e la pagina dice che non si ha il permesso.</p>
+<ol>
+<li><p>In alto scegli il <strong>periodo</strong>: <strong>Oggi</strong>, <strong>Questo mese</strong>, <strong>Mese scorso</strong>, <strong>Quest&#39;anno</strong> oppure
+<strong>Dal… al…</strong> (con le due date). Accanto c&#39;è l&#39;intervallo per esteso, per esempio «1 – 31 ottobre
+2026». Enident ricorda il periodo scelto su questo computer.</p>
+</li>
+<li><p>Il riquadro <strong>Fatture</strong> riassume i documenti emessi nel periodo (per data della fattura):</p>
+<ul>
+<li>il totale e quanti sono (fatture, ricevute, con ritenuta);</li>
+<li>esente IVA, imponibile e IVA, imposta di bollo;</li>
+<li>le <strong>note di credito</strong> del periodo, in negativo, e il <strong>totale netto</strong>;</li>
+<li><strong>Da incassare</strong>: quanto manca da pagare alle fatture emesse nel periodo.</li>
+</ul>
+<p>Una fattura stornata conta nel periodo in cui è stata emessa, la sua nota di credito in quello in
+cui è stata emessa la nota.</p>
+</li>
+<li><p>Il riquadro <strong>Incassi</strong> riassume gli incassi del periodo (per data dell&#39;incasso, senza gli
+annullati):</p>
+<ul>
+<li>il totale e quanti sono;</li>
+<li>l&#39;importo per metodo, con una barretta;</li>
+<li><strong>tracciabili</strong> e <strong>non tracciabili</strong> (contanti e «altro» non sono tracciabili);</li>
+<li><strong>già fatturati</strong> e <strong>da fatturare</strong>.</li>
+</ul>
+<p>I totali sono gli stessi della Contabilità dei piani; l&#39;imposta di bollo delle fatture è compresa.</p>
+</li>
+<li><p>Sotto ci sono quattro schede:</p>
+<ul>
+<li><strong>Da fatturare</strong>: gli incassi senza fattura, per emettere la fattura da uno o più incassi dello
+stesso paziente. Gli incassi si vedono 50 per volta con <strong>‹ ›</strong>; quelli scelti restano scelti
+cambiando pagina;</li>
+<li><strong>Fatture emesse</strong> nel periodo, per tipo, con <strong>Solo le non pagate</strong>, 50 per volta con il totale
+(«1–50 di 120») e <strong>‹ ›</strong> per le altre. Per ogni fattura: PDF,
+modifica, nota di credito, elimina (se si può) e, con le credenziali impostate, l&#39;invio al
+<strong>Sistema Tessera Sanitaria</strong> con il protocollo. Se il paziente ha un codice STP o ENI (invece
+del codice fiscale), l&#39;invio al Sistema TS è disattivato: queste fatture non si comunicano finché
+non lo decide il commercialista;</li>
+<li><strong>Incassi</strong> del periodo: data, paziente, piano, metodo, importo (con «di cui bollo» se c&#39;è) e la
+fattura, oppure «da fatturare» o «annullato». Filtra per <strong>Metodo</strong> e <strong>Solo da fatturare</strong>; un
+clic sul paziente o sul piano li apre;</li>
+<li><strong>Preventivi</strong> dello studio con la data nel periodo: data, numero (se c&#39;è), paziente, piano con
+la tipologia, totale, stato (in attesa, accettato, rifiutato, superato) e scadenza, in rosso se
+un preventivo in attesa è scaduto. Filtra per <strong>Stato</strong> e per <strong>Paziente</strong> (cognome e nome);
+un clic sul paziente apre la scheda, uno sul piano apre il piano. I preventivi cancellati non ci
+sono.</li>
+</ul>
+</li>
+<li><p><strong>Esporta CSV</strong>, nelle schede Incassi e Preventivi, scarica le stesse righe (periodo e filtri) in
+un file da aprire con Excel.</p>
+</li>
+</ol>
+<p>Il PDF di ogni fattura si salva anche nei documenti del paziente.</p>
+<h3 id="filtrare-per-tipologia-di-piano">Filtrare per tipologia di piano</h3>
+<p>Se lo studio ha delle tipologie dei piani, accanto al periodo c&#39;è il filtro <strong>Tipologia</strong>: una o più
+tipologie, più <strong>Senza tipologia</strong> (piani che non ne hanno) e <strong>Senza piano</strong> (fatture e incassi non
+legati a un piano). Vale per i due riquadri e per la scheda aperta sotto, ed Enident lo ricorda su
+questo computer.</p>
+<ul>
+<li>All&#39;inizio sono spuntate <strong>tutte</strong> (anche Senza tipologia e Senza piano), con <strong>Tutte</strong> spuntata:
+per escluderne una basta togliere la sua spunta, e <strong>Tutte</strong> si toglie da sola; rimettendo l&#39;ultima
+che mancava torna spuntata. Le tipologie sono in ordine alfabetico.</li>
+<li>Un clic su <strong>Tutte</strong> spunta tutto; se è già tutto spuntato, toglie tutte le spunte. Senza nessuna
+tipologia spuntata il filtro dice <strong>Nessuna</strong> e al posto dei dati compare l&#39;invito a spuntarne
+almeno una.</li>
+<li>Ogni sezione (il riquadro Fatture, il riquadro Incassi e la scheda sotto) ha anche un suo piccolo
+filtro, che parte da <strong>come in alto</strong>. Cambiato, vale solo per quella sezione, si vede evidenziato
+e <strong>Ripristina</strong> lo riporta come in alto. I filtri delle sezioni si azzerano lasciando la pagina.</li>
+<li>Una fattura conta con la tipologia del suo piano. Un incasso conta per la sua parte in ogni
+tipologia: la parte sulle prestazioni con la tipologia del piano di quelle prestazioni, il resto
+(credito, imposta di bollo) con il piano dell&#39;incasso, o in «Senza piano». Nell&#39;elenco degli incassi,
+sotto l&#39;importo, «di cui … nelle tipologie scelte»; il CSV ha la colonna «Tipologia».</li>
+</ul>
+<h2 id="le-fatture-del-vecchio-gestionale">Le fatture del vecchio gestionale</h2>
+<p>Se lo studio è passato a Enident dal vecchio gestionale, le sue fatture sono state importate con i
+pagamenti.</p>
+<ul>
+<li>Nell&#39;elenco hanno l&#39;etichetta <strong>vecchio gestionale</strong>, con il numero, l&#39;anno e la data di allora.</li>
+<li>Non hanno un PDF: al posto del pulsante c&#39;è «Fattura emessa con il vecchio gestionale: nessun PDF».
+Non si inviano al Sistema Tessera Sanitaria, perché le ha già comunicate il vecchio gestionale.</li>
+<li>Si possono modificare e stornare con una nota di credito come le altre, con l&#39;avviso «Emessa con il
+vecchio gestionale»; non si possono eliminare.</li>
+<li>Nella Contabilità del piano la fattura compare accanto al suo pagamento, con «(vecchio gestionale)».</li>
+<li>I pagamenti del vecchio gestionale di <strong>prima del 2026</strong> senza fattura non compaiono in <strong>Da
+fatturare</strong>: hanno l&#39;etichetta <strong>non fatturato (DOS)</strong>, e nel riquadro Incassi la riga <strong>Non
+fatturati nel vecchio gestionale</strong>. Quelli del 2026 senza fattura restano da fatturare.</li>
+<li>La numerazione del 2026 continua dopo l&#39;ultima fattura del vecchio gestionale.</li>
+</ul>
+<p>In fondo alla fattura c&#39;è il luogo con la data (per esempio «Palermo, lì 24/10/2026»): è il comune
+della sede fiscale. Si cambia nel modello «Fattura» in <strong>Impostazioni → Modulistica documenti</strong>,
+campo <strong>Luogo</strong>; vuoto vuol dire il comune.</p>
+<p class="versione">Guida aggiornata alla versione 2.0.25 di Enident.</p>
+</main>
+<footer>
+  <span>© <span id="anno"></span> Francesco Paolo Enia</span>
+  <a href="./">Indice della guida</a>
+  <a href="/download/">Scarica l'app</a>
+  <a href="/termini">Termini di servizio</a>
+  <a href="/privacy">Informativa privacy</a>
+</footer>
+<script>document.getElementById('anno').textContent=new Date().getFullYear();</script>
+</body>
+</html>

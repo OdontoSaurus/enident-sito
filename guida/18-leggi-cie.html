@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>18. Leggere un documento d'identità – Guida di Enident</title>
+<meta name="description" content="Guida di Enident, l'agenda per studi dentistici: 18. Leggere un documento d'identità.">
+<link rel="icon" type="image/svg+xml" href="/icona.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/stile.css">
+<style>
+main{max-width:52rem}
+.brand{max-width:52rem;display:flex;gap:.6rem;align-items:baseline}
+.brand .sez{font-weight:500;color:var(--ink)}
+footer{max-width:52rem}
+main img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:.5rem;box-shadow:0 1px 3px rgba(34,27,22,.08)}
+main p img{vertical-align:top;margin:0 .4rem .4rem 0}
+a.img{display:inline-block}
+main a{overflow-wrap:anywhere}
+code{background:#FFF4EC;border-radius:.25rem;padding:.05rem .3rem;font-size:.9em}
+pre{background:#FFF4EC;border-radius:.5rem;padding:.8rem 1rem;overflow-x:auto;white-space:pre-wrap}
+pre code{padding:0;background:none}
+blockquote{background:#FFF4EC;border-left:4px solid var(--brand);padding:.6rem 1rem;margin:1rem 0;border-radius:0 .5rem .5rem 0}
+blockquote p{margin:.3rem 0}
+.tabella{overflow-x:auto}
+h3{font-size:1.08rem;margin:1.6rem 0 .4rem}
+h4{font-size:1rem;margin:1.3rem 0 .3rem}
+hr{border:0;border-top:1px solid var(--line);margin:2.5rem 0 1rem}
+.versione{color:var(--ink-soft);font-size:.9rem}
+</style>
+</head>
+<body>
+<header><div class="brand"><a href="/">Enident</a><a class="sez" href="./">Guida</a></div></header>
+<main>
+<!-- flag: cie -->
+<h1 id="18-leggere-un-documento-didentità">18. Leggere un documento d&#39;identità</h1>
+<p>Con un <strong>lettore di smart card</strong> collegato al computer, Enident legge i dati dal chip della carta
+d&#39;identità elettronica (CIE), del passaporto elettronico o del permesso di soggiorno elettronico, e
+li porta nella scheda del paziente. Così niente errori di battitura su nome, codice fiscale,
+indirizzo e documento, e la foto della scheda arriva dal documento.</p>
+<h2 id="di-cosa-hai-bisogno">Di cosa hai bisogno</h2>
+<ul>
+<li>L&#39;<strong>app Enident installata su un computer Windows</strong>. Nella versione web il pulsante «Leggi
+documento» si vede ma è disattivato: dal browser non si può usare il lettore.</li>
+<li>Un <strong>lettore di smart card contactless</strong> (NFC) collegato via USB. Quello provato è il <strong>bit4id
+miniLector AIR NFC v3</strong>. Windows lo riconosce da solo, senza installare nulla: va bene un qualsiasi
+lettore contactless conforme allo standard PC/SC (CCID).</li>
+<li>Il <strong>documento del paziente</strong> e, per aprirne il chip, uno di questi:<ul>
+<li>per la <strong>CIE</strong>, il <strong>CAN</strong>: le 6 cifre in basso a destra sul fronte della carta;</li>
+<li>per un <strong>passaporto, un permesso di soggiorno o un altro documento</strong>, e anche per la CIE se il
+CAN non si legge, tre dati della <strong>zona a lettura ottica</strong>: numero del documento, data di
+nascita e data di scadenza.</li>
+</ul>
+</li>
+<li>Il ruolo di <strong>proprietario, amministratore o segreteria</strong>: chi modifica l&#39;anagrafica.</li>
+</ul>
+<h2 id="collegare-il-lettore">Collegare il lettore</h2>
+<ol>
+<li>Collega il lettore a una porta USB del computer e aspetta qualche secondo: Windows lo prepara da
+solo.</li>
+<li>Chiudi gli altri programmi che usano le smart card (per esempio quelli della firma digitale):
+mentre li usano, Enident non può leggere.</li>
+<li>Non serve scegliere il lettore. Se ne hai più d&#39;uno, Enident usa prima quello con un documento
+appoggiato, poi quello contactless.</li>
+</ol>
+<h2 id="leggere-il-documento">Leggere il documento</h2>
+<p><a class="img" href="img/cie-leggi.png"><img src="img/cie-leggi.png" alt="La finestra Leggi documento con il CAN della CIE" loading="lazy"></a></p>
+<ol>
+<li>Apri la scheda del paziente, oppure crea un nuovo paziente (anche dall&#39;agenda).</li>
+<li>In alto, accanto a «Salva», fai clic su <strong>Leggi documento</strong>.</li>
+<li>Scegli come aprire il chip.<ul>
+<li><strong>CIE (CAN)</strong>, la scheda che si apre per prima: scrivi il <strong>CAN</strong> (le 6 cifre non si vedono
+mentre le scrivi).</li>
+<li><strong>Passaporto o altro documento</strong>: scrivi <strong>numero del documento</strong>, <strong>data di nascita</strong> e <strong>data
+di scadenza</strong> come sono nella zona a lettura ottica (vedi <a href="#dove-trovare-i-dati-della-zona-a-lettura-ottica">Dove trovare i dati della zona a
+lettura ottica</a>). Se la scheda ha già la data
+di nascita, il numero o la scadenza del documento, i campi sono già compilati: controllali.</li>
+</ul>
+</li>
+<li><strong>Appoggia il documento sul lettore</strong>: la CIE intera, il passaporto aperto sulla pagina con la
+foto.</li>
+<li>Fai clic su <strong>Leggi</strong> e lascia il documento appoggiato: in un paio di secondi (qualcuno in più
+per un passaporto) Enident legge il chip.</li>
+</ol>
+<p>Un dato scritto male (una data impossibile, un numero con caratteri non validi) si segnala subito,
+prima di avvicinare il documento. Dopo ogni tentativo il CAN e i dati scritti si cancellano:
+Enident non li conserva.</p>
+<h2 id="dove-trovare-i-dati-della-zona-a-lettura-ottica">Dove trovare i dati della zona a lettura ottica</h2>
+<p>La zona a lettura ottica sono le righe di lettere, cifre e caratteri «&lt;» stampate in fondo al
+documento. Nella finestra, <strong>Dove si trovano</strong> mostra uno schema con i tre dati evidenziati.</p>
+<ul>
+<li><strong>Passaporto:</strong> due righe in fondo alla pagina con la foto. Nella seconda riga il <strong>numero</strong> è
+all&#39;inizio; poi, dopo la sigla dello Stato, la <strong>data di nascita</strong>, e dopo il sesso la <strong>data di
+scadenza</strong>.</li>
+<li><strong>CIE e permessi di soggiorno:</strong> tre righe sul retro. Nella prima il <strong>numero</strong>, dopo la sigla
+dello Stato. Nella seconda la <strong>data di nascita</strong> all&#39;inizio, e dopo il sesso la <strong>data di
+scadenza</strong>.</li>
+</ul>
+<p>Nella zona a lettura ottica le date sono scritte come anno, mese e giorno a due cifre (800102 è il
+2 gennaio 1980). Nella finestra si scrivono come tutte le altre date dell&#39;app.</p>
+<h2 id="dalla-lettura-alla-scheda">Dalla lettura alla scheda</h2>
+<p><a class="img" href="img/cie-conflitti.png"><img src="img/cie-conflitti.png" alt="La finestra Dati diversi dalla scheda: la residenza nella scheda e quella nel documento" loading="lazy"></a></p>
+<p><a class="img" href="img/cie-riepilogo.png"><img src="img/cie-riepilogo.png" alt="Il riepilogo Dati letti dal documento, con Documento verificato" loading="lazy"></a></p>
+<p>Enident confronta i dati del documento con quelli della scheda, campo per campo:</p>
+<ul>
+<li>un campo <strong>vuoto</strong> nella scheda si compila da solo;</li>
+<li>un campo <strong>uguale</strong> al documento non cambia; maiuscole, accenti e le grafie dei documenti
+stranieri contano come uguali (per esempio «Müller» e «MUELLER»);</li>
+<li>un campo <strong>diverso</strong> è un conflitto: Enident mostra prima il valore della scheda, poi quello del
+documento, e chiede <strong>Sostituisci</strong> o <strong>Lascia</strong>, un dato alla volta. Residenza e documento
+d&#39;identità si sostituiscono interi, per non mescolare due indirizzi o due documenti.</li>
+</ul>
+<p><strong>La foto.</strong> Se la scheda non ha una foto, la foto del documento diventa la foto della scheda. Se
+ce l&#39;ha, Enident mostra le due foto affiancate e chiede <strong>Sostituisci</strong> o <strong>Lascia</strong>. Se la foto
+del documento non si riesce a leggere, gli altri dati arrivano lo stesso.</p>
+<p><strong>Il riepilogo.</strong> Alla fine un riepilogo dice:</p>
+<ul>
+<li>il tipo di documento riconosciuto e lo Stato che l&#39;ha rilasciato;</li>
+<li>l&#39;esito della verifica di autenticità (sotto);</li>
+<li>cosa è stato compilato, sostituito o lasciato, e cosa è successo alla foto;</li>
+<li>i dati che il documento aveva ma che Enident non ha potuto leggere con certezza: restano come sono
+nella scheda e vanno controllati a mano. Il riepilogo dice quali sono, senza mostrarne il valore;</li>
+<li>l&#39;avviso «Il nome potrebbe essere abbreviato nel documento», se il nome riempie tutto lo spazio
+della zona a lettura ottica: controllalo nella scheda.</li>
+</ul>
+<p><strong>Il salvataggio.</strong> Finché non fai clic su <strong>Salva</strong> non cambia nulla, nemmeno la foto: in cima
+alla scheda compare «Foto dal documento: si salva con la scheda», con <strong>Togli</strong> se non la vuoi. Se
+chiudi senza salvare, Enident chiede come sempre se salvare le modifiche.</p>
+<h2 id="la-verifica-di-autenticità">La verifica di autenticità</h2>
+<p>Durante la lettura Enident controlla che i dati del chip siano proprio quelli firmati dallo Stato
+che ha emesso il documento. Usa la firma digitale del documento e i certificati pubblici dello
+Stato, senza collegarsi a internet. Nel riepilogo compare uno di tre esiti:</p>
+<div class="tabella"><table>
+<thead>
+<tr>
+<th>Esito</th>
+<th>Che cosa vuol dire</th>
+<th>Cosa fare</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Documento verificato</strong> (verde)</td>
+<td>I dati sono quelli firmati dallo Stato</td>
+<td>Niente</td>
+</tr>
+<tr>
+<td><strong>Non è stato possibile verificare l&#39;autenticità del documento</strong> (arancione), con il motivo</td>
+<td>Dati diversi da quelli firmati, firma non valida o certificato non riconosciuto</td>
+<td>Confronta i dati con il documento che hai in mano prima di salvare</td>
+</tr>
+<tr>
+<td><strong>Verifica non disponibile per questo documento</strong> (grigio)</td>
+<td>Enident non ha i certificati dello Stato che l&#39;ha emesso: oggi ha solo quelli italiani</td>
+<td>È normale per i documenti stranieri: controlla i dati a vista</td>
+</tr>
+</tbody></table>
+</div><p>In tutti i casi i dati letti si possono usare: la verifica è un&#39;informazione in più, e resta
+registrata con la scheda.</p>
+<h2 id="cosa-si-legge-da-ogni-documento">Cosa si legge da ogni documento</h2>
+<div class="tabella"><table>
+<thead>
+<tr>
+<th>Dato</th>
+<th>CIE</th>
+<th>Passaporto italiano</th>
+<th>Permesso di soggiorno italiano</th>
+<th>Documento straniero</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Cognome e nome</td>
+<td>Sì</td>
+<td>Sì</td>
+<td>Sì</td>
+<td>Sì, come scritti nella zona a lettura ottica (senza accenti)</td>
+</tr>
+<tr>
+<td>Sesso</td>
+<td>Sì</td>
+<td>Sì</td>
+<td>Sì</td>
+<td>Sì, se M o F</td>
+</tr>
+<tr>
+<td>Data di nascita</td>
+<td>Sì</td>
+<td>Sì</td>
+<td>Sì</td>
+<td>Sì, se certa</td>
+</tr>
+<tr>
+<td>Codice fiscale</td>
+<td>Sì</td>
+<td>Se presente nel chip</td>
+<td>Se presente e coerente con i dati</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Luogo di nascita</td>
+<td>Sì</td>
+<td>Se presente nel chip</td>
+<td>Se presente nel chip</td>
+<td>Solo lo Stato, se scritto in modo riconoscibile</td>
+</tr>
+<tr>
+<td>Residenza</td>
+<td>Sì</td>
+<td>Se presente nel chip</td>
+<td>Se presente nel chip</td>
+<td>Solo un indirizzo italiano riconosciuto</td>
+</tr>
+<tr>
+<td>Tipo, numero e scadenza del documento</td>
+<td>Sì</td>
+<td>Sì</td>
+<td>Sì</td>
+<td>Sì</td>
+</tr>
+<tr>
+<td>Data e autorità di rilascio</td>
+<td>Sì</td>
+<td>Se presenti nel chip</td>
+<td>Se presenti nel chip</td>
+<td>Se presenti nel chip</td>
+</tr>
+<tr>
+<td>Stato di rilascio</td>
+<td>Italia</td>
+<td>Italia</td>
+<td>Italia</td>
+<td>Se riconosciuto</td>
+</tr>
+<tr>
+<td>Foto</td>
+<td>Sì</td>
+<td>Sì</td>
+<td>Sì</td>
+<td>Sì</td>
+</tr>
+</tbody></table>
+</div><p>Da scrivere a mano, quando il documento non li dà: recapiti, PEC, professione, e i dati che il
+riepilogo elenca come «non letti con certezza». I nomi scritti in alfabeti diversi dal nostro (per
+esempio cirillico o arabo) non si usano: Enident prende la forma in caratteri latini della zona a
+lettura ottica.</p>
+<h2 id="se-qualcosa-non-va">Se qualcosa non va</h2>
+<div class="tabella"><table>
+<thead>
+<tr>
+<th>Messaggio</th>
+<th>Cosa fare</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Nessun lettore di smart card collegato</td>
+<td>Collega il lettore e riprova.</td>
+</tr>
+<tr>
+<td>Nessuna carta sul lettore</td>
+<td>Appoggia il documento sul lettore e riprova.</td>
+</tr>
+<tr>
+<td>Nessuna carta appoggiata in tempo</td>
+<td>Appoggia il documento entro 30 secondi dal clic su «Leggi».</td>
+</tr>
+<tr>
+<td>La carta è stata tolta durante la lettura</td>
+<td>Lascia il documento appoggiato fino alla fine.</td>
+</tr>
+<tr>
+<td>Il CAN non corrisponde a questa carta</td>
+<td>Controlla le 6 cifre in basso a destra sul fronte.</td>
+</tr>
+<tr>
+<td>Il CAN è di 6 cifre</td>
+<td>Scrivi tutte e 6 le cifre.</td>
+</tr>
+<tr>
+<td>I dati non corrispondono a questo documento</td>
+<td>Controlla numero, data di nascita e scadenza nella zona a lettura ottica.</td>
+</tr>
+<tr>
+<td>I dati della zona a lettura ottica non sono validi</td>
+<td>Correggi il numero o le date indicate.</td>
+</tr>
+<tr>
+<td>Il servizio Smart Card di Windows non è attivo</td>
+<td>Chiedi a chi gestisce il computer di attivare il servizio «Smart Card».</td>
+</tr>
+<tr>
+<td>Un altro programma sta usando la carta</td>
+<td>Chiudi l&#39;altro programma (per esempio quello della firma digitale) e riprova.</td>
+</tr>
+<tr>
+<td>La carta ha risposto in modo inatteso</td>
+<td>Riprova appoggiando bene il documento al centro del lettore.</td>
+</tr>
+<tr>
+<td>Questa carta usa un protocollo che Enident non sa ancora leggere</td>
+<td>Inserisci i dati a mano e segnalacelo, con il codice tra parentesi.</td>
+</tr>
+<tr>
+<td>Lettura non riuscita</td>
+<td>Riprova; se l&#39;errore resta, inserisci i dati a mano.</td>
+</tr>
+</tbody></table>
+</div><p>Dopo un errore puoi correggere il CAN o i dati e riprovare senza chiudere la finestra.</p>
+<h2 id="privacy-in-breve">Privacy in breve</h2>
+<ul>
+<li><strong>Cosa si salva:</strong> solo quello che confermi nella scheda e salvi, cioè i dati anagrafici, la foto
+e gli estremi del documento (tipo, numero, date, autorità e Stato di rilascio). Foto e numero del
+documento sono conservati cifrati.</li>
+<li><strong>Cosa non si salva mai:</strong> il CAN, il numero e le date scritti per aprire il chip, e tutto il
+resto del chip. Fino al salvataggio i dati letti restano solo sul computer dello studio.</li>
+<li><strong>Cosa non si legge:</strong> le impronte digitali e l&#39;identità digitale (CIE ID).</li>
+<li><strong>La traccia:</strong> al salvataggio resta registrato che i dati vengono da un documento, con il tipo di
+documento, i nomi dei campi presi, se la foto è stata sostituita e l&#39;esito della verifica. Non
+resta registrato nessun valore.</li>
+<li>La lettura è facoltativa: se il paziente preferisce, i dati si inseriscono a mano dal documento.
+Lo studio informa i pazienti con la propria informativa privacy.</li>
+</ul>
+<h2 id="domande-frequenti">Domande frequenti</h2>
+<p><strong>Il documento non si legge.</strong>
+Appoggialo al centro del lettore, fermo, e lascialo lì fino alla fine. Il passaporto va aperto
+sulla pagina con la foto (in alcuni il chip è nella copertina: prova a girarlo). Se il messaggio
+parla del CAN o dei dati, controllali.</p>
+<p><strong>Devo togliere la custodia?</strong>
+Sì, se è di metallo o schermata («anti-RFID»): blocca il chip. Le custodie di plastica sottile di
+solito vanno bene.</p>
+<p><strong>Il lettore risulta occupato.</strong>
+Un altro programma, spesso quello della firma digitale, sta usando le smart card. Chiudilo e
+riprova. Se non basta, scollega e ricollega il lettore.</p>
+<p><strong>Dalla versione web non funziona.</strong>
+È normale: il browser non può usare il lettore. Usa l&#39;app installata sul computer.</p>
+<p><strong>Il paziente è straniero e alcuni campi non si sono compilati.</strong>
+È voluto: Enident compila solo quello che legge con certezza, e il riepilogo dice cosa manca.
+Completa quei campi a mano guardando il documento.</p>
+<p class="versione">Guida aggiornata alla versione 2.0.25 di Enident.</p>
+</main>
+<footer>
+  <span>© <span id="anno"></span> Francesco Paolo Enia</span>
+  <a href="./">Indice della guida</a>
+  <a href="/download/">Scarica l'app</a>
+  <a href="/termini">Termini di servizio</a>
+  <a href="/privacy">Informativa privacy</a>
+</footer>
+<script>document.getElementById('anno').textContent=new Date().getFullYear();</script>
+</body>
+</html>

@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>13. Piani di cura – Guida di Enident</title>
+<meta name="description" content="Guida di Enident, l'agenda per studi dentistici: 13. Piani di cura.">
+<link rel="icon" type="image/svg+xml" href="/icona.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/stile.css">
+<style>
+main{max-width:52rem}
+.brand{max-width:52rem;display:flex;gap:.6rem;align-items:baseline}
+.brand .sez{font-weight:500;color:var(--ink)}
+footer{max-width:52rem}
+main img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:.5rem;box-shadow:0 1px 3px rgba(34,27,22,.08)}
+main p img{vertical-align:top;margin:0 .4rem .4rem 0}
+a.img{display:inline-block}
+main a{overflow-wrap:anywhere}
+code{background:#FFF4EC;border-radius:.25rem;padding:.05rem .3rem;font-size:.9em}
+pre{background:#FFF4EC;border-radius:.5rem;padding:.8rem 1rem;overflow-x:auto;white-space:pre-wrap}
+pre code{padding:0;background:none}
+blockquote{background:#FFF4EC;border-left:4px solid var(--brand);padding:.6rem 1rem;margin:1rem 0;border-radius:0 .5rem .5rem 0}
+blockquote p{margin:.3rem 0}
+.tabella{overflow-x:auto}
+h3{font-size:1.08rem;margin:1.6rem 0 .4rem}
+h4{font-size:1rem;margin:1.3rem 0 .3rem}
+hr{border:0;border-top:1px solid var(--line);margin:2.5rem 0 1rem}
+.versione{color:var(--ink-soft);font-size:.9rem}
+</style>
+</head>
+<body>
+<header><div class="brand"><a href="/">Enident</a><a class="sez" href="./">Guida</a></div></header>
+<main>
+<!-- flag: piani_cura -->
+<h1 id="13-piani-di-cura">13. Piani di cura</h1>
+<p>Il <strong>piano di cura</strong> raccoglie le prestazioni proposte a un paziente, con i prezzi del listino, e
+segue il lavoro fino alla fine: preventivo, accettazione, prestazioni eseguite. Si trova nella
+scheda del paziente, scheda <strong>Piani di cura</strong>.</p>
+<p>Lo vede chi ha il permesso di leggere i piani di cura (di norma titolare, amministratori, medici e
+segreteria); lo modifica chi ha il permesso di scriverli. La segreteria può anche preparare i
+preventivi e registrarne l&#39;accettazione.</p>
+<h2 id="lelenco-dei-piani">L&#39;elenco dei piani</h2>
+<p><a class="img" href="img/piani-elenco.png"><img src="img/piani-elenco.png" alt="La scheda Piani di cura: il riepilogo dei pagamenti, due alternative, un piano accettato e uno completato" loading="lazy"></a></p>
+<p>Nella scheda <strong>Piani di cura</strong> ci sono i piani del paziente, dal più recente per data di creazione.
+Per ogni piano: nome, stato (bozza, in attesa, accettato in giallo, completato in verde, non
+accettato, annullato), data, quante prestazioni sono eseguite e, se c&#39;è la contabilità, una riga con <strong>Listino</strong>,
+<strong>Sconto</strong> (solo se c&#39;è) e <strong>Preventivo</strong>, cioè il totale scontato, come nella pagina del piano.
+Per i piani accettati seguono quanto è pagato, quanto resta <strong>da pagare</strong> (in arancione solo se
+manca qualcosa) e il da pagare sull&#39;eseguito. Per i piani in bozza, in attesa, non accettati e
+annullati c&#39;è solo il pagato, se qualcosa è già stato pagato: finché il piano non è accettato non è
+dovuto nulla. I totali in cima alla scheda contano solo i piani accettati.</p>
+<p>Un piano completato dice anche quando: <strong>Completato il 12/11/2026</strong> è il giorno dell&#39;ultima
+prestazione eseguita (per i piani del vecchio gestionale, l&#39;ultima esecuzione importata). Accanto
+allo stato compare <strong>Saldato</strong> quando il piano ha un totale e non resta nulla da pagare; sparisce se
+torna qualcosa da pagare, per esempio aggiungendo una prestazione o annullando un incasso. «Saldato»
+lo vede solo chi vede la contabilità, e compare anche nel piano aperto e nella finestra
+<strong>Contabilità</strong>.</p>
+<ul>
+<li><strong>Ordina per</strong> cambia l&#39;ordine dell&#39;elenco (data di creazione o ultima modifica, dai più recenti
+o dai più vecchi); la scelta vale finché resti nella scheda.</li>
+<li><strong>Pagamenti</strong> (con la contabilità) mostra <strong>Tutti</strong>, solo i piani <strong>Da saldare</strong> (resta qualcosa da
+pagare) o solo quelli <strong>Saldati</strong>. I piani a zero e quelli non ancora accettati compaiono solo con
+«Tutti».</li>
+<li>I piani annullati e non accettati sono nascosti: <strong>Mostra anche annullati e non accettati</strong> li fa
+vedere.</li>
+<li>Il menu <strong>⋮</strong> di ogni piano (o il clic destro) ha le azioni: aprire, creare un&#39;alternativa,
+duplicare, riaprire, annullare, eliminare. Le azioni che non si possono fare sono grigie, con il
+motivo nel suggerimento.</li>
+</ul>
+<p>Più piani dello stesso gruppo sono <strong>alternative</strong> (per esempio un ponte o un impianto): stanno
+in un riquadro «Alternative». Quando il paziente ne accetta una, le altre diventano «non accettate».</p>
+<h2 id="creare-un-piano">Creare un piano</h2>
+<p><a class="img" href="img/piano-aperto.png"><img src="img/piano-aperto.png" alt="Un piano accettato aperto: totali, preventivo, note del piano e riassunto della contabilità" loading="lazy"></a></p>
+<ol>
+<li>Nella scheda <strong>Piani di cura</strong> premi <strong>Nuovo piano</strong>.</li>
+<li>Scrivi il nome (per esempio «Riabilitazione Arcata Superiore»), scegli il listino, la fascia di
+prezzo e il medico. Le note sono facoltative. Uscendo dal campo il nome prende la maiuscola
+iniziale di ogni parola; numeri romani e sigle restano maiuscoli («Impianti OPT Fase II»).</li>
+<li>Salva: il piano è in <strong>bozza</strong> e si apre.</li>
+</ol>
+<h3 id="la-tipologia-del-piano">La tipologia del piano</h3>
+<p>Come nel vecchio gestionale, un piano può avere una <strong>tipologia</strong> con la sua lettera (per esempio
+C = Cure, A = Igiene, I = Implantologia): serve a filtrare la contabilità e i report. Le tipologie
+dello studio si preparano in Impostazioni → Tipologie dei piani.</p>
+<ul>
+<li>Se lo studio ha <strong>almeno una tipologia attiva</strong>, ogni piano nuovo <strong>deve</strong> avere una tipologia:
+nella finestra <strong>Nuovo piano</strong> il campo <strong>Tipologia (obbligatoria)</strong> parte dalla tipologia
+<strong>predefinita</strong> (se c&#39;è); se non c&#39;è una predefinita parte vuoto e <strong>Crea piano</strong> resta spento
+finché non la scegli. Non c&#39;è più l&#39;interruttore «Tipologia obbligatoria» nelle impostazioni:
+l&#39;obbligo è automatico appena esiste una tipologia.</li>
+<li>Se lo studio <strong>non</strong> ha tipologie, nella finestra <strong>Nuovo piano</strong> il campo non compare e il piano
+si crea senza tipologia, come prima.</li>
+<li>Nel piano aperto, accanto al medico, il campo <strong>Tipologia</strong> la cambia: si salva subito, in ogni
+stato del piano, e non rende superato il preventivo.</li>
+<li>Nel campo <strong>Tipologia</strong> (nuovo piano, piano aperto, copia) le tipologie sono in ordine
+alfabetico. Con il campo selezionato, scrivere le prime lettere del nome sceglie la tipologia (per
+esempio «or» per Ortodonzia), come nelle tendine di Windows.</li>
+<li>Nell&#39;elenco dei piani la <strong>lettera colorata</strong> accanto al nome dice la tipologia (passando sopra con
+il mouse compare il nome).</li>
+<li>La copia e l&#39;alternativa di un piano prendono la tipologia dell&#39;originale; se l&#39;originale non ce
+l&#39;ha e lo studio ha delle tipologie, una finestra chiede di sceglierla.</li>
+<li>Chi usa ancora un&#39;app di prima (fino alla 2.0.22) crea i piani con la tipologia predefinita; se lo
+studio non ne ha una, l&#39;app chiede di aggiornarsi.</li>
+</ul>
+<h2 id="aggiungere-le-prestazioni">Aggiungere le prestazioni</h2>
+<p><a class="img" href="img/piano-aggiungi-prestazione.png"><img src="img/piano-aggiungi-prestazione.png" alt="La finestra Aggiungi prestazione con il dente 36 selezionato nello schema" loading="lazy"></a></p>
+<p>Nel piano aperto c&#39;è lo schema della bocca con i denti e, sotto, la tabella delle prestazioni.
+Lo schema mostra le prestazioni del piano; con <strong>Mostra lo stato attuale</strong> (sopra lo schema, spento di
+serie) aggiunge in grigio la situazione dell&#39;odontogramma del paziente. La scelta resta su questo
+computer per tutti i piani, e la stampa del piano parte da lì.</p>
+<ol>
+<li>Seleziona nello schema dove va la prestazione: un dente, più denti, le superfici di un dente, un
+quadrante, un sestante, un&#39;arcata, oppure niente (<strong>Bocca/Generale</strong>, per visite e igiene).
+Per più denti premi su un dente e <strong>trascina</strong> sugli altri: si selezionano tutti quelli che
+attraversi (dal 13 al 23 anche 12, 11, 21 e 22). Con <strong>Ctrl</strong> premuto si aggiungono a quelli già
+selezionati; <strong>Esc</strong> mentre trascini torna alla selezione di prima.
+Per le superfici di <strong>denti diversi</strong> (per esempio la vestibolare di cinque denti) premi <strong>Ctrl</strong>
+e clicca le superfici una per una, anche su denti diversi: aggiungendo una prestazione sulle
+superfici si crea <strong>una riga per dente</strong>, ognuna con le sue superfici, come aggiungendole dente
+per dente. Senza Ctrl un clic su una superficie sceglie solo quella del suo dente.</li>
+<li>Premi <strong>Aggiungi prestazione</strong>. In alto è indicata la <strong>Sede selezionata</strong>; sotto compaiono solo
+le prestazioni adatte a quello che hai selezionato (anche quelle che lo ammettono come sede in
+più: vedi <a href="#una-prestazione-su-più-tipi-di-sede">Una prestazione su più tipi di sede</a>). Puoi
+cercare nel listino per nome o sigla e, con <strong>Filtra per genere</strong>, mostrare solo i generi che ti
+interessano (<strong>Azzera</strong> toglie il filtro). Sotto le adatte, la sezione <strong>Altre prestazioni (sede
+diversa)</strong> raccoglie quelle che non vanno sulla sede scelta, ognuna con l&#39;indicazione di dove si
+applica: un clic su una di queste non la aggiunge, ma ti avvisa su quale sede va e propone
+<strong>Seleziona nel disegno</strong> per scegliere il punto giusto.</li>
+<li>Con più denti scegli se mettere <strong>una prestazione per ogni elemento</strong> oppure una sola per tutti;
+per i denti vicini <strong>Elementi uniti</strong> (un ponte, uno splintaggio), con il ruolo di ogni dente
+(pilastro o intermedio).</li>
+<li>Le prestazioni compaiono in rosso nello schema (da fare).</li>
+</ol>
+<p>Le modifiche non si scrivono subito: si accumulano tra le <strong>Modifiche non salvate</strong> e si scrivono
+tutte insieme con <strong>Salva</strong> (vedi <a href="#salvare-il-piano">Salvare il piano</a>).</p>
+<h3 id="cambiare-la-sede-di-una-prestazione">Cambiare la sede di una prestazione</h3>
+<p>Se una prestazione è sul dente sbagliato, apri il suo menu (<strong>⋮</strong> sulla riga, o il clic destro) e
+scegli <strong>Modifica sede</strong>: scegli il dente o la zona giusta. La finestra propone la sede che la
+prestazione ha nel listino («Si applica a»): per un&#39;otturazione le superfici di ogni dente, anche se
+la riga era sul dente intero. Si può fare per le prestazioni da eseguire e in corso, non per quelle
+già eseguite.</p>
+<p>Se la prestazione si può mettere su più tipi di sede (vedi sotto), in cima alla finestra c&#39;è
+<strong>Si applica a</strong>: scegli il tipo (per esempio da <strong>Bocca/Generale</strong> a <strong>Dente</strong>) e poi il dente o la zona.</p>
+<h3 id="una-prestazione-su-più-tipi-di-sede">Una prestazione su più tipi di sede</h3>
+<p>Di serie una prestazione va su un solo tipo di sede, quello di <strong>Si applica a</strong> nel listino
+(Impostazioni → Listino prestazioni, finestra della prestazione). Sotto c&#39;è <strong>Si può mettere anche
+su</strong>: spunta gli altri tipi ammessi. Per esempio una radiografia di <strong>Bocca/Generale</strong> che si mette
+anche su un <strong>Dente</strong>.</p>
+<ul>
+<li><strong>Si applica a</strong> resta la sede proposta. Nel piano la prestazione compare anche quando nello schema
+selezioni uno degli altri tipi: con un dente selezionato la riga va su quel dente, con niente
+selezionato sulla bocca.</li>
+<li><strong>Le superfici vanno solo con il dente</strong>: non si spuntano insieme a quadrante, sestante, arcata o
+Bocca/Generale (la casella è disattivata, con il motivo).</li>
+<li><strong>Il disegno</strong> è quello della prestazione dove va bene anche su quel tipo di sede (una radiografia
+ha la sua icona anche sul dente). Dove non va bene resta solo la sigla, senza esito
+sull&#39;odontogramma: per esempio una visita messa su un dente.</li>
+<li><strong>Il prezzo</strong> è quello della prestazione. Se nel listino il prezzo è per dente, una riga sulla
+bocca vale un elemento, cioè il prezzo una volta sola: correggilo nella riga se serve.</li>
+</ul>
+<h3 id="togliere-una-prestazione-già-pagata">Togliere una prestazione già pagata</h3>
+<p>Se sulla prestazione ci sono già dei pagamenti, <strong>Togli</strong> chiede dove vanno:</p>
+<ul>
+<li><strong>sulle altre prestazioni del piano</strong>, in proporzione a quanto resta da pagare (mai oltre il loro
+prezzo): è la scelta proposta;</li>
+<li><strong>su una prestazione scelta</strong>, fino a quanto resta da pagare;</li>
+<li><strong>credito del paziente</strong>.</li>
+</ul>
+<p>L&#39;incasso non cambia: cambia solo su quali prestazioni conta, e quello che non trova posto diventa
+credito del paziente. Una prestazione già fatturata non si toglie: prima riassocia le sue fatture
+alle altre prestazioni del piano (la finestra si apre da sola), oppure fai una nota di credito.</p>
+<h3 id="prezzi">Prezzi</h3>
+<p><a class="img" href="img/piano-cambia-totale.png"><img src="img/piano-cambia-totale.png" alt="La finestra Cambia totale di un piano in bozza" loading="lazy"></a></p>
+<p>Nel listino una prestazione senza prezzo in una fascia vale <strong>0 €</strong> in quella fascia: lasciando vuoto
+il prezzo si salva 0, così nel piano la riga ha sempre un prezzo (da correggere a mano se serve).</p>
+<p>Ogni riga ha il prezzo di listino e quello applicato (con l&#39;eventuale sconto). Con un clic sul
+prezzo lo cambi: un importo scritto a mano, oppure il prezzo di un&#39;altra fascia. Premendo
+<strong>Modifica il piano</strong> (con la matita, in alto a destra) si apre una finestra con le scelte, ognuna con
+una riga di spiegazione: <strong>Nome e medico del piano</strong>, <strong>Cambia listino</strong>, <strong>Cambia fascia</strong>,
+<strong>Cambia totale</strong>, <strong>Aggiorna dal listino</strong> (quando serve) e <strong>Aggiorna i disegni dal listino</strong>; quelle
+non disponibili per lo stato del piano sono disattivate con il motivo. Le prestazioni si aggiungono e
+si modificano direttamente nella tabella delle righe. <strong>Cambia totale</strong> è un nuovo totale o uno sconto in
+percentuale, ripartito sulle righe). In <strong>Cambia totale</strong>, <strong>In parti uguali</strong> divide la differenza
+in parti uguali: aggiungendo 1.000 € a un piano con 5 prestazioni ognuna sale di 200 €. Diminuendo,
+ognuna scende della stessa cifra ma mai sotto il suo minimo (zero, quanto è già pagato o fatturato,
+o, sul listino, il prezzo applicato): quello che una prestazione non può dare si divide tra le
+altre. I centesimi che non si dividono vanno alle prime righe. In una bozza, se nel frattempo il listino è cambiato, la riga
+dice «Oggi il listino dice …» con <strong>Aggiorna dal listino</strong>.</p>
+<p>Il prezzo si cambia anche sulle prestazioni <strong>in corso</strong> ed <strong>eseguite</strong>, nello stesso modo (poi
+<strong>Salva</strong>). Non si cambia invece sulle «Non eseguire».</p>
+<ul>
+<li><strong>Il limite:</strong> il prezzo non scende sotto quanto la prestazione è già <strong>pagata</strong> o <strong>fatturata</strong>.
+La finestra lo dice prima di applicare. Anche «Cambia totale» e «Cambia fascia» lo rispettano e,
+se il totale chiesto è troppo basso, dicono il totale minimo possibile.</li>
+<li><strong>Cosa si aggiorna da sé:</strong><ul>
+<li>il prezzo della prestazione nel diario;</li>
+<li>le rate del piano di pagamento;</li>
+<li>i compensi del collaboratore: se la prestazione è già in una liquidazione chiusa, la
+differenza va nella liquidazione successiva.</li>
+</ul>
+</li>
+<li><strong>Il preventivo:</strong> come per ogni cambio di prezzo, in un piano accettato si conferma che il
+preventivo è superato e il piano torna in bozza. Le prestazioni eseguite restano eseguite.</li>
+</ul>
+<h3 id="protesi-sullarcata">Protesi sull&#39;arcata</h3>
+<p>Per le protesi di un&#39;arcata intera, nel listino (<strong>Impostazioni → Listino prestazioni</strong>, finestra
+della prestazione, <strong>Cambia disegno</strong>, con «Si applica a» <strong>Arcata</strong>) ci sono tre disegni, ognuno con
+il suo esito sull&#39;odontogramma:</p>
+<ul>
+<li><strong>Protesi mobile</strong>: una fascia arrotondata attorno ai denti dell&#39;arcata;</li>
+<li><strong>Protesi fissa su impianti</strong> (Toronto, Columbus, protesi circolare su impianti): una protesi unica
+che copre le corone dell&#39;arcata, con una barra al colletto;</li>
+<li><strong>Overdenture (mobile su impianti)</strong>, su attacchi o su barra: la fascia tratteggiata, con la barra e
+un piccolo attacco su ogni impianto;</li>
+<li><strong>Protesi fissa con impianti</strong>, quando la prestazione comprende anche gli impianti (un Toronto
+bridge completo, spesso con 4, 6 o 8 impianti): la stessa protesi della fissa su impianti, ma i denti
+dell&#39;arcata non si vedono più e al loro posto ci sono sei impianti disegnati sugli elementi 2, 4 e 6
+di ogni lato. Gli impianti sono solo disegnati: non si segnano sui denti.</li>
+</ul>
+<p>Gli stati dei singoli denti restano salvati sotto la protesi: con le prime tre i denti mancanti e gli
+impianti si vedono ancora; con la protesi fissa con impianti si rivedono quando la protesi viene tolta.
+Sulla stessa arcata uno stesso tipo di protesi non si segna due volte nello stesso periodo; rifacendola
+dal piano, quella di prima si chiude. Una <strong>protesi fissa su impianti</strong>, una <strong>protesi fissa con
+impianti</strong> o un&#39;<strong>overdenture</strong> chiudono da sole la <strong>protesi mobile</strong> della stessa arcata, dal giorno
+in cui si segnano (dal piano o a mano nell&#39;odontogramma); eliminandole, la protesi mobile torna. Le altre
+combinazioni restano come sono (per esempio una protesi mobile segnata dopo una fissa non chiude la
+fissa). Con la fissa su impianti e la fissa con impianti sulla stessa arcata si vede quella con gli
+impianti sopra.</p>
+<p>«Proponi i disegni» le riconosce dal nome: «Toronto», «Columbus», «circolare su impianti» danno la
+protesi fissa su impianti; se il nome dice anche che gli impianti sono compresi («con impianti»,
+«completo», «impianti compresi», «+ impianti», «impianti + protesi») la protesi fissa con impianti;
+«overdenture» l&#39;overdenture.</p>
+<p>Per la <strong>protesi parziale</strong> (lo scheletrato) ci sono due disegni sul singolo dente:</p>
+<ul>
+<li><strong>Elemento di protesi parziale</strong>: il dente finto al posto di quello mancante, una corona con la sella
+sotto, senza radici (come l&#39;intermedio di un ponte); si segna solo su un dente mancante;</li>
+<li><strong>Gancio di protesi parziale</strong>: una stanghetta attorno alla corona del dente che regge la protesi; il
+dente resta disegnato con le sue radici, e il gancio non si segna su un dente mancante.</li>
+</ul>
+<p>«Proponi i disegni» li riconosce dal nome: «elemento di protesi parziale», «elemento di scheletrato»,
+«dente per protesi parziale» l&#39;elemento, «gancio» o «ganci» il gancio. La protesi parziale intera
+(«protesi parziale superiore») resta la protesi mobile sull&#39;arcata.</p>
+<h3 id="disegni-dal-listino">Disegni dal listino</h3>
+<p>Ogni prestazione del piano tiene il disegno e l&#39;esito che aveva nel listino quando è stata
+aggiunta. Se poi cambi il disegno di una prestazione nel listino, nei piani di prima non cambia da
+solo. Per aggiornarli:</p>
+<ol>
+<li>Apri il piano (in bozza o accettato) e salva le modifiche in corso.</li>
+<li>Premi <strong>Modifica il piano</strong>, poi <strong>Aggiorna i disegni dal listino</strong>.</li>
+<li>La finestra dice quante prestazioni da eseguire o in corso cambiano. Le eseguite e le «Non
+eseguire», i prezzi, i denti e le superfici restano come sono.</li>
+<li>Premi <strong>Aggiorna i disegni</strong>.</li>
+</ol>
+<p>Se una prestazione nel listino ora si applica a un&#39;altra sede (per esempio al dente invece che alla
+bocca), la riga non si sposta: la finestra la conta tra quelle da sistemare a mano.</p>
+<h2 id="preventivo">Preventivo</h2>
+<p><a class="img" href="img/piano-genera-preventivo.png"><img src="img/piano-genera-preventivo.png" alt="La finestra Genera preventivo, con il modello e la modalità di pagamento" loading="lazy"></a></p>
+<ol>
+<li><p>Con il piano in bozza premi <strong>Genera preventivo</strong>: scegli il modello del documento e, se c&#39;è la
+contabilità, la modalità di pagamento.</p>
+</li>
+<li><p>Scegli come sarà il documento (le due caselle partono come dice il modello, vedi sotto):</p>
+<ul>
+<li><strong>Mostra solo il totale e lo sconto</strong>: le prestazioni restano elencate (dente, prestazione,
+quantità) ma senza il prezzo di ogni riga; in fondo restano listino, sconto e totale;</li>
+<li><strong>Aggiungi lo schema dentale</strong>: sopra le prestazioni c&#39;è lo schema dei denti con i disegni
+delle sole prestazioni del preventivo (otturazioni, corone, impianti, ponti, protesi…), nei
+colori dell&#39;app. I denti sono disegnati come denti normali: la situazione attuale del paziente
+(denti mancanti, corone o impianti che ha già) non c&#39;è, anche se nel piano è accesa <strong>Mostra lo
+stato attuale</strong>. Sotto lo schema non c&#39;è la legenda.</li>
+</ul>
+</li>
+<li><p>Con una modalità di pagamento a rate, sotto la scelta ci sono le rate da scrivere nel preventivo:</p>
+<ul>
+<li><strong>l&#39;importo</strong> di ogni rata si può arrotondare (per esempio 408 / 544 / 408 € diventano
+400 / 560 / 400 €): la somma resta sempre il totale, perché la differenza va sull&#39;ultima rata
+che non hai cambiato a mano. Se le hai cambiate tutte e la somma non torna, un avviso lo dice e
+il preventivo non si genera finché non correggi un importo;</li>
+<li><strong>il «quando»</strong> di ogni rata si scrive come deve comparire nel preventivo («alla consegna della
+protesi provvisoria»). Il tipo della rata (all&#39;accettazione, a metà delle cure, prima della fine
+dei lavori, a fine lavori) resta quello della modalità e decide quando la rata è dovuta;</li>
+<li>con gli importi cambiati, nel preventivo e nel piano di pagamento non compare più la
+descrizione della modalità («30% all&#39;inizio, 40% a metà cure…», che non sarebbe vera) ma
+«Pagamento in 3 rate», oppure il testo che scrivi nel campo che compare;</li>
+<li><strong>Ricalcola dalle percentuali</strong> riporta tutto ai valori della modalità.</li>
+</ul>
+<p>Sotto c&#39;è l&#39;anteprima del preventivo come sarà nel PDF. All&#39;accettazione le rate del piano di
+pagamento sono proprio quelle scritte qui, con i loro importi e testi.</p>
+</li>
+<li><p>Premi <strong>Genera preventivo</strong>: si apre subito il PDF, con <strong>Stampa</strong>, <strong>Scarica</strong> e l&#39;invio su
+WhatsApp. Il piano passa <strong>in attesa</strong> e il preventivo compare nell&#39;elenco dei preventivi del
+piano, con il numero e la scadenza.</p>
+</li>
+<li><p><strong>Visualizza</strong> lo riapre quando serve, sempre uguale (con le scelte fatte alla generazione);
+<strong>Carica copia firmata</strong> conserva la copia firmata dal paziente. Nell&#39;elenco dei preventivi i
+pulsanti principali (Visualizza, Accetta, Rifiuta, Modifica, Cancella) stanno sulla prima riga e,
+sotto, la copia firmata e l&#39;invio su WhatsApp.</p>
+</li>
+</ol>
+<p>Nel PDF ci sono nome, data di nascita e <strong>codice fiscale</strong> del paziente (se c&#39;è nella scheda) e lo
+spazio per la firma del paziente per accettazione; la firma del medico non c&#39;è più. Lo schema dentale
+si stampa sempre a colori, anche con <strong>Bianco e nero</strong> nelle stampe: il preventivo si dà al paziente
+così com&#39;è stato generato.</p>
+<p><strong>Numerazione:</strong> di solito ogni preventivo ha il suo numero dell&#39;anno («Preventivo n. 12/2026»). In
+<strong>Impostazioni → Modulistica documenti → Altri documenti</strong> si può spegnere <strong>Numerare i
+preventivi</strong>: i preventivi nuovi nascono senza numero («Preventivo del 15/06/2026»), quelli già
+numerati restano. Riaccendendola si continua dal numero successivo, senza riusare numeri. Lì, nel
+modello del preventivo, scegli anche come partono le due caselle di <strong>Genera preventivo</strong>.</p>
+<p>Modificando un piano che ha già un preventivo, l&#39;app avvisa: il preventivo di prima non vale più e
+ne servirà uno nuovo.</p>
+<p><strong>Aggiornare lo stesso preventivo:</strong> con un piano in attesa, chi può rigenerare i preventivi (vedi
+sotto) premendo <strong>Modifica il piano</strong> può scegliere tra:</p>
+<ul>
+<li><strong>Aggiorna lo stesso preventivo (stesso numero)</strong>: modifichi righe, prezzi e sconti e, al
+<strong>Salva</strong>, si apre <strong>Modifica il preventivo</strong> con le scelte di prima; con <strong>Salva le modifiche</strong> il
+preventivo resta lo stesso, con lo stesso numero e il PDF nuovo, e quello di prima resta nella
+cronologia dei documenti. Finché non lo aggiorni il preventivo è segnato <strong>Da rigenerare</strong> e non si
+può accettare;</li>
+<li><strong>Il preventivo non sarà più valido</strong>: come sempre, il piano torna in bozza e generi un preventivo
+nuovo, con un altro numero.</li>
+</ul>
+<h3 id="modificare-o-cancellare-un-preventivo">Modificare o cancellare un preventivo</h3>
+<p>Il titolare, gli amministratori e chi ha il permesso «Rigenerare i preventivi in attesa e cancellare
+quelli non accettati» (Impostazioni → Membri → Permessi) hanno due pulsanti in più nell&#39;elenco dei
+preventivi del piano:</p>
+<ul>
+<li><strong>Modifica</strong>, su un preventivo <strong>in attesa</strong>: apre la finestra <strong>Modifica il preventivo</strong>, già
+compilata con le scelte di allora (modello, modalità di pagamento con le rate e i testi scritti,
+solo il totale, schema dentale), tutte modificabili. Con <strong>Salva le modifiche</strong> lo rifà con le
+prestazioni e i prezzi di oggi del piano, con <strong>lo stesso numero</strong>: scegli se tenere <strong>la stessa
+data</strong> o mettere <strong>oggi</strong> (la scadenza si ricalcola), poi si apre il PDF nuovo. Il PDF di prima
+resta nei documenti del paziente.</li>
+<li><strong>Cancella</strong>, su un preventivo <strong>in attesa, rifiutato o superato</strong>, con il motivo (obbligatorio).
+Il preventivo sparisce dappertutto: dall&#39;elenco del piano, da Contabilità → Preventivi e dai
+documenti del paziente, con i suoi PDF e la copia firmata (la conferma lo dice). Resta solo la
+traccia nel registro delle attività. Cancellando quello in attesa il piano torna in bozza.</li>
+<li><strong>Il numero</strong> si riusa solo se il preventivo cancellato ha l&#39;ultimo numero dato: allora il
+prossimo preventivo lo riprende (cancellando di seguito il 12 e poi l&#39;11, il prossimo è l&#39;11). Un
+numero più vecchio (cancelli l&#39;8 quando l&#39;ultimo è il 12) resta vuoto e non si riusa mai, perché il
+paziente potrebbe averlo già su carta. La conferma dice quale dei due casi è.</li>
+<li>Un preventivo <strong>accettato</strong> non si cancella: da lui dipendono l&#39;accettazione del piano, il piano di
+pagamento e gli incassi. Per cambiarlo si genera un nuovo preventivo, che lo supera; quello
+superato si può cancellare.</li>
+</ul>
+<h2 id="accettazione">Accettazione</h2>
+<ul>
+<li>Dal preventivo: <strong>Accetta</strong> con la data. Il piano diventa <strong>accettato</strong>.</li>
+<li>Senza preventivo: in bozza <strong>Accetta senza preventivo</strong>, con la data e una nota.</li>
+<li><strong>Rifiuta</strong> segna il preventivo come rifiutato.</li>
+</ul>
+<p>Solo nei piani accettati si registrano le prestazioni eseguite e gli incassi.</p>
+<h3 id="riportare-in-bozza-un-piano-accettato">Riportare in bozza un piano accettato</h3>
+<p>Serve quando il piano è stato accettato per errore, quando il paziente ha iniziato le cure e poi
+chiede il preventivo scritto, o quando un preventivo già accettato va cambiato. Lo fanno il
+titolare e chi ha il permesso di gestire i preventivi (di solito gli amministratori).</p>
+<ol>
+<li>Apri il piano accettato e premi <strong>Riporta in bozza</strong> (se hai modifiche non salvate, prima salvale
+o annullale).</li>
+<li>La finestra dice cosa succede: quante prestazioni eseguite restano, quale preventivo diventa
+superato, quanti incassi e fatture restano e, se c&#39;è un piano di pagamento, quante rate non
+ancora pagate non si chiederanno più.</li>
+<li>Scrivi il <strong>motivo</strong> e premi <strong>Riporta in bozza</strong>.</li>
+</ol>
+<p>Dopo:</p>
+<ul>
+<li>il piano è <strong>in bozza</strong> e si modifica come ogni bozza; le prestazioni già <strong>eseguite</strong> restano
+eseguite, con note ed esiti sull&#39;odontogramma: non si tolgono e il loro prezzo non scende sotto il
+già pagato o fatturato;</li>
+<li>gli <strong>incassi</strong> restano registrati sul piano e le <strong>fatture</strong> restano valide; in bozza non si
+registrano incassi sul piano;</li>
+<li>il <strong>preventivo</strong> accettato diventa <strong>superato</strong>: resta nei documenti e si può cancellare;</li>
+<li>il <strong>piano di pagamento</strong> si chiude: le rate pagate restano nella storia, quelle da pagare non si
+chiedono più;</li>
+<li>nel riquadro dei pagamenti del paziente e negli <strong>Insoluti</strong> il piano resta con le sue cifre.</li>
+</ul>
+<p>Poi generi un nuovo preventivo (con le prestazioni eseguite e quelle da fare) e lo fai accettare,
+oppure usi <strong>Accetta senza preventivo</strong>. All&#39;accettazione scegli di nuovo il piano di pagamento: gli
+incassi già registrati vanno alle prime rate.</p>
+<h2 id="stato-delle-prestazioni">Stato delle prestazioni</h2>
+<p><a class="img" href="img/piano-stato-prestazione.png"><img src="img/piano-stato-prestazione.png" alt="Le prestazioni del piano e la finestra Stato della prestazione per una corona da eseguire" loading="lazy"></a></p>
+<p>Ogni riga ha lo stato: <strong>da eseguire</strong>, <strong>in corso</strong>, <strong>eseguita</strong>, <strong>non eseguire</strong>. Con
+<strong>Cambia</strong> scegli il nuovo stato, il medico e la data, poi <strong>Applica</strong>. Segnando una prestazione
+eseguita puoi scegliere di aggiornare anche la situazione dell&#39;odontogramma (per esempio un dente
+otturato).</p>
+<p><strong>Una prestazione sulle superfici che è sul dente intero</strong> (succede con alcune otturazioni portate
+dal vecchio gestionale, che non diceva le superfici): segnandola eseguita, la finestra offre due
+strade.</p>
+<ol>
+<li><strong>Scegli le superfici</strong>: spunta le superfici di ogni dente; la sede si completa (il preventivo
+resta valido, perché diceva già quel dente) e l&#39;odontogramma si aggiorna sulle superfici scelte.</li>
+<li><strong>Esegui senza aggiornare l&#39;odontogramma</strong>: la prestazione risulta eseguita come sempre
+(contabilità e cronologia), lo stato dentale non si disegna e nella riga resta una nota.</li>
+</ol>
+<p><strong>Nota sulla prestazione:</strong> segnando una prestazione in corso o eseguita, e nelle sedute e nelle
+fasi, puoi scrivere una nota facoltativa. Va nel diario come nota sulla prestazione, con la data e
+il medico dell&#39;esecuzione, e si modifica per 24 ore come le altre note. Nel piano si salva con il
+<strong>Salva</strong>, insieme all&#39;esecuzione: se togli l&#39;esecuzione prima di salvare, la nota non resta. Serve
+il permesso delle note cliniche.</p>
+<p>Sotto il nome di ogni prestazione c&#39;è la data in cui è stata <strong>aggiunta</strong> al piano. Per le
+prestazioni aggiunte prima della versione che ha introdotto questa data, è quella di creazione del
+piano.</p>
+<p>Nello schema i colori dicono lo stato: rosso da fare, giallo in corso, verde eseguita.</p>
+<p>Anche i cambi di stato restano tra le modifiche non salvate, finché non premi <strong>Salva</strong>: la riga
+mostra lo stato nuovo con il bordo tratteggiato e «non salvato». Lo stesso vale per le fasi, le
+sedute, <strong>Ripristina</strong> e le correzioni di collaboratore, costo e divisione.
+Vedi anche <a href="17-compensi.html">Compensi</a>.</p>
+<p><strong>Registra seduta</strong> dalla scheda dell&#39;appuntamento invece scrive subito, con <strong>Annulla</strong> per 30
+secondi (vedi <a href="02-agenda.html">Agenda</a>).</p>
+<h3 id="segnare-tutte-le-prestazioni-come-eseguite">Segnare tutte le prestazioni come eseguite</h3>
+<p>Nel piano accettato, sopra le prestazioni, <strong>Segna tutte come eseguite</strong> segna in un colpo solo le
+prestazioni da eseguire e in corso (le <strong>Non eseguire</strong> restano come sono):</p>
+<ol>
+<li>Premi <strong>Segna tutte come eseguite</strong>. La finestra dice quante prestazioni verranno segnate.</li>
+<li>Controlla la <strong>Data di esecuzione</strong> (di solito oggi) e il <strong>Medico</strong> (di solito quello del piano).</li>
+<li>Lascia spuntato <strong>Aggiorna l&#39;odontogramma con gli esiti</strong> per disegnare gli esiti, come
+nell&#39;esecuzione di una prestazione sola.</li>
+<li>Se ci sono prestazioni sulle superfici che stanno sul dente intero, scegli una volta per tutte:
+<strong>Eseguile senza aggiornare l&#39;odontogramma</strong> oppure <strong>Lasciale da eseguire</strong> (le superfici le
+sceglierai poi una per una).</li>
+<li>Premi <strong>Segna come eseguite</strong>, poi <strong>Salva</strong>: le prestazioni si salvano tutte insieme, o nessuna se
+qualcosa non va. Fino al <strong>Salva</strong> sono modifiche non salvate, che puoi ancora annullare.</li>
+</ol>
+<p>Valgono le regole di sempre: le fasi mancanti si eseguono, i compensi e il diario si aggiornano, le
+rate a metà cure e a fine lavori prendono la scadenza e il piano diventa completato.</p>
+<h3 id="cambiare-lo-stato-di-più-prestazioni-insieme">Cambiare lo stato di più prestazioni insieme</h3>
+<p>Nel piano accettato o completato puoi segnare <strong>Eseguita</strong> o <strong>In corso</strong> solo alcune prestazioni:</p>
+<ol>
+<li>Spunta le caselle a sinistra delle prestazioni (le stesse di <strong>Prenota</strong>). Appena ne spunti una,
+al posto di <strong>Segna tutte come eseguite</strong> compare <strong>Cambia stato alle righe scelte</strong> (anche nel
+menu <strong>⋮</strong> di ogni riga).</li>
+<li>Nella finestra scegli il <strong>Nuovo stato</strong> (Eseguita o In corso), la <strong>Data</strong> (non nel futuro) e
+l&#39;<strong>Operatore</strong> (di solito quello delle prestazioni o del piano). Se vuoi, scrivi una <strong>nota</strong>: va
+sul diario di ogni prestazione cambiata.</li>
+<li>Controlla l&#39;elenco: sopra le prestazioni che cambiano, sotto quelle che <strong>restano come sono</strong>, con
+il motivo (già in quello stato, «Non eseguire», uno stato che non si può raggiungere da lì, una
+riga nuova non ancora salvata). Le prestazioni dello stesso ponte cambiano insieme.</li>
+<li>Per le prestazioni sulle superfici che stanno ancora sul dente intero scegli, una per una, le
+superfici oppure <strong>Esegui senza aggiornare l&#39;odontogramma</strong>.</li>
+<li>Premi <strong>Cambia lo stato</strong>, poi <strong>Salva</strong>: si salva tutto insieme o niente, con i controlli di sempre
+(le fasi mancanti, l&#39;odontogramma, i compensi). La nota si scrive solo se il salvataggio riesce.</li>
+</ol>
+<h2 id="salvare-il-piano">Salvare il piano</h2>
+<p>Prezzi, righe, dati del piano ed esecuzioni si scrivono insieme con <strong>Salva</strong> (o <strong>Ctrl+S</strong>).</p>
+<ul>
+<li><strong>La barra in alto</strong> dice quante modifiche ci sono, per esempio «Modifiche non salvate: 3 (di cui 2
+esecuzioni)». <strong>Annulla modifiche</strong> le toglie tutte. Uscendo dal piano con modifiche non salvate
+l&#39;app chiede se salvarle.</li>
+<li><strong>Anteprima sull&#39;odontogramma:</strong> se segni una prestazione eseguita e aggiorni lo stato attuale, lo
+schema del piano mostra già gli esiti <strong>tratteggiati</strong>, come saranno al salvataggio (per esempio
+il dente mancante dopo un&#39;estrazione). Una nota sotto lo schema dice anche quali stati ti
+proporrò di togliere riportando indietro una prestazione eseguita. La scheda <strong>Odontogramma</strong> del
+paziente mostra solo ciò che è salvato.</li>
+<li><strong>Prima di salvare</strong> l&#39;app controlla tutto. Se c&#39;è qualcosa da confermare (un preventivo che non
+vale più, una prestazione già in una liquidazione chiusa), una sola finestra lo elenca: <strong>Salva lo
+stesso</strong> o <strong>Annulla</strong>. Se qualcosa non va, l&#39;app dice quale prestazione e perché, e le modifiche
+restano.</li>
+<li><strong>Dopo il salvataggio</strong> diario, odontogramma, contabilità e compensi si aggiornano. Se intanto
+qualcuno aveva cambiato l&#39;odontogramma, un avviso dice quali denti sono diversi dall&#39;anteprima.</li>
+<li><strong>Esecuzioni e preventivo non vanno insieme.</strong> Una modifica che rende non più valido il preventivo
+riporta il piano in bozza, dove le prestazioni non si eseguono. Con esecuzioni non salvate l&#39;app
+chiede di salvarle prima (e viceversa).</li>
+</ul>
+<h3 id="se-unaltra-postazione-ha-cambiato-il-piano">Se un&#39;altra postazione ha cambiato il piano</h3>
+<p>Al salvataggio l&#39;app rilegge il piano e rifà sopra le tue modifiche non salvate: prima prezzi, righe
+e dati del piano, poi le esecuzioni. I campi che l&#39;altra postazione non ha toccato prendono il tuo
+valore; le prestazioni che avevi aggiunto tornano, quelle che avevi tolto si tolgono di nuovo, se si
+può.</p>
+<p>Si apre la finestra «Il piano è cambiato», con quello che non si è potuto rifare:</p>
+<ul>
+<li><strong>esecuzioni che non valgono più</strong>, con la prestazione e il motivo (per esempio è già stata
+segnata eseguita);</li>
+<li><strong>conflitti:</strong> l&#39;altra postazione ha cambiato lo stesso campo con un altro valore. Resta il suo, e
+la finestra mostra i due, per esempio «tuo 50,00 € — nel frattempo 55,00 €». Se vuoi il tuo,
+rifai la modifica;</li>
+<li><strong>modifiche su una prestazione tolta</strong> nel frattempo, che si perdono;</li>
+<li><strong>modifiche su una prestazione che non è più da eseguire</strong> (sede, ruoli del ponte, toglierla).</li>
+</ul>
+<p>Il resto è pronto: controllalo e premi <strong>Salva</strong>. Non si salva nulla da solo.</p>
+<p>Se nel frattempo il piano è stato <strong>accettato</strong> e hai sia esecuzioni sia altre modifiche, le due
+cose non si salvano insieme. La finestra lo dice e mette da parte le altre modifiche: premi <strong>Salva
+le esecuzioni</strong>, poi le modifiche messe da parte tornano da sole tra quelle non salvate.</p>
+<h2 id="stampare-il-piano-e-la-scheda-di-visita">Stampare il piano e la scheda di visita</h2>
+<p>Per stampare il piano, aprilo e premi <strong>Stampa</strong> in alto. Si apre subito l&#39;anteprima del PDF, con
+<strong>Stampa</strong> e <strong>Scarica</strong>, e lo schema come lo vedi a schermo: con la situazione dell&#39;odontogramma se
+nel piano hai acceso «Mostra lo stato attuale», altrimenti con le sole prestazioni del piano. Nell&#39;anteprima
+la casella <strong>Mostra lo stato dentale attuale</strong> lo cambia al volo (senza, i denti senza prestazioni
+restano vuoti). Il foglio contiene:</p>
+<ol>
+<li>il nome del piano, lo stato (con la data di accettazione), la tipologia, la data di creazione e il
+numero del preventivo;</li>
+<li>il riquadro del paziente (nome, cartella, nascita con l&#39;età, sesso, codice fiscale, telefono,
+medico del piano) e, accanto, il riquadro rosso degli <strong>avvisi dell&#39;anamnesi</strong>: le risposte che
+il questionario segna come rischio, con la data dell&#39;anamnesi, oppure «Anamnesi non compilata».
+Sotto gli avvisi, separate da una riga, le <strong>note del paziente</strong> e le <strong>ultime prestazioni</strong>
+(per esempio «Ultima igiene: 05/09/2026», «mai» se non è mai stata fatta; la scadenza superata
+in grassetto). Se i testi sono molto lunghi si accorciano con «…» (al più 6 avvisi, poi «… e
+altri N»);</li>
+<li>lo <strong>schema dentale con le sigle</strong>, grande e senza riquadro, come la vista <strong>Sigle</strong>: rosso da fare, giallo in corso, verde
+eseguito, grigio la situazione attuale; le superfici accanto alla sigla, la barra dei ponti, i
+denti mancanti con la sigla «MAN», le prestazioni di quadranti, sestanti e
+arcate sulle loro linee e quelle generali nella striscia <strong>Bocca/Generale</strong>; sotto, la legenda
+delle sigle della pagina;</li>
+<li>le <strong>prestazioni</strong> con il dente o la sede, lo stato (eseguita con la data) e sotto ognuna la sua
+nota;</li>
+<li>le <strong>note dei denti</strong> del piano e le <strong>note del piano</strong>.</li>
+</ol>
+<p>I prezzi non ci sono, e nemmeno righe di data e firma.</p>
+<p>Per la prima visita, nell&#39;elenco dei piani premi <strong>Scheda di visita</strong>. Alla domanda «Stampare lo
+stato dentale attuale?» rispondi <strong>Sì</strong> (lo schema con la situazione dell&#39;odontogramma) o <strong>No</strong> (lo
+schema vuoto). Nell&#39;anteprima la casella <strong>Mostra lo stato dentale attuale</strong> parte dalla tua risposta
+e la cambia senza chiudere. La scheda ha gli stessi riquadri del paziente e dell&#39;anamnesi, lo schema come nella
+stampa del piano, le righe per l&#39;esame obiettivo e la diagnosi, la tabella dente / prestazione /
+note e le righe per le note. La scheda di visita sta sempre <strong>in una pagina</strong>: se i riquadri in alto
+sono pieni, le righe da scrivere a mano diminuiscono (le note ne hanno sempre almeno tre). Anche la
+stampa del piano sta in una pagina finché il piano ha una ventina di prestazioni; oltre, continua
+sulla seconda senza lasciare un titolo da solo in fondo alla pagina.</p>
+<p>Le due stampe servono la lettura della cartella clinica. Nell&#39;anteprima la casella <strong>Bianco e nero</strong>
+le stampa senza colori (vedi <a href="10-impostazioni.html#applicazione-le-preferenze-di-questo-computer">Impostazioni</a>): da fare con la
+sigla normale, senza riquadro; in corso con la sigla in un riquadro tratteggiato; eseguito in un
+riquadro spesso; situazione attuale tra parentesi, per esempio «(COR)» o «(MAN)». La regola è
+scritta anche sotto lo schema.</p>
+<h2 id="fasi-delle-prestazioni">Fasi delle prestazioni</h2>
+<p><a class="img" href="img/compensi-fasi.png"><img src="img/compensi-fasi.png" alt="Le fasi dell'impianto (inserimento, scopertura, protesizzazione) e il costo standard" loading="lazy"></a></p>
+<p>Per le prestazioni lunghe (per esempio un impianto, con la chirurgia e la protesi) puoi dividere la
+prestazione in <strong>fasi</strong>: ognuna si segna eseguita da sola, anche da un collaboratore diverso, oppure
+tutte insieme con «Eseguita tutta». Le fasi ci sono anche senza i compensi.</p>
+<ol>
+<li>Apri <strong>Impostazioni → Listino prestazioni</strong> e premi <strong>Modifica</strong> sulla prestazione.</li>
+<li>In fondo, in <strong>Fasi</strong> (con i compensi <strong>Fasi e costi</strong>), premi <strong>Aggiungi una fase</strong> per ogni fase e scrivi nome e
+percentuale (per esempio «Chirurgia» 60% e «Protesi» 40%). Le percentuali devono fare 100%. Per
+ogni fase puoi scegliere anche l&#39;<strong>esito sull&#39;odontogramma</strong> (per l&#39;impianto: «Chirurgia» →
+impianto, «Protesi» → corona): segnando eseguita la fase, lo stato attuale si aggiorna con quel
+segno. Se nessuna fase ha un esito, vale quello della prestazione, all&#39;ultima fase.</li>
+<li>Premi <strong>Salva le fasi</strong>. Le prestazioni aggiunte ai piani da ora in poi avranno queste fasi; le
+righe dei piani già create restano come sono.</li>
+</ol>
+<p><strong>Fasi in percentuale o in euro.</strong> Accanto alla percentuale c&#39;è l&#39;importo in euro sul prezzo base
+della prestazione: scrivi in una delle due colonne e l&#39;altra si calcola. Quella in cui scrivi per
+ultima decide come si salvano le fasi:</p>
+<ul>
+<li><strong>in euro</strong> si salvano gli importi esatti. Per esempio 150 € in tre fasi da 50 € restano 50 + 50 +
+50; le percentuali (33,34 + 33,33 + 33,33) servono solo da riassunto e fanno sempre 100%. Gli
+importi devono fare il prezzo base: la finestra dice quanto manca o avanza;</li>
+<li><strong>in percentuale</strong> si salvano le percentuali, come prima, e gli euro sono solo indicativi.</li>
+</ul>
+<p>Senza un prezzo base le fasi si scrivono solo in percentuale. Se il prezzo base cambia dopo, le fasi
+scritte in euro non lo fanno più: un avviso chiede di rivederle (finché non lo fai, nelle prestazioni
+nuove dei piani gli importi si dividono in proporzione).</p>
+<p><strong>Nel piano ogni fase ha il suo importo.</strong> Aggiungendo la prestazione a un piano, ogni fase prende il
+suo importo e la somma è sempre il prezzo della riga, al centesimo (i centesimi che avanzano vanno
+alle fasi con i resti più grandi, a parità alle prime). Se il prezzo della riga cambia (prezzo a mano,
+sconto, «Cambia totale»), gli importi si ridividono in proporzione e tornano a fare il prezzo. Con i
+compensi, per le fasi scritte in euro il compenso si calcola sull&#39;importo esatto di ogni fase.</p>
+<h3 id="segnare-eseguita-una-prestazione-con-le-fasi">Segnare eseguita una prestazione con le fasi</h3>
+<p>Nel piano di cura le fasi e i loro annullamenti restano tra le <strong>modifiche non salvate</strong> finché
+non premi <strong>Salva</strong> del piano, come i prezzi. Il diario (e, con i compensi, i compensi) si aggiorna al salvataggio.
+Vedi anche <a href="#salvare-il-piano">Salvare il piano</a>.</p>
+<ol>
+<li>Nel piano di cura apri il cambio di stato della riga (clic sullo stato, o <strong>Cambia</strong>).</li>
+<li>In <strong>Fasi</strong> premi <strong>Segna eseguita</strong> sulla fase fatta, scegli data e collaboratore (con i compensi, se
+lo vedi, anche il costo di questa esecuzione) e conferma. La fase compare eseguita, con «non salvato».</li>
+<li>La prestazione resta <strong>in corso</strong> finché non sono eseguite tutte le fasi. Con l&#39;ultima diventa
+<strong>eseguita</strong>, e puoi aggiornare lo stato attuale dell&#39;odontogramma come sempre.</li>
+<li>Premi <strong>Salva</strong> del piano.</li>
+</ol>
+<p><strong>Tutte le fasi insieme.</strong> Se le fasi le ha fatte lo stesso collaboratore lo stesso giorno, nella
+stessa finestra scegli <strong>Eseguita tutta</strong> (sotto «Oppure tutta la prestazione»), poi il collaboratore
+e la data, premi <strong>Applica</strong> e poi <strong>Salva</strong> del piano:</p>
+<ul>
+<li>le fasi non ancora eseguite si segnano eseguite con quel collaboratore e quella data, con il costo
+standard e senza divisione;</li>
+<li>quelle già eseguite restano come sono;</li>
+<li>per collaboratori o date diversi, esegui le fasi una per una.</li>
+</ul>
+<p>Lo stesso succede segnando eseguita la prestazione da <strong>Registra seduta</strong> dell&#39;appuntamento.</p>
+<p>Ogni fase eseguita compare nel <strong>diario</strong> con il suo nome e il collaboratore. Se hai segnato una fase
+per sbaglio, premi <strong>Annulla la fase</strong> e scrivi il motivo: resta nel diario, barrata, e la
+prestazione torna in corso.</p>
+<h3 id="gestione-fasi">Gestione fasi</h3>
+<p>Dal menu della prestazione nel piano (tasto destro o <strong>⋮</strong>), <strong>Gestione fasi</strong> apre le fasi della
+riga. Nella riga del piano lo stato delle fasi si legge sotto lo stato, per esempio «Eseguite 2 su 3»
+o «In corso 1 su 3».</p>
+<p>Se una fase non si salva come eseguita (per esempio dopo averla segnata dalla finestra <strong>Cambia</strong>),
+non serve rifare nulla: segnare «in corso» una prestazione già in corso non è più un errore.</p>
+<p><strong>Stato delle fasi.</strong> Ogni fase ha nome, importo, stato, data e medico. <strong>Cambia stato</strong> porta la fase
+da eseguire, in corso o eseguita: scegli la data, il medico (di solito quello della prestazione) e, se
+vuoi, una nota, che va nelle note della prestazione del diario con il nome della fase. Riportare
+indietro una fase eseguita chiede il motivo, come <strong>Annulla la fase</strong>. La prestazione è in corso se
+almeno una fase è in corso o eseguita, eseguita quando lo sono tutte. Come gli altri cambi di stato,
+tutto si scrive con <strong>Salva</strong> del piano.</p>
+<p><strong>Modifica le fasi.</strong> Qui cambi le fasi di questa sola prestazione, non del listino:</p>
+<ol>
+<li>Rinomina, riordina con <strong>↑</strong> e <strong>↓</strong>, aggiungi con <strong>Aggiungi una fase</strong>, togli con <strong>Togli</strong>.</li>
+<li>Gli importi devono fare il prezzo della prestazione: la finestra dice quanto manca o avanza, e
+<strong>Metti la differenza su …</strong> la mette sull&#39;ultima fase che non hai toccato. <strong>Salva le fasi</strong> resta
+disattivato finché la somma non torna.</li>
+<li>Togliendo una fase con un importo, scegli su quali fasi va (di solito tutte, in proporzione).</li>
+<li>Una prestazione senza fasi si divide con <strong>Dividi in fasi</strong> (si parte da una fase con tutto
+l&#39;importo); <strong>Togli tutte le fasi</strong> la riporta senza fasi, se nessuna è iniziata.</li>
+</ol>
+<p>Le fasi eseguite non si tolgono e il loro importo non cambia (con i compensi, quelli già maturati
+restano giusti); di una prestazione eseguita si cambiano solo nome e ordine. Le fasi si salvano subito: se il
+piano ha altre modifiche non salvate, prima premi <strong>Salva</strong> del piano. Le fasi non sono nel
+preventivo, quindi cambiarle non lo rende non più valido.</p>
+<p>Se riporti tutta la prestazione a <strong>da eseguire</strong>, si annullano <strong>tutte</strong> le fasi eseguite, anche
+quelle segnate una per una. Prima di salvare, una finestra le elenca (fase, collaboratore, data):</p>
+<ul>
+<li>premi <strong>Riporta da eseguire</strong> per confermare, oppure <strong>Annulla</strong>;</li>
+<li>le fasi annullate restano nel diario, barrate;</li>
+<li>con i compensi, i compensi si correggono.
+Vedi <a href="17-compensi.html">Compensi</a>.</li>
+</ul>
+<h3 id="fasi-su-sestanti-quadranti-o-denti">Fasi su sestanti, quadranti o denti</h3>
+<p>Una fase può avere una <strong>sede</strong>: un sestante (S1–S6), un quadrante (Q1–Q4), un&#39;arcata (superiore o
+inferiore) oppure alcuni denti scelti. Le fasi con una sede si <strong>disegnano nel piano</strong>, così si vede a
+colpo d&#39;occhio dove si è arrivati.</p>
+<p><strong>Esempio: la terapia parodontale.</strong> Nel listino, nella sezione <strong>Fasi</strong> della prestazione:</p>
+<ol>
+<li>Aggiungi tre fasi «Programma di igiene» senza sede.</li>
+<li>Aggiungi sei fasi «Curettage» e scegli nella colonna <strong>Sede</strong> i sestanti da S1 a S6.</li>
+<li>Scrivi le percentuali o gli importi (la somma è il prezzo), poi <strong>Salva le fasi</strong>.</li>
+</ol>
+<p>Nel piano, sopra l&#39;arcata superiore e sotto l&#39;inferiore, ogni curettage è una <strong>fascia</strong> lungo il suo
+sestante, con «Curettage S1», «Curettage S2»…:</p>
+<ul>
+<li><strong>piena</strong> (verde) quando è eseguita;</li>
+<li><strong>gialla tratteggiata</strong> quando è in corso;</li>
+<li><strong>bianca tratteggiata</strong> (rossa) quando è da fare.</li>
+</ul>
+<p>Le fasi senza sede (i programmi di igiene) non si disegnano: sotto il disegno c&#39;è il riepilogo, per
+esempio «Altre fasi: 2 su 3». Passando sopra una fascia vedi la fase, lo stato, la data e il medico;
+un <strong>clic</strong> apre <strong>Gestione fasi</strong> su quella fase, per cambiarne lo stato. Due prestazioni con fasi
+nello stesso piano hanno fasce su righe diverse. Le fasce ci sono anche nella vista <strong>Sigle</strong>,
+nell&#39;elenco sotto l&#39;odontogramma del paziente e nella <strong>stampa del piano</strong> (in bianco e nero: da fare
+normale, in corso tratteggiata, eseguita con il bordo spesso).</p>
+<p><strong>Cambiare la sede nel piano.</strong> In <strong>Gestione fasi</strong> → <strong>Modifica le fasi</strong> ogni fase ha la sua
+<strong>Sede</strong>, scelta liberamente, anche di tipi diversi nella stessa prestazione (per esempio S1, S2 e il
+solo dente 27: scegli <strong>Denti scelti</strong> e scrivi «27»). Una fase eseguita tiene la sua sede.</p>
+<p><strong>Cambia divisione.</strong> Per fare in fretta:</p>
+<ol>
+<li>In <strong>Modifica le fasi</strong> premi <strong>Cambia divisione</strong>.</li>
+<li>Per l&#39;<strong>arcata superiore</strong> e per l&#39;<strong>inferiore</strong> scegli: lascia com&#39;è, per sestante (3), per
+quadrante (2), arcata intera (1) o nessuna fase. Per esempio tre sestanti sopra e due quadranti
+sotto.</li>
+<li>Guarda l&#39;anteprima e premi <strong>Applica</strong>, poi <strong>Salva le fasi</strong>.</li>
+</ol>
+<p>Le fasi non eseguite del gruppo (le fasi con lo stesso nome, per esempio «Curettage») si sostituiscono
+con le nuove, e l&#39;importo del gruppo si divide in parti uguali: il prezzo della prestazione non cambia,
+poi ritocchi gli importi a mano se serve. Le fasi <strong>già eseguite</strong> restano: se una zona nuova coprirebbe
+un sestante già fatto (per esempio S1 eseguito e si passa ai quadranti), quella zona non si crea e la
+finestra lo dice. Se due fasi dello stesso gruppo coprono gli stessi denti (S1 e Q1) compare un avviso,
+ma si può salvare. <strong>Cambia divisione</strong> c&#39;è anche nel listino.</p>
+<p><strong>Zone senza denti.</strong> Se in un sestante o quadrante di una fase da fare non ci sono più denti nella
+situazione attuale, sotto il disegno compare l&#39;avviso; in <strong>Gestione fasi</strong> puoi <strong>Togliere la fase</strong>
+(il suo importo va sulle altre) o <strong>Passare ai quadranti</strong>. Decidi tu.</p>
+<h2 id="prenotare-dalle-righe">Prenotare dalle righe</h2>
+<p>Dalle righe si prenota anche l&#39;appuntamento: selezionale e premi <strong>Prenota</strong>, poi scegli lo spazio
+libero in agenda.</p>
+<h2 id="note-del-piano">Note del piano</h2>
+<p><a class="img" href="img/diario.png"><img src="img/diario.png" alt="La scheda Diario del paziente: note generali, una nota sul dente 36 e una seduta" loading="lazy"></a></p>
+<p>Sotto i preventivi c&#39;è il campo <strong>Note del piano</strong>: si salvano con <strong>Salva</strong> (o Ctrl+S), come il
+resto del piano, e intanto contano nelle «Modifiche non salvate»; con <strong>Annulla modifiche</strong> si
+scartano. Si possono scrivere anche in un piano in attesa di accettazione, senza sbloccare il resto:
+compare la barra <strong>Salva</strong> per le sole note. Non rendono superato il preventivo e non compaiono nel
+suo PDF. Le note compaiono anche nel diario del paziente.</p>
+<p>Nei piani importati dal vecchio gestionale le note di allora sono già al loro posto: sulla
+prestazione a cui si riferivano, sul dente, oppure qui nelle note del piano, con la data davanti.
+Quelle scritte da un medico senza un account in Enident iniziano con «Dal vecchio gestionale:».
+Come tutte le note cliniche non si modificano: si rettificano.</p>
+<p>Nelle note del diario si vede l&#39;<strong>operatore</strong> (per esempio «Dott. Rossi»); se la nota non ha un
+operatore, l&#39;account di chi l&#39;ha scritta. Passando sopra con il mouse si legge chi l&#39;ha scritta.
+Con <strong>Modifica</strong> (entro 24 ore, solo chi l&#39;ha scritta) e con <strong>Rettifica</strong> si cambiano anche
+l&#39;operatore, la data e la gravità, oltre al testo.</p>
+<p>Le note di piani del vecchio gestionale che in Enident non ci sono (per esempio un piano fatto solo
+di annotazioni) sono note del paziente: sul dente, se ne avevano uno, altrimenti generali. Iniziano
+con «Dal vecchio gestionale (piano DOS …)» e si trovano nel <strong>Diario</strong> e sullo schema
+dell&#39;<strong>Odontogramma</strong>.</p>
+<h2 id="la-scheda-odontogramma">La scheda Odontogramma</h2>
+<p><a class="img" href="img/odontogramma.png"><img src="img/odontogramma.png" alt="La scheda Odontogramma del paziente: la situazione in grigio e le prestazioni dei piani in rosso, giallo e verde" loading="lazy"></a></p>
+<p>In alto, <strong>Livelli</strong> sceglie cosa disegnare: <strong>Situazione</strong> (lo stato dei denti, in grigio), e le
+prestazioni dei piani accettati <strong>Da fare</strong> (rosso), <strong>In corso</strong> (giallo) ed <strong>Eseguiti</strong> (verde).
+All&#39;apertura è spuntata solo <strong>Situazione</strong>: spunta le altre voci per vedere anche le prestazioni.
+Nella pagina del piano aperto invece lo schema mostra sempre le prestazioni di quel piano.</p>
+<p>Passando con il mouse sopra un disegno si legge la prestazione: anche per quelli che coprono più
+denti (apparecchio, protesi dell&#39;arcata, ponte), su ogni dente toccato e sui tratti che li collegano.
+Un clic sul bordo della protesi o sul filo dell&#39;apparecchio seleziona l&#39;arcata (nel piano, la
+tabella mostra le righe di quell&#39;arcata); un clic sulla barra di un ponte seleziona il dente accanto.</p>
+<p>Sotto il disegno c&#39;è l&#39;elenco di quello che si vede: gli stati della situazione (dente, stato,
+periodo, note) e, per ogni voce spuntata, le prestazioni con la sede, il piano, la data (di
+esecuzione per le eseguite, di inizio per quelle in corso, di accettazione del piano per quelle da
+fare) e il medico. Non ci sono prezzi. Cambiando le spunte l&#39;elenco cambia con il disegno.</p>
+<ul>
+<li>Un clic su un dente nel disegno, o sulla sede nell&#39;elenco, mostra solo quel dente; <strong>Mostra tutti
+i denti</strong> torna all&#39;elenco completo.</li>
+<li><strong>Uno stato su superfici di denti diversi</strong> (per esempio una carie sulla mesiale del 46, sulla
+distale del 17 e sull&#39;occlusale del 15): tieni premuto <strong>Ctrl</strong> e fai clic sulle superfici dei vari
+denti. Sopra il pannello leggi «15 O, 17 D, 46 M». In <strong>Aggiungi stato</strong> compaiono solo gli stati
+che vanno sulle superfici; premendo <strong>Aggiungi stato</strong> Enident crea uno stato per ogni dente con le
+sue superfici, tutti insieme (se uno non va, per esempio perché quel dente ha già uno stato
+incompatibile, non se ne crea nessuno e il messaggio dice quale dente). Senza Ctrl un clic su una
+superficie sceglie solo quella del suo dente, come sempre.</li>
+<li>Un clic sul nome del piano apre il piano.</li>
+</ul>
+<h2 id="piani-e-odontogramma-dal-vecchio-gestionale">Piani e odontogramma dal vecchio gestionale</h2>
+<p>Nei pazienti portati dal vecchio gestionale le prestazioni eseguite hanno già il loro esito
+sull&#39;odontogramma, in ordine di data:</p>
+<ul>
+<li>conta l&#39;ultima prestazione eseguita sul dente: un lavoro rifatto (per esempio una seconda
+otturazione sulle stesse superfici) sostituisce quello di prima;</li>
+<li>le corone fatte lo stesso giorno su denti vicini, quando uno dei denti mancava, diventano un ponte;</li>
+<li>le otturazioni registrate solo con le superfici (O, MOD, OV…) sono otturazioni su quelle superfici:
+nel piano hanno il disegno dell&#39;otturazione, in rosso se da fare e in verde se eseguite;</li>
+<li>un&#39;otturazione senza superfici nel vecchio gestionale resta sul dente intero; alla V classe va la
+superficie vestibolare (dal nome). Le superfici si scelgono con <strong>Modifica sede</strong>, o quando la
+prestazione si segna eseguita (vedi <a href="#stato-delle-prestazioni">Stato delle prestazioni</a>).</li>
+</ul>
+<h3 id="la-tipologia-dei-piani-dal-vecchio-gestionale">La tipologia dei piani dal vecchio gestionale</h3>
+<p>I piani importati prendono la tipologia del vecchio gestionale (la stessa lettera e lo stesso nome);
+le tipologie che mancano si creano da sole, quelle già preparate nello studio si riusano. I piani
+creati in Enident restano senza tipologia finché non la si sceglie.</p>
+<h2 id="eliminare-o-annullare">Eliminare o annullare</h2>
+<ul>
+<li><strong>Annulla il piano</strong> lo chiude (resta nell&#39;elenco tra gli annullati). Non si può annullare un
+piano che ha già una fattura, un pagamento o una prestazione eseguita o iniziata: la voce è
+disattivata e il motivo si legge passandoci sopra. Subito dopo l&#39;annullamento, in basso, <strong>Annulla</strong>
+lo riporta com&#39;era.</li>
+<li><strong>Ripristina piano</strong>, nell&#39;elenco o nel piano annullato aperto, lo riporta com&#39;era prima
+dell&#39;annullamento: lo stesso stato, con le prestazioni, i preventivi e il piano di pagamento.</li>
+<li><strong>Elimina</strong> si può solo per un piano in bozza, annullato o non accettato, senza prestazioni
+iniziate o eseguite e senza appuntamenti collegati.</li>
+</ul>
+<p class="versione">Guida aggiornata alla versione 2.0.25 di Enident.</p>
+</main>
+<footer>
+  <span>© <span id="anno"></span> Francesco Paolo Enia</span>
+  <a href="./">Indice della guida</a>
+  <a href="/download/">Scarica l'app</a>
+  <a href="/termini">Termini di servizio</a>
+  <a href="/privacy">Informativa privacy</a>
+</footer>
+<script>document.getElementById('anno').textContent=new Date().getFullYear();</script>
+</body>
+</html>

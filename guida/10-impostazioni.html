@@ -112,6 +112,34 @@ postazione (vedi Applicazione).</p>
 <p>I tipi di relazione tra pazienti, ciascuno con i due nomi («Genitore» e «Figlio/a»; per una
 relazione uguale dai due lati, come «Coniuge», un nome solo). Vedi
 <a href="03-pazienti.html#relazioni-tra-pazienti-famiglie">Pazienti</a>.</p>
+<h2 id="tipologie-dei-piani">Tipologie dei piani</h2>
+<p>Con i piani di cura, Impostazioni → <strong>Tipologie dei piani</strong> (titolare e amministratori) contiene le
+tipologie dello studio, come nel vecchio gestionale: nome, <strong>lettera</strong> (1 o 2 caratteri, diversa per
+ogni tipologia attiva) e colore.</p>
+<ol>
+<li><strong>Nuova tipologia</strong> ne aggiunge una; <strong>Modifica</strong> cambia nome, lettera e colore; le frecce la
+spostano nell&#39;elenco.</li>
+<li><strong>Rendi predefinita</strong>: è la tipologia proposta nei piani nuovi.</li>
+<li><strong>Disattiva</strong> la toglie dalle scelte; una tipologia usata da piani non si elimina, si disattiva.</li>
+<li><strong>Appena c&#39;è una tipologia attiva, la tipologia diventa obbligatoria</strong> sui piani nuovi: chi crea
+un piano la sceglie al momento (con proposta la predefinita, se c&#39;è). Non c&#39;è un interruttore da
+accendere. Finché ci sono tipologie, l&#39;ultima attiva non si può disattivare né eliminare; se vuoi
+tornare a creare piani senza tipologia, eliminale (o disattivale) tutte.</li>
+</ol>
+<p>Uno studio nuovo non ha tipologie: chi non le usa non vede differenze. Con l&#39;elenco vuoto c&#39;è
+<strong>Usa un elenco di base</strong>, che crea in un colpo C Cure (predefinita), A Igiene, I Implantologia,
+P Protesi, O Ortodonzia, H Chirurgia e V Visite; poi si modificano, riordinano e disattivano come le
+altre.</p>
+<h3 id="preventivi">Preventivi</h3>
+<p>In <strong>Impostazioni → Modulistica documenti → Altri documenti</strong> (titolare e amministratori):</p>
+<ul>
+<li><strong>Numerare i preventivi</strong>, accesa di solito. Spenta, i preventivi nuovi nascono senza numero
+(«Preventivo del 15/06/2026»); quelli già numerati restano, e riaccendendola si continua dal
+numero successivo;</li>
+<li>nel modello del preventivo, <strong>Quando si genera il preventivo</strong>: come partono le caselle <strong>Mostra
+solo il totale e lo sconto</strong> e <strong>Aggiungi lo schema dentale</strong> (vedi
+<a href="13-piani-di-cura.html#preventivo">Preventivo</a>).</li>
+</ul>
 <h2 id="applicazione-le-preferenze-di-questo-computer">Applicazione: le preferenze di questo computer</h2>
 <p><a class="img" href="img/impostazioni-applicazione.png"><img src="img/impostazioni-applicazione.png" alt="Impostazioni → Applicazione" loading="lazy"></a></p>
 <p>Valgono solo per il computer su cui le scegli:</p>
@@ -183,6 +211,11 @@ due fattori. Se in studio più persone usano lo stesso account, solo chi ha quel
 entrare: ognuno deve avere il proprio account (in <strong>Impostazioni → Membri</strong> inviti ciascuno con
 la sua email).</p>
 </blockquote>
+<blockquote>
+<p><strong>Responsabile magazzino.</strong> Puoi dare a un membro il ruolo <strong>Responsabile magazzino</strong>: di serie
+vede solo il magazzino (nell&#39;app dedicata «Enident Magazzino»), non i pazienti né l&#39;agenda. Se
+ti serve, con <strong>Permessi</strong> puoi aggiungergli l&#39;accesso in lettura ai pazienti o all&#39;agenda.</p>
+</blockquote>
 <p>Per attivarla:</p>
 <ol>
 <li>Installa sul telefono un&#39;app di autenticazione, se non ne hai già una.</li>
@@ -251,7 +284,7 @@ studio sui dati dei pazienti.</p>
 elimina i calendari «Enident – …» dal tuo Google Calendar.</p>
 <hr>
 <p><a href="09-abbonamento-e-piani.html">← Abbonamento e piani</a> · <a href="index.html">Indice</a> · <a href="11-web-e-telefono.html">Versione web e telefono →</a></p>
-<p class="versione">Guida aggiornata alla versione 2.0.24 di Enident.</p>
+<p class="versione">Guida aggiornata alla versione 2.0.25 di Enident.</p>
 </main>
 <footer>
   <span>© <span id="anno"></span> Francesco Paolo Enia</span>

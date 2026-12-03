@@ -60,7 +60,7 @@ Vittorio Emanuele II»).</li>
 </ol>
 <p>Si può creare un paziente anche dall&#39;agenda, mentre fissi un appuntamento: nel campo Paziente
 scegli <strong>+ Nuovo paziente</strong> (vedi <a href="02-agenda.html">Agenda</a>).</p>
-<h2 id="l39anagrafica">L&#39;anagrafica</h2>
+<h2 id="lanagrafica">L&#39;anagrafica</h2>
 <p>La scheda è divisa in riquadri: <strong>Dati anagrafici</strong>, <strong>Recapiti</strong>, <strong>Residenza</strong>, <strong>Documento
 d&#39;identità</strong> e <strong>Amministrazione</strong> (con i genitori o tutori, il referente per le fatture, il <strong>medico
 curante</strong> e il canale preferito).</p>
@@ -82,7 +82,27 @@ anni l&#39;età è in mesi. Senza data di nascita non compare nulla;</li>
 si modificano con <strong>Modifica</strong> (o con <strong>Note</strong>, se sono vuote) da chi può modificare l&#39;anagrafica.
 Un testo lungo si accorcia con <strong>mostra tutto</strong>. Nella creazione di un paziente nuovo le note si
 scrivono ancora nel riquadro Amministrazione;</li>
+<li>le <strong>ultime prestazioni</strong>, per esempio «Ultima igiene: 05/09/2026 (2 mesi fa)»: la data dell&#39;ultima
+esecuzione di una delle prestazioni collegate, in qualunque piano del paziente; «mai» se non è mai
+stata eseguita. Un clic apre il piano. Quali voci mostrare si sceglie in <strong>Impostazioni → Ultime
+prestazioni da mostrare</strong> (vedi sotto).</li>
 </ul>
+<h3 id="ultime-prestazioni-da-mostrare">Ultime prestazioni da mostrare</h3>
+<p>In <strong>Impostazioni → Ultime prestazioni da mostrare</strong> (proprietario e amministratori) ci sono le voci
+dell&#39;intestazione del paziente. Di serie ce ne sono due, <strong>Ultima radiografia</strong> e <strong>Ultima igiene</strong>,
+vuote: finché non le colleghi non compaiono.</p>
+<ol>
+<li>Per ogni voce scrivi un nome breve (per esempio «Ultima OPT», «Ultima endorale»).</li>
+<li>Collega una o più prestazioni: le <strong>Proposte</strong> sono quelle che sembrano adatte dal nome della
+voce (si aggiungono con un clic), oppure cercale con <strong>Cerca una prestazione da collegare</strong>, di
+qualunque listino, anche quello del vecchio gestionale. Puoi collegare anche interi generi del
+listino.</li>
+<li>Facoltativo: <strong>Avvisa dopo (mesi)</strong>, per esempio 6 per l&#39;igiene: oltre, la data è in rosso.</li>
+<li>Premi <strong>Salva</strong>.</li>
+</ol>
+<p>La data si aggiorna da sola quando una prestazione collegata viene segnata eseguita. Contano le
+prestazioni eseguite di tutti i piani del paziente (anche completati e del vecchio gestionale); le
+radiografie caricate solo come documento non contano.</p>
 <p><a class="img" href="img/pazienti-recapiti.png"><img src="img/pazienti-recapiti.png" alt="I riquadri Recapiti, con due numeri di telefono, Residenza e Documento d'identità della scheda" loading="lazy"></a></p>
 <div class="tabella"><table>
 <thead>
@@ -120,8 +140,9 @@ scrivono ancora nel riquadro Amministrazione;</li>
 <td>Note libere (allergie, preferenze…): stanno in alto, sotto il nome.</td>
 </tr>
 </tbody></table>
-</div><p>Il consenso privacy non è più nella scheda. Una data già scritta prima, o arrivata dal vecchio
-gestionale, non si perde: resta salvata nei dati del paziente.</p>
+</div><p>Il consenso privacy non è più nella scheda: si registra nella scheda <strong>Consensi</strong> del paziente (vedi
+<a href="16-documenti-e-consensi.html#la-scheda-consensi-del-paziente">Documenti e consensi</a>). Una data già
+scritta prima, o arrivata dal vecchio gestionale, non si perde: resta salvata e si vede lì.</p>
 <p>Modifica i campi e premi <strong>Salva</strong>: si salvano solo i campi cambiati. Nella scheda nuova il
 pulsante <strong>Salva</strong> sta in una barra fissa in alto, visibile anche mentre scorri la scheda, con la
 scritta «Modifiche non salvate» quando c&#39;è qualcosa da salvare; puoi salvare anche con <strong>Ctrl+S</strong>.</p>
@@ -248,7 +269,7 @@ aggiungono in fondo a quelle esistenti. Il canale preferito per i promemoria non
 <p>Si può rilanciare l&#39;importazione con lo stesso file (per esempio per riprendere le righe saltate):
 i pazienti già importati vengono riconosciuti e non si creano doppioni. L&#39;importazione non invia
 email né messaggi ai pazienti; nel registro delle attività resta una sola voce con i conteggi.</p>
-<h3 id="annullare-un39importazione">Annullare un&#39;importazione</h3>
+<h3 id="annullare-unimportazione">Annullare un&#39;importazione</h3>
 <p>In fondo alla pagina, <strong>Importazioni eseguite</strong> elenca le importazioni, con chi le ha fatte e
 quanti pazienti hanno creato o completato.</p>
 <ol>
@@ -315,7 +336,7 @@ stanze, messaggi, relazioni e richieste online in formato CSV (si apre con Excel
 48 ore.</p>
 <hr>
 <p><a href="02-agenda.html">← Agenda</a> · <a href="index.html">Indice</a> · <a href="04-in-sospeso.html">In sospeso →</a></p>
-<p class="versione">Guida aggiornata alla versione 2.0.24 di Enident.</p>
+<p class="versione">Guida aggiornata alla versione 2.0.25 di Enident.</p>
 </main>
 <footer>
   <span>© <span id="anno"></span> Francesco Paolo Enia</span>
