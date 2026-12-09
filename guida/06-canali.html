@@ -37,7 +37,7 @@ hr{border:0;border-top:1px solid var(--line);margin:2.5rem 0 1rem}
 <h1 id="6-canali-email-sms-e-whatsapp">6. Canali: email, SMS e WhatsApp</h1>
 <p>I promemoria e le altre comunicazioni ai pazienti partono su tre canali: <strong>email</strong>, <strong>SMS</strong> e
 <strong>WhatsApp</strong>. Questo capitolo spiega cosa serve per ciascuno e come collegarlo. I testi dei
-messaggi si scrivono in Impostazioni → Template (vedi il capitolo
+messaggi si scrivono in Impostazioni → Promemoria → Template (vedi il capitolo
 <a href="05-promemoria-e-comunicazioni.html">Promemoria e comunicazioni</a>).</p>
 <div class="tabella"><table>
 <thead>
@@ -49,7 +49,7 @@ messaggi si scrivono in Impostazioni → Template (vedi il capitolo
 </thead>
 <tbody><tr>
 <td>Email</td>
-<td>Niente: parte da Enident, a nome dello studio</td>
+<td>Niente: parte da Enident, a nome dello studio (nome e risposte in Impostazioni → Promemoria → Email, vedi <a href="05-promemoria-e-comunicazioni.html#le-email-ai-pazienti">Le email ai pazienti</a>)</td>
 <td>Tutti i piani</td>
 </tr>
 <tr>
@@ -63,7 +63,7 @@ messaggi si scrivono in Impostazioni → Template (vedi il capitolo
 <td>Studio e Multi studio</td>
 </tr>
 </tbody></table>
-</div><p>Le pagine SMS e WhatsApp si trovano in <strong>Impostazioni → SMS</strong> e <strong>Impostazioni → WhatsApp</strong> e le
+</div><p>Le pagine SMS e WhatsApp si trovano in <strong>Impostazioni → Promemoria → SMS</strong> e <strong>Impostazioni → Promemoria → WhatsApp</strong> e le
 vedono il proprietario e gli amministratori. Ciascuna pagina contiene la stessa guida passo passo
 riportata qui sotto, con i link alle pagine giuste e i pulsanti per copiare i valori.</p>
 <blockquote>
@@ -82,7 +82,7 @@ ha «Email» (oppure se scegli il canale email nella regola o nell&#39;invio man
 <p>Con un account Twilio dello studio gli SMS dei promemoria partono a nome dello studio. Se il
 mittente è un numero, le risposte dei pazienti arrivano in Enident: SI conferma l&#39;appuntamento, NO
 lo segna da richiamare.</p>
-<p><a class="img" href="img/impostazioni-sms.png"><img src="img/impostazioni-sms.png" alt="La pagina Impostazioni → SMS" loading="lazy"></a></p>
+<p><a class="img" href="img/impostazioni-sms.png"><img src="img/impostazioni-sms.png" alt="La pagina Impostazioni → Promemoria → SMS" loading="lazy"></a></p>
 <h3 id="guida-passo-passo-twilio-sms">Guida passo passo (Twilio, SMS)</h3>
 <p>I menu della Console di Twilio (Home, Communications, Orchestration, Data, Identity, Builder
 tools, Monitor, Billing, Settings) cambiano spesso: la via più affidabile è la barra di ricerca in
@@ -173,7 +173,7 @@ partono.</p>
 <p>I promemoria WhatsApp partono dal numero WhatsApp dello studio, con Twilio oppure direttamente con
 Meta. Le risposte dei pazienti arrivano in Enident: SI conferma l&#39;appuntamento, NO lo segna da
 richiamare.</p>
-<p><a class="img" href="img/impostazioni-whatsapp.png"><img src="img/impostazioni-whatsapp.png" alt="La pagina Impostazioni → WhatsApp" loading="lazy"></a></p>
+<p><a class="img" href="img/impostazioni-whatsapp.png"><img src="img/impostazioni-whatsapp.png" alt="La pagina Impostazioni → Promemoria → WhatsApp" loading="lazy"></a></p>
 <p>In cima alla pagina si sceglie <strong>con chi inviare i WhatsApp</strong>:</p>
 <ul>
 <li><strong>Twilio</strong>: il WhatsApp con Twilio; l&#39;account può essere lo stesso degli SMS o un altro.</li>
@@ -186,7 +186,7 @@ restano salvate, se vuoi tornare indietro.</p>
 <blockquote>
 <p><strong>Perché servono i modelli.</strong> WhatsApp consente di scrivere per primi solo con <strong>modelli
 approvati</strong> (template). Un messaggio libero arriva solo a chi ha scritto allo studio nelle ultime
-24 ore. I modelli si creano e si scelgono in <strong>Impostazioni → Template → WhatsApp</strong>.</p>
+24 ore. I modelli si creano e si scelgono in <strong>Impostazioni → Promemoria → Template → WhatsApp</strong>.</p>
 </blockquote>
 <h3 id="whatsapp-con-twilio-guida-passo-passo">WhatsApp con Twilio: guida passo passo</h3>
 <p>I menu della Console di Twilio cambiano spesso: usa la barra di ricerca in alto nella Console con
@@ -236,7 +236,7 @@ Builder» crea un template di tipo «Text», lingua italiano, con questo testo:<
 <li>Puoi anche crearlo e mandarlo in approvazione direttamente da Enident, in Impostazioni →
 Template → WhatsApp, dopo aver salvato le credenziali.</li>
 <li>Invialo per l&#39;approvazione di WhatsApp. Il Content SID (inizia con HX) compare sotto il nome
-del template: registralo in Impostazioni → Template → WhatsApp → «Modello già esistente su
+del template: registralo in Impostazioni → Promemoria → Template → WhatsApp → «Modello già esistente su
 Twilio». Senza template i promemoria WhatsApp arrivano solo a chi ha scritto allo studio nelle
 ultime 24 ore.</li>
 <li>Tempo previsto: 10 minuti, più di solito meno di un giorno di approvazione.</li>
@@ -260,7 +260,7 @@ prova</strong> controlli che tutto arrivi.</p>
 </tr>
 <tr>
 <td>63016</td>
-<td>Messaggio WhatsApp fuori dalla finestra di 24 ore senza un template approvato: controlla che il template sia approvato (passo 4) e che sia registrato in Impostazioni → Template → WhatsApp.</td>
+<td>Messaggio WhatsApp fuori dalla finestra di 24 ore senza un template approvato: controlla che il template sia approvato (passo 4) e che sia registrato in Impostazioni → Promemoria → Template → WhatsApp.</td>
 </tr>
 </tbody></table>
 </div><h3 id="whatsapp-con-meta-collegamento-passo-passo">WhatsApp con Meta: collegamento passo passo</h3>
@@ -282,7 +282,7 @@ pochi centesimi l&#39;uno;</li>
 <li>la visura camerale o un documento fiscale dello studio con ragione sociale e indirizzo, per la
 verifica dell&#39;azienda (facoltativa all&#39;inizio, necessaria per togliere i limiti).</li>
 </ul>
-<p>Tieni aperta la pagina Impostazioni → WhatsApp con il provider Meta scelto: alcuni valori si
+<p>Tieni aperta la pagina Impostazioni → Promemoria → WhatsApp con il provider Meta scelto: alcuni valori si
 copiano da Meta nei campi delle credenziali, altri dalla pagina a Meta.</p>
 <blockquote>
 <p>I menu di Meta cambiano nome spesso: se una voce non corrisponde, usa la casella di ricerca in
@@ -385,16 +385,16 @@ Enident.</p>
 </blockquote>
 <h4 id="5-credenziali-in-enident-e-modello-del-promemoria">5. Credenziali in Enident e modello del promemoria</h4>
 <p>Prima si salvano le credenziali in Enident, e con il salvataggio nasce il token di verifica per il
-webhook; poi si crea il modello del promemoria in Impostazioni → Template, che lo manda
+webhook; poi si crea il modello del promemoria in Impostazioni → Promemoria → Template, che lo manda
 direttamente nell&#39;account giusto.</p>
 <ol>
-<li><p>Nelle credenziali di Impostazioni → WhatsApp, con il provider Meta WhatsApp Cloud API, compila
+<li><p>Nelle credenziali di Impostazioni → Promemoria → WhatsApp, con il provider Meta WhatsApp Cloud API, compila
 Phone Number ID e WhatsApp Business Account ID (passo 3), Token di accesso permanente (passo 4)
 e App secret (passo 2), poi premi «Salva e verifica»: le credenziali si controllano con Meta e,
 se tutto risponde, compaiono l&#39;<strong>URL del webhook</strong> e il <strong>token di verifica</strong> da copiare. Infine
 spunta «Invia i WhatsApp con Meta» e salva.</p>
 </li>
-<li><p>Impostazioni → Template → WhatsApp → Nuovo modello: nome (minuscole, numeri e _, es.
+<li><p>Impostazioni → Promemoria → Template → WhatsApp → Nuovo modello: nome (minuscole, numeri e _, es.
 promemoria_appuntamento), lingua it, testo con i segnaposto cliccabili ({nome}, {studio},
 {data}, {ora}, {operatore}…) nell&#39;ordine e nel numero che preferisci, per esempio:</p>
 <pre><code>Gentile {nome}, le ricordiamo l&#39;appuntamento presso {studio} il giorno {data} alle ore {ora}. Risponda SI per confermare o NO se non può venire. Grazie.
@@ -432,7 +432,7 @@ clicca «Accedi alle impostazioni app» e in Impostazioni app → Di base compil
 dell&#39;informativa (quella dello studio o, in mancanza, quella di Enident:
 <a href="https://enident.it/privacy" target="_blank" rel="noopener">https://enident.it/privacy</a>), la categoria (Salute) e salva; poi torna su Pubblicazione e
 clicca Pubblica.</li>
-<li>Verifica: in fondo a Impostazioni → WhatsApp, «Invia WhatsApp di prova» verso il cellulare di
+<li>Verifica: in fondo a Impostazioni → Promemoria → WhatsApp, «Invia WhatsApp di prova» verso il cellulare di
 chi configura. Arriva il modello preferito con dati di prova. Rispondi SI dal cellulare: entro
 pochi secondi la risposta compare in Comunicazioni → Risposte dei pazienti.</li>
 </ol>
@@ -469,7 +469,7 @@ ricarica.</li>
 <p><strong>Prova con un paziente vero</strong></p>
 <ol>
 <li>Crea un paziente con il tuo cellulare e canale preferito WhatsApp, un appuntamento per domani, e
-attiva in Impostazioni → Promemoria una regola a 24 ore (oppure Invia ora dal dettaglio
+attiva in Impostazioni → Promemoria → Regole una regola a 24 ore (oppure Invia ora dal dettaglio
 dell&#39;appuntamento, scegliendo canale WhatsApp e il modello).</li>
 <li>Il promemoria arriva dal numero fisso con il nome dello studio. Rispondi SI: l&#39;appuntamento
 diventa confermato; rispondi NO a un altro: viene segnato da richiamare. In Comunicazioni vedi
@@ -547,7 +547,7 @@ pazienti</strong>):</p>
 <p>I file si conservano cifrati. Con il modulo della cartella clinica, <strong>Salva nei documenti del
 paziente</strong> li aggiunge ai suoi documenti (una volta sola: poi c&#39;è scritto «Salvato»). Un allegato
 arrivato da un numero che non è di un paziente resta nella conversazione di quel numero.</p>
-<p>In fondo a <strong>Impostazioni → WhatsApp</strong>, nel riquadro <strong>Allegati ricevuti</strong>:</p>
+<p>In fondo a <strong>Impostazioni → Promemoria → WhatsApp</strong>, nel riquadro <strong>Allegati ricevuti</strong>:</p>
 <ol>
 <li><strong>Salva da soli gli allegati nei documenti del paziente</strong>: spento di default; acceso, ogni
 allegato di un paziente dello studio va subito tra i suoi documenti.</li>
@@ -555,7 +555,7 @@ allegato di un paziente dello studio va subito tra i suoi documenti.</li>
 «Allegato scaduto».</li>
 <li><strong>Modello per mandare documenti oltre le 24 ore</strong>: per inviare un PDF (preventivo, fattura) a
 un paziente che non ha scritto allo studio nelle ultime 24 ore serve un modello approvato con il
-documento nell&#39;intestazione; crealo in Impostazioni → Template → WhatsApp e sceglilo qui. Quei
+documento nell&#39;intestazione; crealo in Impostazioni → Promemoria → Template → WhatsApp e sceglilo qui. Quei
 messaggi sono a pagamento.</li>
 </ol>
 <h3 id="rimuovere-la-configurazione-whatsapp">Rimuovere la configurazione WhatsApp</h3>
@@ -565,7 +565,7 @@ un altro studio. I messaggi già inviati restano in Comunicazioni; quelli ancora
 partono.</p>
 <hr>
 <p><a href="05-promemoria-e-comunicazioni.html">← Promemoria e comunicazioni</a> · <a href="index.html">Indice</a> · <a href="07-prenotazione-online.html">Prenotazione online →</a></p>
-<p class="versione">Guida aggiornata alla versione 2.0.28 di Enident.</p>
+<p class="versione">Guida aggiornata alla versione 2.0.29 di Enident.</p>
 </main>
 <footer>
   <span>© <span id="anno"></span> Francesco Paolo Enia</span>

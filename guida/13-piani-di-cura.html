@@ -243,6 +243,46 @@ dente resta disegnato con le sue radici, e il gancio non si segna su un dente ma
 <p>«Proponi i disegni» li riconosce dal nome: «elemento di protesi parziale», «elemento di scheletrato»,
 «dente per protesi parziale» l&#39;elemento, «gancio» o «ganci» il gancio. La protesi parziale intera
 («protesi parziale superiore») resta la protesi mobile sull&#39;arcata.</p>
+<h3 id="copiare-o-spostare-prestazioni-in-un-altro-listino">Copiare o spostare prestazioni in un altro listino</h3>
+<p>In <strong>Impostazioni → Listino prestazioni</strong> (proprietario e amministratori) puoi portare alcune
+prestazioni da un listino a un altro:</p>
+<ol>
+<li>Nella scheda <strong>Prestazioni</strong> spunta le caselle a sinistra delle prestazioni (quella in alto le
+sceglie tutte). Compare una barra con <strong>Copia in un altro listino</strong> e <strong>Sposta in un altro listino</strong>.</li>
+<li>Scegli il <strong>Listino di arrivo</strong>. La finestra spiega cosa succederà: quante prestazioni, quali
+fasce hanno lo stesso nome nei due listini (tengono il loro prezzo) e quali prendono il prezzo
+della fascia base del listino di partenza.</li>
+<li>Premi <strong>Copia</strong> o <strong>Sposta</strong>: si fa tutto insieme, o niente se qualcosa non va.</li>
+</ol>
+<p>Ogni prestazione tiene il suo genere: i generi sono dello studio e valgono per tutti i listini.</p>
+<p><strong>Copia</strong> crea prestazioni nuove nel listino di arrivo con disegno, «Si applica a», fasi, costi dei
+compensi, consensi e documenti collegati, IVA e gli altri dati; quelle di partenza restano. <strong>Sposta</strong> porta proprio quelle prestazioni nell&#39;altro
+listino: le righe dei piani che le usano restano collegate e non cambiano prezzo. Una prestazione con
+lo stesso nome o la stessa sigla di una già presente nel listino di arrivo si copia o si sposta
+comunque: ce ne saranno due.</p>
+<h3 id="consensi-e-documenti-collegati-a-una-prestazione">Consensi e documenti collegati a una prestazione</h3>
+<p>Nella finestra di una prestazione del listino (proprietario e amministratori), in fondo, ci sono due
+elenchi:</p>
+<ul>
+<li><strong>Consensi da far firmare</strong>: i modelli di consenso attivi dello studio con l&#39;uso <strong>Associabile a
+una prestazione</strong> (vedi <a href="16-documenti-e-consensi.html#uso-del-modello">Uso del modello</a>). Quando un
+piano con questa prestazione viene accettato, il piano chiede quel consenso.</li>
+<li><strong>Documenti da consegnare</strong>: i modelli dei documenti associabili, divisi per categoria
+(istruzioni, lettere…). Il piano li ricorda e li fa generare, senza avvisi.</li>
+</ul>
+<ol>
+<li>Apri la prestazione con un doppio clic nella scheda <strong>Prestazioni</strong>.</li>
+<li>Spunta i consensi e i documenti che servono (anche nessuno, o più di uno).</li>
+<li>Premi <strong>Salva</strong>.</li>
+</ol>
+<p>Nell&#39;elenco delle prestazioni, accanto al nome, un piccolo segno con un foglio dice quanti consensi
+(«C») e documenti («D») sono collegati; passandoci sopra si leggono i nomi. Un modello disattivato o
+cancellato resta nell&#39;elenco con «non attivo» e non chiede più nulla: toglilo, o riattivalo nella
+Modulistica. A un modello collegato a qualche prestazione non si può togliere <strong>Associabile a una
+prestazione</strong>: Enident dice a quante prestazioni è collegato; prima va tolto da lì.</p>
+<p>I collegamenti si copiano con <strong>Copia in un altro listino</strong>, <strong>Duplica listino</strong> e <strong>Duplica
+prestazione</strong> (che ora copiano anche le fasi e i costi dei compensi); <strong>Sposta</strong> li tiene. Le
+prestazioni importate dal vecchio gestionale o da Excel partono senza collegamenti.</p>
 <h3 id="disegni-dal-listino">Disegni dal listino</h3>
 <p>Ogni prestazione del piano tiene il disegno e l&#39;esito che aveva nel listino quando è stata
 aggiunta. Se poi cambi il disegno di una prestazione nel listino, nei piani di prima non cambia da
@@ -305,7 +345,7 @@ spazio per la firma del paziente per accettazione; la firma del medico non c&#39
 si stampa sempre a colori, anche con <strong>Bianco e nero</strong> nelle stampe: il preventivo si dà al paziente
 così com&#39;è stato generato.</p>
 <p><strong>Numerazione:</strong> di solito ogni preventivo ha il suo numero dell&#39;anno («Preventivo n. 12/2026»). In
-<strong>Impostazioni → Modulistica documenti → Altri documenti</strong> si può spegnere <strong>Numerare i
+<strong>Impostazioni → Modulistica documenti → Documenti</strong> si può spegnere <strong>Numerare i
 preventivi</strong>: i preventivi nuovi nascono senza numero («Preventivo del 15/06/2026»), quelli già
 numerati restano. Riaccendendola si continua dal numero successivo, senza riusare numeri. Lì, nel
 modello del preventivo, scegli anche come partono le due caselle di <strong>Genera preventivo</strong>.</p>
@@ -352,6 +392,39 @@ superato si può cancellare.</li>
 <li><strong>Rifiuta</strong> segna il preventivo come rifiutato.</li>
 </ul>
 <p>Solo nei piani accettati si registrano le prestazioni eseguite e gli incassi.</p>
+<h3 id="consensi-e-documenti-del-piano">Consensi e documenti del piano</h3>
+<p>Se le prestazioni del piano sono collegate a consensi o documenti nel listino (vedi <a href="#consensi-e-documenti-collegati-a-una-prestazione">Consensi e
+documenti collegati a una prestazione</a>):</p>
+<ul>
+<li>La finestra <strong>Accetta</strong> (anche <strong>Accetta senza preventivo</strong>) elenca, prima di confermare, i
+<strong>Consensi da far firmare per questo piano</strong> e i <strong>Documenti da consegnare</strong>. È solo un
+promemoria: l&#39;accettazione va avanti lo stesso.</li>
+<li>Nel piano accettato, sotto l&#39;intestazione, una striscia gialla elenca i consensi ancora da far
+firmare per questo piano, ognuno con <strong>Genera</strong> (o <strong>Apri</strong> se è già generato e non firmato). Il
+consenso generato da qui è legato al piano; poi si fa firmare e si registra la firma dalla scheda
+<strong>Consensi</strong>, come sempre.</li>
+<li>Sotto, in grigio, i <strong>Documenti da consegnare</strong>, con <strong>Genera</strong>: si apre <strong>Nuovo documento</strong> con il
+modello già scelto. Accanto si legge se è già stato generato dopo l&#39;accettazione.</li>
+</ul>
+<p>Come funziona la firma del consenso del piano:</p>
+<ul>
+<li>Una firma per modello vale per tutte le prestazioni del piano collegate a quel modello, anche per
+quelle aggiunte dopo.</li>
+<li>Un piano nuovo chiede un consenso nuovo: quello firmato per un altro piano, o senza piano, non vale.</li>
+<li>Se il modello cambia dopo la firma, il consenso firmato resta valido.</li>
+<li>Se il modello ha una validità in mesi, alla scadenza va firmato di nuovo, anche nello stesso piano.</li>
+<li>Le prestazioni «Non eseguire» e i piani completati non chiedono nulla.</li>
+</ul>
+<p>I documenti non danno mai avvisi gialli: sono solo un aiuto per ricordarli.</p>
+<p><strong>Prima di segnare eseguita</strong> una prestazione collegata a un consenso che per il piano è ancora da
+firmare (mancante, generato e non firmato, o scaduto) compare «Per questa prestazione manca il
+consenso firmato: …» con <strong>Segna comunque eseguita</strong>, <strong>Genera il consenso</strong> e <strong>Annulla</strong>. Vale da
+tutte le strade: la finestra dello stato, il menu <strong>Cambia stato</strong> della riga e del disegno,
+l&#39;ultima fase, <strong>Registra seduta</strong> dall&#39;appuntamento. Nel piano le prestazioni cambiate si
+controllano al <strong>Salva</strong>, tutte insieme in una finestra: <strong>Salva lo stesso</strong> registra senza il
+consenso. Non vale per «In corso», per «Non eseguire», per i consensi obbligatori generali e per i
+documenti. Che una prestazione è stata segnata eseguita senza il consenso firmato resta nel registro
+delle modifiche.</p>
 <h3 id="riportare-in-bozza-un-piano-accettato">Riportare in bozza un piano accettato</h3>
 <p>Serve quando il piano è stato accettato per errore, quando il paziente ha iniziato le cure e poi
 chiede il preventivo scritto, o quando un preventivo già accettato va cambiato. Lo fanno il
@@ -382,7 +455,14 @@ incassi già registrati vanno alle prime rate.</p>
 <h2 id="stato-delle-prestazioni">Stato delle prestazioni</h2>
 <p><a class="img" href="img/piano-stato-prestazione.png"><img src="img/piano-stato-prestazione.png" alt="Le prestazioni del piano e la finestra Stato della prestazione per una corona da eseguire" loading="lazy"></a></p>
 <p>Ogni riga ha lo stato: <strong>da eseguire</strong>, <strong>in corso</strong>, <strong>eseguita</strong>, <strong>non eseguire</strong>. Con
-<strong>Cambia</strong> scegli il nuovo stato, il medico e la data, poi <strong>Applica</strong>. Segnando una prestazione
+<strong>Cambia</strong> scegli il nuovo stato, il medico e la data, poi <strong>Applica</strong>.</p>
+<p><strong>Dal tasto destro.</strong> Con il tasto destro su una riga (o con <strong>⋮</strong>) il menu mostra in alto il nome
+della prestazione con la sede e, sotto <strong>Cambia stato</strong>, un pulsante per ogni stato che si può
+raggiungere da quello attuale (da <strong>Da eseguire</strong>: In corso, Eseguita, Non eseguire). Il pulsante
+apre la stessa finestra di <strong>Cambia</strong> con lo stato già scelto: controlli medico e data e premi
+<strong>Applica</strong>. Nel piano aperto lo stesso vale con il tasto destro su un dente o una zona del disegno
+(viste Disegni e Sigle): compare una sezione per ogni prestazione del piano disegnata in quel punto,
+una sotto l&#39;altra, e sotto le voci di sempre. Chi non può cambiare lo stato vede solo il nome. Segnando una prestazione
 eseguita puoi scegliere di aggiornare anche la situazione dell&#39;odontogramma (per esempio un dente
 otturato).</p>
 <p><strong>Una prestazione sulle superfici che è sul dente intero</strong> (succede con alcune otturazioni portate
@@ -732,7 +812,7 @@ dell&#39;annullamento: lo stesso stato, con le prestazioni, i preventivi e il pi
 <li><strong>Elimina</strong> si può solo per un piano in bozza, annullato o non accettato, senza prestazioni
 iniziate o eseguite e senza appuntamenti collegati.</li>
 </ul>
-<p class="versione">Guida aggiornata alla versione 2.0.28 di Enident.</p>
+<p class="versione">Guida aggiornata alla versione 2.0.29 di Enident.</p>
 </main>
 <footer>
   <span>© <span id="anno"></span> Francesco Paolo Enia</span>

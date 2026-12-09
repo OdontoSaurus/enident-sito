@@ -39,16 +39,23 @@ hr{border:0;border-top:1px solid var(--line);margin:2.5rem 0 1rem}
 <p>Nella scheda del paziente le carte stanno nel tab <strong>Documenti</strong> (l&#39;ultimo), con tre sotto-schede:
 <strong>Anamnesi</strong>, <strong>Consensi</strong>, per i consensi da far firmare, e <strong>Documenti del paziente</strong>, con tutti i
 file del paziente in un posto solo. I modelli
-dei consensi si scrivono in <strong>Impostazioni → Modulistica documenti → Consensi</strong>.</p>
+dei consensi si scrivono in <strong>Impostazioni → Modulistica documenti → Consensi</strong>, quelli dei
+documenti liberi (istruzioni, lettere, prescrizioni…) in <strong>Impostazioni → Modulistica documenti →
+Altri documenti</strong>.</p>
 <h2 id="i-modelli-di-consenso">I modelli di consenso</h2>
 <p><a class="img" href="img/modelli-consenso.png"><img src="img/modelli-consenso.png" alt="Impostazioni, Modulistica documenti, scheda Consensi: i tre modelli attivi" loading="lazy"></a></p>
-<p><strong>Impostazioni → Modulistica documenti</strong> ha tre schede: <strong>Anamnesi</strong>, <strong>Consensi</strong> e <strong>Altri
-documenti</strong> (i modelli del preventivo e della fattura, e della prescrizione al laboratorio). La modulistica la gestiscono il proprietario
+<p><strong>Impostazioni → Modulistica documenti</strong> ha quattro schede: <strong>Anamnesi</strong>, <strong>Consensi</strong>,
+<strong>Documenti</strong> (i modelli del preventivo e della fattura, e della prescrizione al laboratorio) e, per ultima, <strong>Altri documenti</strong> (i documenti liberi: vedi <a href="#i-modelli-dei-documenti">I modelli dei documenti</a>). La modulistica la gestiscono il proprietario
 e gli amministratori.</p>
-<p>In <strong>Altri documenti</strong>, sopra i modelli del preventivo, c&#39;è <strong>Numerare i preventivi</strong> (accesa di
+<p>In <strong>Documenti</strong>, sopra i modelli del preventivo, c&#39;è <strong>Numerare i preventivi</strong> (accesa di
 solito): spenta, i preventivi nuovi nascono senza numero. Nel modello del preventivo, <strong>Quando si
 genera il preventivo</strong> dice come partono le caselle <strong>Mostra solo il totale e lo sconto</strong> e
 <strong>Aggiungi lo schema dentale</strong>. Il preventivo ha solo la firma del paziente per accettazione.</p>
+<p>Ogni modello, anche quelli dei consensi, ha <strong>Mostra il logo</strong> (accesa di serie): il logo dello
+studio, caricato in <strong>Impostazioni → Studio → Logo</strong> (vedi
+<a href="10-impostazioni.html#logo-dello-studio">Impostazioni</a>), compare in alto accanto all&#39;intestazione,
+anche nell&#39;<strong>Anteprima</strong>. Spenta, il documento esce senza logo. Senza un logo caricato non cambia
+nulla. I documenti già creati e quelli firmati restano come sono.</p>
 <p>La scheda <strong>Anamnesi</strong> ha due parti:</p>
 <ul>
 <li><strong>Questionari</strong>: i questionari dell&#39;anamnesi con le loro domande, quale è attivo e quale è il
@@ -56,7 +63,9 @@ predefinito (prima stavano in una sezione a parte delle impostazioni, <strong>An
 più). In <strong>Scadenza dopo la firma (mesi)</strong> scrivi dopo quanti mesi dalla firma l&#39;anamnesi va
 rifatta, per esempio 12; lascia vuoto se non scade;</li>
 <li><strong>Documento stampato</strong>: i modelli del foglio dell&#39;anamnesi da stampare e far firmare. In ogni
-modello <strong>Dimensione del testo</strong> sceglie il corpo del foglio: <strong>Piccolo</strong>, <strong>Normale</strong> o <strong>Grande</strong>.</li>
+modello <strong>Dimensione del testo</strong> sceglie il corpo del foglio: <strong>Piccolo</strong>, <strong>Normale</strong> o <strong>Grande</strong>.
+<strong>Mostra le domande senza risposta</strong> c&#39;è solo nei modelli dell&#39;anamnesi (negli altri documenti non
+serve e non compare).</li>
 </ul>
 <p>Nelle domande <strong>Sì/No con note</strong> scegli in <strong>Mostra note e rischi con</strong> con quale risposta si aprono
 le note e il rischio: <strong>Sì</strong> (la scelta di sempre, per esempio «Problemi allergici?») oppure <strong>No</strong>
@@ -68,6 +77,36 @@ della risposta diventa chiaro anche nell&#39;intestazione del paziente. Se non s
 restano vuote. Nel questionario predefinito ci sono già per le allergie («Allergia a: »), gli
 anticoagulanti («Assume: »), le malattie infettive e quelle cardiocircolatorie. Le anamnesi già
 compilate non cambiano.</p>
+<h2 id="i-modelli-dei-documenti">I modelli dei documenti</h2>
+<p>Nella scheda <strong>Altri documenti</strong> di <strong>Impostazioni → Modulistica documenti</strong> scrivi i documenti che vuoi
+dare ai pazienti: istruzioni dopo un intervento, istruzioni per l&#39;apparecchio, lettere, una
+prescrizione. Il testo lo decidi tu, con lo stesso editor dei consensi. Non sono consensi: non
+scadono, non sono obbligatori e non compaiono negli avvisi «Da firmare».</p>
+<ol>
+<li>Premi <strong>Nuovo modello di documento</strong>.</li>
+<li>Scrivi il <strong>Nome</strong> e scegli la <strong>Categoria</strong> (o lascia <strong>Senza categoria</strong>).</li>
+<li>Scrivi il testo. Dal menu <strong>Inserisci variabile</strong> aggiungi i segnaposto, che si completano da
+soli con i dati del paziente, dello studio e del medico. Ci sono anche i dati del medico:
+<strong>Medico: titolo</strong>, <strong>Medico: nome</strong>, <strong>Medico: numero di iscrizione all&#39;Albo</strong>, <strong>Medico:
+provincia dell&#39;Albo</strong> e <strong>Medico: codice fiscale</strong>. Un segnaposto senza valore resta vuoto.</li>
+<li>Accendi <strong>Il paziente firma questo documento</strong> se in fondo serve la riga per la firma del paziente;
+spenta, la riga non c&#39;è.</li>
+<li><strong>Anteprima PDF</strong> mostra il documento con un paziente inventato. Premi <strong>Salva</strong>.</li>
+</ol>
+<p>Nell&#39;elenco i modelli sono raggruppati per categoria. Per ogni modello:</p>
+<ul>
+<li><strong>Modifica</strong> apre il modello. Se il modello è già stato usato, cambiare il testo crea una
+versione nuova: i documenti già creati restano come sono;</li>
+<li><strong>Duplica</strong> crea un modello nuovo con lo stesso testo, da cambiare;</li>
+<li><strong>Disattiva</strong> lo toglie dall&#39;elenco dei modelli da usare (<strong>Attiva</strong> lo rimette);</li>
+<li><strong>Elimina</strong> lo toglie; i documenti già creati restano nei documenti dei pazienti.</li>
+</ul>
+<p>Sotto l&#39;elenco ci sono le <strong>Categorie</strong>. Scrivi il nome in <strong>Nuova categoria</strong> e premi <strong>Aggiungi</strong>.
+Con <strong>Rinomina</strong>, le frecce ↑ e ↓ (l&#39;ordine) ed <strong>Elimina</strong> le gestisci. Due categorie non possono
+avere lo stesso nome. Eliminando una categoria i suoi modelli restano e passano a <strong>Senza categoria</strong>.
+Le categorie non ci sono di serie, e nemmeno i modelli: li crei tu.</p>
+<p>Il codice fiscale del medico si scrive in <strong>Impostazioni → Operatori</strong>, nel campo <strong>Codice fiscale</strong>
+dell&#39;operatore (facoltativo).</p>
 <h2 id="compilare-lanamnesi">Compilare l&#39;anamnesi</h2>
 <p><a class="img" href="img/anamnesi-compilazione.png"><img src="img/anamnesi-compilazione.png" alt="La compilazione di un'anamnesi: le domande numerate con le risposte Sì e No" loading="lazy"></a></p>
 <p>Nella scheda <strong>Anamnesi</strong> del paziente, <strong>Nuova anamnesi</strong> apre il questionario.</p>
@@ -94,7 +133,8 @@ fatto verificare (per l&#39;informativa, dal consulente privacy dello studio) pr
 <ol>
 <li>Premi <strong>Nuovo modello di consenso</strong>, oppure <strong>Modifica</strong> su un modello.</li>
 <li>Scrivi il <strong>Nome</strong>.</li>
-<li>Scegli se è <strong>Attivo</strong> (solo i modelli attivi compaiono nella scheda del paziente) e se è
+<li>Scegli se è <strong>Attivo</strong> (solo i modelli attivi compaiono nella scheda del paziente), il suo <strong>Uso</strong>
+(vedi <a href="#uso-del-modello">Uso del modello</a>) e, per un consenso <strong>Generale</strong>, se è
 <strong>Obbligatorio</strong> (se manca o è scaduto, la scheda del paziente lo segnala).</li>
 <li>In <strong>Scade dopo (mesi)</strong> scrivi dopo quanti mesi va rifirmato, per esempio 12. Vuoto: non scade.</li>
 <li>Scrivi il testo nell&#39;editor, come in un documento: stile (testo o titoli), grassetto, corsivo,
@@ -194,12 +234,69 @@ agenda si aggiornano subito, anche sugli altri computer. Sotto ogni modello, <st
 la copia firmata.</p>
 <p>In cima alla scheda del paziente l&#39;avviso <strong>Da firmare</strong> elenca, per prima, l&#39;anamnesi quando manca,
 non è firmata o è scaduta (un clic porta alla scheda <strong>Anamnesi</strong>), poi i consensi <strong>obbligatori</strong>
-mancanti o scaduti, con <strong>Vai ai consensi</strong>.</p>
+mancanti o scaduti, con <strong>Vai ai consensi</strong>, e infine i consensi chiesti dai piani di cura accettati,
+con il nome del piano, per esempio «Consenso implantologia (piano «Impianti»)».</p>
+<p>Nella scheda <strong>Consensi</strong>, in alto ci sono i consensi <strong>generali</strong> (senza piano). Sotto, la sezione
+<strong>Per le prestazioni dei piani</strong> elenca i consensi chiesti dai piani di cura accettati del paziente:
+uno per consenso e per piano, con il nome del piano, le prestazioni che lo chiedono (con il dente o
+la zona), lo stato (<strong>Da generare</strong>, <strong>Da firmare</strong>, <strong>Firmato</strong>, <strong>Scaduto</strong>) e gli stessi comandi
+(<strong>Genera</strong>, <strong>Apri e stampa</strong>, <strong>Firmato</strong>, <strong>Carica firmato</strong>). Qui <strong>Genera</strong> lega il consenso a quel
+piano, senza chiederlo. Lo stesso consenso si genera anche dal piano accettato (vedi <a href="13-piani-di-cura.html#consensi-e-documenti-del-piano">Consensi e
+documenti del piano</a>) e dall&#39;appuntamento. In
+fondo restano, senza comandi, i consensi già generati o firmati per un piano che non li chiede più
+(per esempio completato). Un modello solo <strong>Associabile</strong> non compare tra i generali e non si
+genera senza piano.</p>
+<p><a class="img" href="img/consensi-dei-piani.png"><img src="img/consensi-dei-piani.png" alt="La sezione «Per le prestazioni dei piani»: il consenso all'implantologia chiesto da due corone del piano accettato" loading="lazy"></a></p>
 <p>Generare e registrare le firme lo fanno chi scrive la cartella clinica e la segreteria; gli altri
 vedono soltanto.</p>
+<h3 id="immagini-nel-testo">Immagini nel testo</h3>
+<p>Nel testo di un modello di consenso o di documento puoi mettere immagini: uno schema, il disegno di
+un apparecchio, una foto dimostrativa. Non vanno messe immagini del paziente, né timbri o firme.</p>
+<ol>
+<li>Nell&#39;editor del modello metti il cursore dove vuoi l&#39;immagine e premi <strong>Immagine</strong> nella barra.</li>
+<li>Scegli un file <strong>PNG</strong> o <strong>JPEG</strong> (al massimo 5 MB). Enident lo rimpicciolisce se serve e toglie
+i dati nascosti (per esempio quelli della fotocamera).</li>
+<li>L&#39;immagine entra come blocco a sé, senza testo intorno. Fai clic sull&#39;immagine per i comandi:<ul>
+<li><strong>Larghezza:</strong> <strong>Piccola</strong> (un terzo della pagina), <strong>Media</strong> (metà) o <strong>Grande</strong> (tutta la
+larghezza del testo); le proporzioni restano sempre quelle dell&#39;immagine;</li>
+<li><strong>Allineamento:</strong> <strong>Sinistra</strong>, <strong>Centro</strong> o <strong>Destra</strong>;</li>
+<li><strong>Didascalia</strong> (facoltativa): una riga sotto l&#39;immagine;</li>
+<li><strong>↑</strong> e <strong>↓</strong> la spostano sopra o sotto il blocco vicino (o trascinala); <strong>Togli</strong> la toglie.</li>
+</ul>
+</li>
+<li>Premi <strong>Salva</strong>.</li>
+</ol>
+<p>Un modello può avere al massimo <strong>10 immagini</strong>. Le immagini si vedono nell&#39;anteprima e nei PDF dei
+consensi e dei documenti. In un modello già usato, cambiare o togliere un&#39;immagine crea una versione
+nuova, come per il testo: i consensi già firmati restano con la loro. <strong>Duplica</strong> e la copia delle
+impostazioni tra studi portano anche le immagini.</p>
+<p>Quando ritocchi un documento per un paziente (vedi <a href="#nuovo-documento-dai-modelli">Nuovo documento dai
+modelli</a>), le immagini del modello sono al loro posto: puoi toglierle o
+spostarle in quel documento, ma non aggiungerne di nuove.</p>
+<p>Un&#39;immagine caricata e poi non salvata in nessun modello (per esempio se chiudi l&#39;editor con
+<strong>Annulla</strong>) si toglie da sola dopo un giorno. Un&#39;immagine usata da una versione del modello, anche
+vecchia, o da un documento già creato per un paziente non si toglie mai.</p>
+<h3 id="uso-del-modello">Uso del modello</h3>
+<p>Ogni modello di consenso e di documento ha due caselle, <strong>Uso del modello</strong> (almeno una va spuntata;
+cambiarle non crea una versione nuova del testo):</p>
+<ul>
+<li><strong>Generale</strong>: il modello compare nella scheda <strong>Consensi</strong> del paziente (o, per un documento, nella
+scelta di <strong>Nuovo documento</strong>) e si usa senza un piano di cura. Solo un consenso generale può essere
+<strong>Obbligatorio</strong>.</li>
+<li><strong>Associabile a una prestazione</strong>: il modello si può collegare alle prestazioni del listino (vedi
+<a href="13-piani-di-cura.html#consensi-e-documenti-collegati-a-una-prestazione">Consensi e documenti collegati a una
+prestazione</a>). Un consenso
+così si firma per il piano che lo chiede.</li>
+</ul>
+<p>Con tutte e due, il modello compare in tutti e due i posti, e sono <strong>due consensi distinti</strong>: la firma
+del consenso generale non vale per il piano, e quella del piano non vale come generale.</p>
+<p>Nell&#39;elenco dei modelli si vede l&#39;uso: «Generale», «Per le prestazioni (3)» con quante prestazioni
+lo usano, o tutti e due. Ai modelli che c&#39;erano già, Enident ha lasciato <strong>Generale</strong> e ha spuntato
+<strong>Associabile</strong> a quelli già collegati a qualche prestazione.</p>
 <h3 id="il-segno-in-agenda">Il segno in agenda</h3>
 <p>Sugli appuntamenti dei pazienti con l&#39;anamnesi mancante, non firmata o scaduta, o a cui manca un
-consenso obbligatorio (o lo hanno scaduto), l&#39;agenda mostra una piccola icona arancione con un foglio
+consenso obbligatorio (o lo hanno scaduto), o un consenso chiesto da un loro piano di cura accettato
+(con il nome del piano nel suggerimento), l&#39;agenda mostra una piccola icona arancione con un foglio
 e il punto esclamativo, accanto alle icone dello stato e del richiamo. Passandoci sopra si legge
 tutto, per esempio «Da firmare: Anamnesi (scaduta), Privacy». Vale in tutte le viste
 dell&#39;agenda, anche sul telefono; non compare nella stampa. Quando il consenso viene firmato, l&#39;icona
@@ -230,7 +327,29 @@ dieci anni.</li>
 </li>
 <li>Con WhatsApp configurato, i PDF si possono inviare al paziente.</li>
 </ul>
-<p class="versione">Guida aggiornata alla versione 2.0.28 di Enident.</p>
+<h3 id="nuovo-documento-dai-modelli">Nuovo documento dai modelli</h3>
+<p>Chi può creare i consensi può creare anche i documenti dai modelli.</p>
+<ol>
+<li>Nella scheda <strong>Documenti del paziente</strong> premi <strong>Nuovo documento</strong>.</li>
+<li>In cima, <strong>Per le prestazioni dei piani</strong>, ci sono i documenti collegati alle prestazioni dei
+piani accettati del paziente, con il piano, le prestazioni e «generato il …» o «non ancora
+generato» (nessun avviso). Sotto, in <strong>Tutti i modelli</strong>, scegli la <strong>Categoria</strong> (o <strong>Tutte</strong>) e
+il modello <strong>Generale</strong>. <strong>Cerca per nome</strong> trova il modello scrivendo una parte del nome. Ci sono
+solo i modelli attivi.</li>
+<li>Se il modello usa i dati del medico, scegli il <strong>Medico</strong> e premi <strong>Continua</strong>. Se non li usa, non
+ti viene chiesto nulla.</li>
+<li>Si apre il documento già completato con i dati del paziente, impaginato come uscirà in stampa:
+intestazione dello studio, logo e riga della firma. Puoi <strong>ritoccare il testo</strong> con gli stessi
+comandi dell&#39;editor (grassetto, elenchi, tabelle…). La modifica vale solo per questo documento:
+il modello non cambia. Intestazione e firma non si cambiano qui.</li>
+<li><strong>Anteprima PDF</strong> mostra il PDF del testo ritoccato. Premi <strong>Genera il PDF</strong>.</li>
+</ol>
+<p>Il PDF va nei documenti del paziente, con il nome del modello e la data, tipo <strong>Documento</strong>. Lo apri,
+lo scarichi, lo rinomini, lo stampi e lo invii su WhatsApp come gli altri PDF. Con <strong>Tipo: Documento</strong>
+compare anche il filtro <strong>Categoria</strong>.</p>
+<p>Accanto a ogni documento creato dai modelli c&#39;è <strong>Crea di nuovo</strong>: riparte dal testo usato quella
+volta (con i ritocchi), che puoi cambiare ancora prima di generare un PDF nuovo.</p>
+<p class="versione">Guida aggiornata alla versione 2.0.29 di Enident.</p>
 </main>
 <footer>
   <span>© <span id="anno"></span> Francesco Paolo Enia</span>

@@ -41,14 +41,19 @@ automatico, l&#39;invio a mano e la pagina Comunicazioni. Per collegare SMS e Wh
 <a href="06-canali.html">Canali</a>.</p>
 <p>In breve:</p>
 <ol>
-<li>scrivi o controlla i testi in <strong>Impostazioni → Template</strong>;</li>
-<li>attiva una regola in <strong>Impostazioni → Promemoria</strong> (quella a 24 ore è già pronta, va solo
+<li>scrivi o controlla i testi in <strong>Impostazioni → Promemoria → Template</strong>;</li>
+<li>attiva una regola in <strong>Impostazioni → Promemoria → Regole</strong> (quella a 24 ore è già pronta, va solo
 accesa);</li>
 <li>controlla in <strong>Comunicazioni</strong> cosa è partito e cosa hanno risposto i pazienti.</li>
 </ol>
+<p><strong>Impostazioni → Promemoria</strong> (proprietario e amministratori) ha cinque sotto-sezioni, nella riga in
+alto: <strong>Regole</strong> (l&#39;invio automatico e il canale per chi non ha preferenza), <strong>SMS</strong> e <strong>WhatsApp</strong>
+(il collegamento dei canali, vedi <a href="06-canali.html">Canali</a>), <strong>Email</strong> (le email ai pazienti, vedi
+<a href="#le-email-ai-pazienti">sotto</a>) e <strong>Template</strong> (i testi dei messaggi). I link dell&#39;app che
+portavano alle vecchie pagine SMS, WhatsApp e Template aprono la sotto-sezione giusta.</p>
 <h2 id="i-template-i-testi-dei-messaggi">I template: i testi dei messaggi</h2>
-<p><a class="img" href="img/impostazioni-template.png"><img src="img/impostazioni-template.png" alt="Impostazioni → Template, scheda Email" loading="lazy"></a></p>
-<p>In <strong>Impostazioni → Template</strong> ci sono tre schede: <strong>Email</strong>, <strong>SMS</strong> e <strong>WhatsApp</strong>. Ogni studio
+<p><a class="img" href="img/impostazioni-template.png"><img src="img/impostazioni-template.png" alt="Impostazioni → Promemoria → Template, scheda Email" loading="lazy"></a></p>
+<p>In <strong>Impostazioni → Promemoria → Template</strong> ci sono tre schede: <strong>Email</strong>, <strong>SMS</strong> e <strong>WhatsApp</strong>. Ogni studio
 nasce con due template per l&#39;email e due per l&#39;SMS: «Promemoria standard» (il preferito, con la
 ★) e «Richiesta di conferma».</p>
 <h3 id="scrivere-o-modificare-un-template-email-e-sms">Scrivere o modificare un template (email e SMS)</h3>
@@ -142,8 +147,8 @@ nuovo in approvazione.</p>
 <p>Un modello approvato non si modifica: per cambiare il testo se ne crea uno nuovo. Con Twilio puoi
 anche registrare un modello già creato su Twilio, con il suo <strong>Content SID</strong>.</p>
 <h2 id="le-regole-dellinvio-automatico">Le regole dell&#39;invio automatico</h2>
-<p><a class="img" href="img/impostazioni-promemoria.png"><img src="img/impostazioni-promemoria.png" alt="Impostazioni → Promemoria" loading="lazy"></a></p>
-<p>In <strong>Impostazioni → Promemoria</strong> (proprietario e amministratori) ogni regola dice <strong>quando</strong>, <strong>su
+<p><a class="img" href="img/impostazioni-promemoria.png"><img src="img/impostazioni-promemoria.png" alt="Impostazioni → Promemoria → Regole" loading="lazy"></a></p>
+<p>In <strong>Impostazioni → Promemoria → Regole</strong> (proprietario e amministratori) ogni regola dice <strong>quando</strong>, <strong>su
 quale canale</strong> e <strong>con quale template</strong> parte il promemoria.</p>
 <ol>
 <li>Spunta <strong>Attiva</strong>.</li>
@@ -177,11 +182,39 @@ se è scelto e c&#39;è il recapito;</li>
 </ul>
 <p>In agenda la <strong>campanella</strong> su un appuntamento indica che il promemoria è partito.</p>
 <h3 id="canale-per-i-pazienti-senza-preferenza">Canale per i pazienti senza preferenza</h3>
-<p>In fondo a <strong>Impostazioni → Promemoria</strong> scegli il canale per i pazienti che nella scheda hanno
+<p>In fondo a <strong>Impostazioni → Promemoria → Regole</strong> scegli il canale per i pazienti che nella scheda hanno
 «Nessuna preferenza»: Nessuno, WhatsApp, SMS o Email. Vale per le regole con il canale preferito del
 paziente e per il promemoria del giorno. All&#39;inizio è <strong>Nessuno</strong>: finché non lo cambi questi pazienti
 non ricevono promemoria. Con <strong>Invia ora</strong> a un paziente che non vuole essere contattato l&#39;app lo
 ricorda prima dell&#39;invio.</p>
+<h2 id="le-email-ai-pazienti">Le email ai pazienti</h2>
+<p>In <strong>Impostazioni → Promemoria → Email</strong> decidi come partono le email dello studio ai pazienti:
+promemoria automatici e a mano, promemoria del giorno, email della prenotazione online. Le email di
+Enident ai membri dello studio (accesso, inviti, sicurezza, abbonamento) non cambiano.</p>
+<ol>
+<li><strong>Usa l&#39;email per i messaggi ai pazienti</strong> (acceso di serie). Spento, l&#39;email si vede
+disattivata con il motivo dove scegli il canale, e i promemoria automatici che sarebbero partiti
+per email non partono (in Comunicazioni risultano «non inviati» con il motivo «email ai pazienti
+spenta»). Enident <strong>non</strong> passa da solo a SMS o WhatsApp, che sono a pagamento. Le email della
+prenotazione online partono comunque: servono al paziente per prenotare.</li>
+<li><strong>Nome mostrato come mittente</strong>: il paziente vede «<em>nome</em> tramite Enident». Vuoto, è il nome
+dello studio. Non può contenere <code>&lt;</code>, <code>&gt;</code>, <code>&quot;</code> e virgole. L&#39;indirizzo del mittente resta quello di
+Enident, così le email non finiscono nello spam.</li>
+<li><strong>Manda le risposte all&#39;email dello studio</strong> (spento di serie): se il paziente risponde a
+un&#39;email, la risposta arriva all&#39;email dello studio. Serve l&#39;email nei dati dello studio
+(<strong>Impostazioni → Studio</strong>): senza, la casella è disattivata con il rimando. Se poi togli l&#39;email
+dello studio, le risposte non arrivano più allo studio.</li>
+<li>Controlla il riquadro <strong>Come le vede il paziente</strong> («Da: … · Le risposte arrivano a: …») e premi
+<strong>Salva</strong>.</li>
+<li>Per vederla davvero premi <strong>Manda un&#39;email di prova</strong>: arriva al <strong>tuo</strong> indirizzo (quello con
+cui accedi a Enident), con il mittente e le risposte <strong>salvati</strong>, e sotto compare «Email di prova
+inviata a …». Prova anche a rispondere, per vedere dove arriva la risposta. Con modifiche non
+ancora salvate il pulsante è disattivato («Salva prima le modifiche»). La prova arriva anche con
+le email ai pazienti spente (lo dice nel testo); al massimo 5 prove all&#39;ora.</li>
+</ol>
+<p>In cima alle email ai pazienti non c&#39;è la scritta «Enident»: c&#39;è il logo dello studio, se lo avete
+caricato (vedi <a href="10-impostazioni.html#logo-dello-studio">Logo dello studio</a>), altrimenti il nome dello
+studio nel colore dello studio. Il mittente resta «<em>nome</em> tramite Enident».</p>
 <h2 id="inviare-un-promemoria-a-mano">Inviare un promemoria a mano</h2>
 <h3 id="a-un-paziente">A un paziente</h3>
 <p><a class="img" href="img/invia-promemoria.png"><img src="img/invia-promemoria.png" alt="Invia il promemoria" loading="lazy"></a></p>
@@ -203,7 +236,10 @@ riuscito non conta.</p>
 <p><a class="img" href="img/promemoria-giornata.png"><img src="img/promemoria-giornata.png" alt="Promemoria del giorno" loading="lazy"></a></p>
 <ol>
 <li>In una vista giornaliera dell&#39;agenda premi <strong>Promemoria del giorno</strong>.</li>
-<li>Scegli il canale (anche «Canale preferito del paziente») e, se fisso, il template.</li>
+<li>Scegli il canale (anche «Canale preferito del paziente») e, se fisso, il template. I canali che
+lo studio non può usare (email spenta, SMS e WhatsApp non configurati o non compresi nel piano)
+si vedono disattivati, con il motivo tra parentesi. Se lo studio non può usare nessun canale, la
+finestra lo dice e <strong>Invia</strong> resta disattivato.</li>
 <li>Controlla l&#39;elenco: chi ha già ricevuto il promemoria o non è raggiungibile parte deselezionato,
 con il motivo. Conta come già ricevuto anche un promemoria ancora in partenza (per esempio se hai
 appena premuto <strong>Invia</strong> e riapri la finestra).</li>
@@ -287,7 +323,7 @@ o un WhatsApp (su WhatsApp solo entro 24 ore dal suo ultimo messaggio: la finest
 </ol>
 <hr>
 <p><a href="04-in-sospeso.html">← In sospeso</a> · <a href="index.html">Indice</a> · <a href="06-canali.html">Canali →</a></p>
-<p class="versione">Guida aggiornata alla versione 2.0.28 di Enident.</p>
+<p class="versione">Guida aggiornata alla versione 2.0.29 di Enident.</p>
 </main>
 <footer>
   <span>© <span id="anno"></span> Francesco Paolo Enia</span>
