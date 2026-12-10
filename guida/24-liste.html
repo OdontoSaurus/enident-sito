@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>24. Liste di pazienti – Guida di Enident</title>
+<meta name="description" content="Guida di Enident, l'agenda per studi dentistici: 24. Liste di pazienti.">
+<link rel="icon" type="image/svg+xml" href="/icona.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/stile.css">
+<style>
+main{max-width:52rem}
+.brand{max-width:52rem;display:flex;gap:.6rem;align-items:baseline}
+.brand .sez{font-weight:500;color:var(--ink)}
+footer{max-width:52rem}
+main img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:.5rem;box-shadow:0 1px 3px rgba(34,27,22,.08)}
+main p img{vertical-align:top;margin:0 .4rem .4rem 0}
+a.img{display:inline-block}
+main a{overflow-wrap:anywhere}
+code{background:#FFF4EC;border-radius:.25rem;padding:.05rem .3rem;font-size:.9em}
+pre{background:#FFF4EC;border-radius:.5rem;padding:.8rem 1rem;overflow-x:auto;white-space:pre-wrap}
+pre code{padding:0;background:none}
+blockquote{background:#FFF4EC;border-left:4px solid var(--brand);padding:.6rem 1rem;margin:1rem 0;border-radius:0 .5rem .5rem 0}
+blockquote p{margin:.3rem 0}
+.tabella{overflow-x:auto}
+h3{font-size:1.08rem;margin:1.6rem 0 .4rem}
+h4{font-size:1rem;margin:1.3rem 0 .3rem}
+hr{border:0;border-top:1px solid var(--line);margin:2.5rem 0 1rem}
+.versione{color:var(--ink-soft);font-size:.9rem}
+</style>
+</head>
+<body>
+<header><div class="brand"><a href="/">Enident</a><a class="sez" href="./">Guida</a></div></header>
+<main>
+<!-- flag: liste -->
+<h1 id="24-liste-di-pazienti">24. Liste di pazienti</h1>
+<p>Le <strong>liste</strong> raccolgono i pazienti che vuoi ritrovare insieme: per esempio «Recensione lasciata»
+(chi ha già lasciato la recensione, per non chiederla di nuovo) o «Pazienti di consulenza». Ogni
+lista ha un <strong>nome</strong> e un <strong>colore</strong>, vale solo per lo studio in cui la crei e un paziente può stare
+in più liste. Le liste sono di due tipi:</p>
+<ul>
+<li><strong>a mano</strong>: i pazienti li aggiungi e li togli tu;</li>
+<li><strong>con filtri</strong>: si riempiono da sole con i pazienti che rispettano le condizioni che scegli (per
+esempio «visti negli ultimi 30 giorni e non nella lista &quot;Recensione lasciata&quot;»), sempre aggiornate.</li>
+</ul>
+<h2 id="chi-le-vede">Chi le vede</h2>
+<p>Di serie le liste le vedono e le modificano solo il <strong>titolare</strong> e gli <strong>amministratori</strong>. Agli altri
+membri il titolare può dare, in <strong>Impostazioni → Membri → Permessi</strong>, «Vedere le liste
+personalizzate di pazienti» oppure anche «Creare e modificare le liste e aggiungere o togliere
+pazienti».</p>
+<h2 id="la-pagina-delle-liste">La pagina delle liste</h2>
+<p><a class="img" href="img/liste-pagina.png"><img src="img/liste-pagina.png" alt="La pagina «Liste»: a sinistra le liste con il colore e il numero di pazienti, a destra i pazienti della lista scelta" loading="lazy"></a></p>
+<p>Si apre con l&#39;icona <strong>Liste</strong> nella barra laterale. A sinistra ci sono le liste, con il colore e il
+numero di pazienti; scegline una per vederne i pazienti, con la cartella, il telefono e la data in
+cui sono stati aggiunti. Sul telefono le liste e i pazienti si vedono uno alla volta: <strong>Tutte le
+liste</strong> torna all&#39;elenco.</p>
+<p>Per creare una lista:</p>
+<ol>
+<li>Premi <strong>Nuova lista</strong>.</li>
+<li>Scrivi il <strong>Nome</strong> (due liste dello stesso studio non possono avere lo stesso nome).</li>
+<li>Scegli il <strong>Colore</strong>: è quello dell&#39;etichetta nella scheda del paziente.</li>
+<li>In <strong>Come si riempie</strong> scegli <strong>A mano</strong> oppure <strong>Con filtri</strong> (vedi
+<a href="#liste-con-filtri">Liste con filtri</a>).</li>
+<li>Premi <strong>Salva</strong>.</li>
+</ol>
+<p><strong>Modifica lista</strong> cambia nome e colore (nelle liste con filtri <strong>Modifica filtri</strong> cambia anche le
+condizioni); <strong>Elimina lista</strong> toglie la lista (i pazienti restano nell&#39;archivio).</p>
+<h2 id="liste-con-filtri">Liste con filtri</h2>
+<p><a class="img" href="img/liste-filtri.png"><img src="img/liste-filtri.png" alt="Il costruttore dei filtri: le condizioni con i loro valori e il numero dei pazienti che le rispettano" loading="lazy"></a></p>
+<p>Una lista con filtri contiene sempre i pazienti che rispettano le condizioni <strong>in quel momento</strong>: il
+numero nell&#39;elenco delle liste si aggiorna da solo. Per esempio, per chiedere una recensione a chi è
+venuto da poco e non l&#39;ha ancora lasciata:</p>
+<ol>
+<li>Premi <strong>Nuova lista</strong>, scrivi il nome (per esempio «Da chiedere la recensione») e in <strong>Come si
+riempie</strong> scegli <strong>Con filtri</strong>.</li>
+<li>In <strong>Quali condizioni</strong> lascia <strong>Tutte le condizioni</strong> (il paziente le deve rispettare tutte;
+con <strong>Almeno una condizione</strong> ne basta una).</li>
+<li>In <strong>Condizione</strong> scegli <strong>Appuntamento nel periodo</strong> e premi <strong>Aggiungi condizione</strong>. Lascia
+<strong>Qualunque tipo</strong>, spunta <strong>Solo in un periodo</strong> e scegli <strong>Negli ultimi</strong> 30 <strong>giorni</strong>.</li>
+<li>Aggiungi la condizione <strong>In un&#39;altra lista</strong>, scegli <strong>Non è nella lista</strong> e la lista
+«Recensione lasciata».</li>
+<li>Sotto le condizioni vedi subito <strong>Pazienti che rispettano i filtri</strong>: il numero cambia mentre
+modifichi (gli <a href="#escludere-un-paziente">esclusi a mano</a> restano comunque fuori). Premi <strong>Salva</strong>.</li>
+</ol>
+<p>Le condizioni che puoi usare:</p>
+<ul>
+<li><strong>Paziente:</strong> età (da… a…), sesso, comune di residenza, paziente attivo (sì o no), cartella
+creata nel periodo.</li>
+<li><strong>Appuntamenti:</strong> ultimo appuntamento più vecchio di… (anche chi non ne ha mai avuti, se lo
+spunti), nessun appuntamento futuro, appuntamento nel periodo (di qualunque tipo o di un tipo
+scelto), oppure mai. Gli
+appuntamenti annullati e quelli a cui il paziente non si è presentato non contano.</li>
+<li><strong>Prestazioni e piani:</strong> prestazione del listino eseguita nel periodo (o mai), ultima esecuzione
+di una prestazione più vecchia di… (per esempio l&#39;ultima igiene oltre 6 mesi fa), piano di cura in
+uno stato, preventivo non accettato da più di… giorni.</li>
+<li><strong>Contabilità:</strong> saldo da pagare sull&#39;eseguito oltre un importo (calcolato come negli Insoluti).</li>
+<li><strong>Richiami:</strong> richiamo scaduto (aperto, con la data già passata).</li>
+<li><strong>Altre liste:</strong> è o non è in una lista a mano.</li>
+</ul>
+<p>I periodi si scelgono come <strong>Negli ultimi</strong> N giorni o mesi, oppure <strong>Dal … al …</strong>. Le condizioni
+di prestazioni, piani e contabilità compaiono solo se lo studio ha quelle funzioni. Se una condizione
+non si può calcolare (per esempio usa una lista che hai eliminato), la lista lo dice e quella
+condizione non conta.</p>
+<h3 id="escludere-un-paziente">Escludere un paziente</h3>
+<p>Per non scrivere a un paziente che rispetta le condizioni, premi <strong>Escludi</strong> sulla sua riga e
+conferma: resta fuori dalla lista finché non lo rimetti dentro. Premi <strong>Esclusi</strong> sotto l&#39;elenco per
+vederli; <strong>Rimetti nella lista</strong> lo fa tornare (se rispetta ancora le condizioni).</p>
+<p>Le liste con filtri si esportano in Excel, si stampano e ricevono il messaggio a tutta la lista come
+quelle a mano; non hanno l&#39;etichetta nella scheda del paziente e non compaiono nel filtro
+dell&#39;elenco dei pazienti.</p>
+<h2 id="aggiungere-e-togliere-i-pazienti">Aggiungere e togliere i pazienti</h2>
+<p>Vale per le liste a mano.</p>
+<p>Dalla pagina della lista:</p>
+<ol>
+<li>In <strong>Aggiungi un paziente</strong> scrivi il nome, il cognome o il telefono e scegli il paziente.</li>
+<li>Per toglierlo premi <strong>Togli dalla lista</strong> sulla sua riga e conferma.</li>
+</ol>
+<p>Dalla scheda del paziente:</p>
+<p><a class="img" href="img/liste-scheda.png"><img src="img/liste-scheda.png" alt="Le etichette delle liste sotto il nome del paziente" loading="lazy"></a></p>
+<ol>
+<li>Sotto il nome ci sono le <strong>etichette</strong> delle liste in cui si trova, ognuna con il suo colore.</li>
+<li>Premi <strong>Liste</strong> (o <strong>Aggiungi a una lista</strong> se non è ancora in nessuna).</li>
+<li>Spunta le liste in cui deve stare, togli la spunta da quelle da cui deve uscire e premi <strong>Salva</strong>.</li>
+</ol>
+<h2 id="filtrare-lelenco-dei-pazienti">Filtrare l&#39;elenco dei pazienti</h2>
+<p><a class="img" href="img/liste-filtro.png"><img src="img/liste-filtro.png" alt="Il filtro per liste sopra l'elenco dei pazienti" loading="lazy"></a></p>
+<p>Sopra l&#39;elenco dei pazienti, in <strong>Liste</strong>, premi una o più etichette: l&#39;elenco mostra solo i pazienti
+che sono in almeno una delle liste scelte, e la ricerca funziona come sempre. <strong>Tutti i pazienti</strong>
+toglie il filtro.</p>
+<h2 id="mandare-un-messaggio-a-tutta-la-lista">Mandare un messaggio a tutta la lista</h2>
+<p><a class="img" href="img/liste-messaggio.png"><img src="img/liste-messaggio.png" alt="La finestra del messaggio alla lista: canale, modello e pazienti, con gli esclusi e il motivo" loading="lazy"></a></p>
+<p>Il testo è sempre un <strong>modello preparato prima</strong> in <strong>Impostazioni → Promemoria → Template →
+Messaggi alle liste</strong> (vedi <a href="05-promemoria-e-comunicazioni.html#i-modelli-dei-messaggi-alle-liste">I modelli dei messaggi alle liste</a>).</p>
+<ol>
+<li>Nella pagina della lista premi <strong>Messaggio a tutta la lista</strong>.</li>
+<li>Scegli il <strong>Canale</strong> (WhatsApp, SMS o email): quelli che lo studio non può usare sono disattivati,
+con il motivo.</li>
+<li>Scegli il <strong>Modello</strong>. Se per quel canale non ce n&#39;è ancora uno, la finestra lo dice e porta alle
+impostazioni.</li>
+<li>Controlla i pazienti: sono spuntati tutti quelli che possono riceverlo. Chi non lo riceve è
+disattivato con il motivo (non vuole essere contattato, archiviato, deceduto, senza numero o
+email). Togli la spunta a chi vuoi escludere; passando il mouse su un paziente vedi il suo testo.</li>
+<li>Premi <strong>Invia a …</strong>: il riepilogo dice quanti messaggi partono e, per gli SMS, quanti SMS conta il
+testo. Premi <strong>Invia i messaggi</strong> per confermare.</li>
+</ol>
+<p>I messaggi partono come i promemoria e l&#39;esito di ognuno si vede in <strong>Comunicazioni</strong>. Premere due
+volte non manda due volte lo stesso messaggio. Lo mandano il titolare, gli amministratori e la
+segreteria con il permesso di modificare le liste.</p>
+<h2 id="esportare-e-stampare">Esportare e stampare</h2>
+<p>Nella pagina di una lista:</p>
+<ul>
+<li><strong>Esporta in Excel</strong> salva un file con cognome e nome, cartella, telefono, email e data di
+aggiunta di tutti i pazienti della lista.</li>
+<li><strong>Stampa</strong> apre l&#39;anteprima del PDF con l&#39;intestazione dello studio e gli stessi dati, da stampare
+o salvare.</li>
+</ul>
+<p>Esportazioni e stampe restano nel registro delle attività dello studio.</p>
+</main>
+<footer>
+  <span>© <span id="anno"></span> Francesco Paolo Enia</span>
+  <a href="./">Indice della guida</a>
+  <a href="/download/">Scarica l'app</a>
+  <a href="/termini">Termini di servizio</a>
+  <a href="/privacy">Informativa privacy</a>
+</footer>
+<script>document.getElementById('anno').textContent=new Date().getFullYear();</script>
+</body>
+</html>
