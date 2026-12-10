@@ -474,6 +474,25 @@ resta valido, perché diceva già quel dente) e l&#39;odontogramma si aggiorna s
 <li><strong>Esegui senza aggiornare l&#39;odontogramma</strong>: la prestazione risulta eseguita come sempre
 (contabilità e cronologia), lo stato dentale non si disegna e nella riga resta una nota.</li>
 </ol>
+<p><strong>Quando l&#39;esito non sta con lo stato del dente.</strong> Alcuni stati non possono stare insieme: per
+esempio un impianto senza corona ammette solo la corona o il pilastro di ponte. Un&#39;otturazione o una
+frattura su un impianto <strong>con la corona</strong> invece vanno bene (si ripara la corona). Se eseguendo una
+prestazione il suo esito non può stare con lo stato attuale, la prestazione non si blocca: si apre
+la finestra <strong>Stato dell&#39;odontogramma incompatibile</strong>, che dice quale stato c&#39;è e quale si
+segnerebbe, con tre scelte.</p>
+<p><a class="img" href="img/piano-stato-incompatibile.png"><img src="img/piano-stato-incompatibile.png" alt="La finestra «Stato dell'odontogramma incompatibile»: Annulla, Sostituisci lo stato e, proposta, Lascia lo stato attuale" loading="lazy"></a></p>
+<ol>
+<li><strong>Lascia lo stato attuale</strong> (la scelta proposta, anche con <strong>Invio</strong>): la prestazione si segna
+eseguita e l&#39;odontogramma resta com&#39;è.</li>
+<li><strong>Sostituisci lo stato</strong>: l&#39;app spiega cosa succederà, per esempio «Sull&#39;elemento 22 verrà rimosso
+lo stato Impianto e messo lo stato Otturato. Sei sicuro?». Confermando, lo stato di prima finisce
+il giorno dell&#39;esecuzione e da quel giorno c&#39;è quello nuovo (prima di quel giorno l&#39;odontogramma
+lo mostra ancora).</li>
+<li><strong>Annulla</strong>: non si segna niente e puoi cambiare l&#39;esecuzione.</li>
+</ol>
+<p>Succede nel piano (anche con più prestazioni nello stesso <strong>Salva</strong>: la finestra si apre per ognuna,
+e <strong>Usa la stessa scelta per le altre prestazioni</strong> vale per tutte), nella seduta, nelle fasi e con
+l&#39;assistente. Gli stati dell&#39;odontogramma si modificano o si eliminano dalla sua scheda come sempre.</p>
 <p><strong>Nota sulla prestazione:</strong> segnando una prestazione in corso o eseguita, e nelle sedute e nelle
 fasi, puoi scrivere una nota facoltativa. Va nel diario come nota sulla prestazione, con la data e
 il medico dell&#39;esecuzione, e si modifica per 24 ore come le altre note. Nel piano si salva con il
@@ -583,8 +602,9 @@ eseguito, grigio la situazione attuale; le superfici accanto alla sigla, la barr
 denti mancanti con la sigla «MAN», le prestazioni di quadranti, sestanti e
 arcate sulle loro linee e quelle generali nella striscia <strong>Bocca/Generale</strong>; sotto, la legenda
 delle sigle della pagina;</li>
-<li>le <strong>prestazioni</strong> con il dente o la sede, lo stato (eseguita con la data) e sotto ognuna la sua
-nota;</li>
+<li>le <strong>prestazioni</strong> con il dente o la sede, lo stato e sotto ognuna la sua nota. Per quelle eseguite
+o in corso lo stato dice anche quando e chi: «Eseguita il 03/02/2026 da Dott.ssa Giulia Ferri»,
+«In corso dal 01/12/2026 da Dott.ssa Giulia Ferri»;</li>
 <li>le <strong>note dei denti</strong> del piano e le <strong>note del piano</strong>.</li>
 </ol>
 <p>I prezzi non ci sono, e nemmeno righe di data e firma.</p>
@@ -812,7 +832,7 @@ dell&#39;annullamento: lo stesso stato, con le prestazioni, i preventivi e il pi
 <li><strong>Elimina</strong> si può solo per un piano in bozza, annullato o non accettato, senza prestazioni
 iniziate o eseguite e senza appuntamenti collegati.</li>
 </ul>
-<p class="versione">Guida aggiornata alla versione 2.0.29 di Enident.</p>
+<p class="versione">Guida aggiornata alla versione 2.0.30 di Enident.</p>
 </main>
 <footer>
   <span>© <span id="anno"></span> Francesco Paolo Enia</span>
