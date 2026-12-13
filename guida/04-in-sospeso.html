@@ -148,7 +148,7 @@ proprietario e gli amministratori preparano dei modelli in <strong>Impostazioni 
 calendario: un richiamo creato il 31 agosto con 6 mesi cade il 28 febbraio.</li>
 <li>Se vuoi, scrivi le <strong>Note</strong>, che finiranno nelle note del richiamo.</li>
 <li>Se vuoi, scegli il <strong>Tipo di appuntamento proposto</strong> e la <strong>Durata (minuti)</strong>: il richiamo creato
-dal modello li ricorda, e con <strong>Crea appuntamento</strong> sono già proposti (si possono cambiare). Un
+dal modello li ricorda, e con <strong>Prendi appuntamento</strong> sono già proposti (si possono cambiare). Un
 tipo disattivato dopo resta scritto «(non più disponibile)» e non si propone più.</li>
 <li><strong>Salva</strong>.</li>
 </ol>
@@ -168,8 +168,11 @@ settimana</strong>) e <strong>Salva</strong>: il richiamo sparisce da quelli di 
 <strong>Subito</strong> toglie la data.</li>
 <li><strong>Salva</strong> salva le modifiche e lascia il richiamo aperto, nella lista.</li>
 <li>Quando hai finito:<ul>
-<li><strong>Crea appuntamento:</strong> si apre il nuovo appuntamento già compilato; salvato, il richiamo si
-chiude da solo;</li>
+<li><strong>Prendi appuntamento:</strong> si apre il nuovo appuntamento già compilato; salvato, il richiamo
+diventa <a href="#con-appuntamento">con appuntamento</a>;</li>
+<li><strong>Appuntamento già dato:</strong> se il paziente ha già un appuntamento (preso al telefono o da
+un&#39;altra parte), sceglilo tra i suoi appuntamenti futuri e premi <strong>Collega</strong>: anche così il
+richiamo diventa <a href="#con-appuntamento">con appuntamento</a>;</li>
 <li><strong>Metti in lista d&#39;attesa:</strong> il paziente passa in lista e il richiamo si chiude;</li>
 <li><strong>Chiudi richiamo</strong> (in fondo, staccato dal <strong>Salva</strong>): scegli <strong>Fatto</strong> (il paziente è stato
 richiamato) o <strong>Non serve più</strong>, scrivi l&#39;esito se vuoi, controlla la <strong>Data di chiusura</strong>
@@ -189,9 +192,67 @@ data), l&#39;app lo dice e non lo riapre.</li>
 </li>
 </ol>
 <p>Fissando un nuovo appuntamento al paziente, i richiami per «No», non presentato, annullato e
-richiesta scaduta si chiudono da soli, con la data del giorno in cui hai preso l&#39;appuntamento (poi
-modificabile). L&#39;operatore può chiudere, modificare la chiusura e riaprire solo i richiami assegnati
-a lui.</p>
+richiesta scaduta diventano da soli <a href="#con-appuntamento">con appuntamento</a>. L&#39;operatore può
+collegare, chiudere, modificare la chiusura e riaprire solo i richiami assegnati a lui.</p>
+<h3 id="con-appuntamento">Con appuntamento</h3>
+<p><a class="img" href="img/richiami-con-appuntamento.png"><img src="img/richiami-con-appuntamento.png" alt="La sezione Con appuntamento" loading="lazy"></a></p>
+<p>Un richiamo <strong>con appuntamento</strong> è collegato a un appuntamento del paziente: non va più richiamato,
+ma non è ancora chiuso.</p>
+<ul>
+<li>Esce da quelli da fare (lista, numero sul menu) e compare sotto la lista, nella sezione <strong>Con
+appuntamento</strong>: premila per aprirla. Ogni richiamo mostra data, ora e dentista dell&#39;appuntamento;
+<strong>Apri in agenda</strong> lo apre (nella scheda del paziente e nel richiamo è il link <strong>Appuntamento del …</strong>).</li>
+<li>Quando il paziente <strong>viene</strong> (l&#39;appuntamento è segnato arrivato, in visita o completato) il
+richiamo si chiude da solo come fatto, con l&#39;esito «Venuto il …».</li>
+<li>Se l&#39;appuntamento è <strong>annullato</strong>, segnato <strong>non presentato</strong> o <strong>eliminato</strong>, il richiamo torna
+da solo tra quelli da fare (vedi <a href="#quando-lappuntamento-salta">Quando l&#39;appuntamento salta</a>), e
+l&#39;appuntamento in agenda ha la ☎. Non nasce un secondo richiamo «Non presentato»: si chiama una
+volta sola. Se l&#39;appuntamento viene riprogrammato, il richiamo si ricollega al nuovo.</li>
+<li>Se l&#39;appuntamento è solo <strong>spostato</strong>, il richiamo resta collegato alla nuova data.</li>
+<li>Aprendolo, <strong>Scollega</strong> lo rimette tra quelli da fare (per un collegamento sbagliato) e
+<strong>Chiudi richiamo</strong> lo chiude a mano.</li>
+<li>Se la data dell&#39;appuntamento è <strong>passata</strong> e nessuno ha segnato se il paziente è venuto, il
+richiamo sta in cima alla sezione, evidenziato, con «Appuntamento passato: segna se è venuto»; il
+titolo della sezione dice quanti sono («1 da segnare»). Premi <strong>Venuto</strong> (il richiamo si chiude
+come fatto) o <strong>Non presentato</strong> (torna tra quelli da fare). I pulsanti ci sono per chi può
+cambiare lo stato di quell&#39;appuntamento in agenda.</li>
+</ul>
+<p><a class="img" href="img/richiami-passato-da-segnare.png"><img src="img/richiami-passato-da-segnare.png" alt="Un appuntamento collegato passato, da segnare" loading="lazy"></a></p>
+<p>Quando prendi un appuntamento a un paziente che ha richiami aperti (dall&#39;agenda, dalla scheda del
+paziente, dal telefono), l&#39;app chiede: «Questo paziente ha un richiamo aperto: lo collego a questo
+appuntamento?».</p>
+<p><a class="img" href="img/richiami-domanda.png"><img src="img/richiami-domanda.png" alt="La domanda dopo un appuntamento" loading="lazy"></a></p>
+<ol>
+<li>Con un richiamo solo, <strong>Sì, collega</strong> lo collega; <strong>No</strong> (quello già scelto: anche Invio) lo
+lascia com&#39;è.</li>
+<li>Con più richiami, spunta quelli da collegare e premi <strong>Collega i selezionati</strong>; <strong>No</strong> non ne
+collega nessuno.</li>
+</ol>
+<p>La stessa domanda arriva dopo <strong>Copia</strong> e <strong>Incolla</strong> di un appuntamento in agenda (non quando lo
+sposti) e quando accetti una <a href="07-prenotazione-online.html">richiesta di prenotazione online</a>: lì i
+richiami nati da soli (promemoria non arrivato, risposta NO, richiesta scaduta) si collegano senza
+chiedere, e se il paziente ha un richiamo messo a mano la richiesta lo dice prima («Il paziente ha
+un richiamo aperto»).</p>
+<p>Nella scheda del paziente, riquadro <strong>Richiami</strong>, i richiami con appuntamento stanno a parte, sotto
+quelli da fare, con il link all&#39;appuntamento.</p>
+<h4 id="quando-lappuntamento-salta">Quando l&#39;appuntamento salta</h4>
+<p>Se l&#39;appuntamento collegato è annullato, segnato non presentato o eliminato, il richiamo torna tra
+quelli da fare e lo dice chiaramente, nella lista, nel richiamo e nella scheda del paziente:
+«⚠ Non si è presentato all&#39;appuntamento del …» (oppure «Appuntamento del … annullato» o
+«… eliminato»). Se è già successo altre volte c&#39;è anche quante («2 appuntamenti saltati»).</p>
+<p><a class="img" href="img/richiami-tornato-da-fare.png"><img src="img/richiami-tornato-da-fare.png" alt="Un richiamo tornato da fare dopo un appuntamento saltato" loading="lazy"></a></p>
+<ol>
+<li>Apri il richiamo: il riquadro giallo dice cosa è successo e, se è saltato più di un
+appuntamento, sotto <strong>Appuntamenti saltati</strong> c&#39;è l&#39;elenco, dal più vecchio.</li>
+<li>Premi <strong>Prendi un altro appuntamento</strong>: il nuovo appuntamento si collega da solo al richiamo.
+Se l&#39;appuntamento l&#39;hai già dato (per esempio al telefono), premi <strong>Appuntamento già dato</strong> e
+sceglilo.</li>
+<li>Il richiamo torna <strong>con appuntamento</strong>; l&#39;elenco degli appuntamenti saltati resta nel richiamo.</li>
+</ol>
+<p>Se lo stato dell&#39;appuntamento è stato segnato per sbaglio e lo correggi in agenda (di nuovo
+confermato, oppure arrivato), il richiamo torna come prima e quell&#39;appuntamento esce dall&#39;elenco.
+Per vedere solo i richiami tornati da fare così, nei <a href="#filtri">filtri</a> spunta <strong>Solo quelli
+tornati da fare dopo un appuntamento saltato</strong>.</p>
 <p>Se lo studio è passato a Enident dal vecchio gestionale, i richiami ancora da fare dal 2026 sono
 stati importati qui, con la data e il testo di allora (oppure «Richiamo dal vecchio gestionale»).
 Un paziente ha un richiamo solo: se nel vecchio gestionale ne aveva più d&#39;uno, gli altri sono nelle
@@ -210,7 +271,8 @@ più vecchi o i più recenti.</p>
 <p>L&#39;icona dei filtri in cima alla scheda apre <strong>Filtri e ordinamento</strong>: <strong>Quando</strong> (di solito
 <strong>Fino a oggi</strong>, cioè quelli da fare oggi o senza data; <strong>Futuri</strong> per quelli spostati più avanti,
 <strong>Tutti</strong>, <strong>Personalizzato</strong> con le date <strong>Da</strong> e <strong>A</strong> del richiamo, anche una sola), stato
-(aperti, fatti, annullati, tutti), motivo, assegnato a (anche «Non assegnati») e ordine
+(aperti, con appuntamento, fatti, annullati, tutti), motivo, assegnato a (anche «Non assegnati»), <strong>Solo quelli
+tornati da fare dopo un appuntamento saltato</strong> e ordine
 (data del richiamo, priorità, più vecchi o più recenti prima). I filtri restano memorizzati su quel computer;
 <strong>Azzera filtri</strong> li toglie.</p>
 <h2 id="da-spostare">Da spostare</h2>
@@ -230,6 +292,7 @@ dettaglio. Sul telefono, in fondo all&#39;agenda, ci sono gli stessi comandi: <s
 finestra con giorno, ora e operatore.</p>
 <hr>
 <p><a href="03-pazienti.html">← Pazienti</a> · <a href="index.html">Indice</a> · <a href="05-promemoria-e-comunicazioni.html">Promemoria e comunicazioni →</a></p>
+<p class="versione">Guida aggiornata alla versione 2.0.31 di Enident.</p>
 </main>
 <footer>
   <span>© <span id="anno"></span> Francesco Paolo Enia</span>

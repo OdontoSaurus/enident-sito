@@ -66,8 +66,16 @@ dall&#39;odontogramma alla data della scheda.</li>
 </ol>
 <h2 id="compilare-da-tastiera">Compilare da tastiera</h2>
 <p>Clicca sulla griglia (o sul primo sito) e scrivi i valori: dopo ogni cifra si passa al sito
-successivo, nell&#39;ordine di sondaggio 18→28 vestibolare, 28→18 palatale, 48→38 linguale, 38→48
-vestibolare.</p>
+successivo, nell&#39;ordine di sondaggio:</p>
+<ol>
+<li>arcata superiore, vestibolare: dal 18 distale al 28 distale (verso destra);</li>
+<li>arcata superiore, palatale: dal 28 distale al 18 distale (verso sinistra);</li>
+<li>arcata inferiore, vestibolare: dal 48 distale al 38 distale (verso destra);</li>
+<li>arcata inferiore, linguale: dal 38 distale al 48 distale (verso sinistra).</li>
+</ol>
+<p>In entrambe le arcate il <strong>vestibolare è sopra</strong> e il palatale o linguale sotto, sullo schermo e nella
+stampa.</p>
+<p><a class="img" href="img/schede-parodontale.png"><img src="img/schede-parodontale.png" alt="La scheda parodontale con l'arcata inferiore: vestibolare sopra, linguale sotto, e gli stati segnati sotto i siti" loading="lazy"></a></p>
 <div class="tabella"><table>
 <thead>
 <tr>
@@ -85,19 +93,23 @@ vestibolare.</p>
 </tr>
 <tr>
 <td>Spazio</td>
-<td>sanguinamento sul sito appena scritto</td>
+<td>sanguinamento sul sito evidenziato (di nuovo per toglierlo)</td>
 </tr>
 <tr>
 <td>P</td>
-<td>placca sul sito appena scritto</td>
+<td>placca sul sito evidenziato</td>
 </tr>
 <tr>
 <td>S</td>
-<td>essudato sul sito appena scritto</td>
+<td>essudato sul sito evidenziato</td>
 </tr>
 <tr>
-<td>Tab</td>
-<td>passa dalla riga del sondaggio a quella del margine e viceversa</td>
+<td>Tab, Maiusc+Tab</td>
+<td>sito successivo o precedente nell&#39;ordine di sondaggio</td>
+</tr>
+<tr>
+<td>↑ ↓</td>
+<td>riga del sondaggio (sopra) o del margine (sotto)</td>
 </tr>
 <tr>
 <td>− (nella riga del margine)</td>
@@ -112,8 +124,8 @@ vestibolare.</p>
 <td>scrivi il valore a mano (anche oltre l&#39;intervallo solito)</td>
 </tr>
 <tr>
-<td>frecce</td>
-<td>sito precedente o successivo</td>
+<td>← →</td>
+<td>il sito a sinistra o a destra sullo schermo, anche nelle righe palatali e linguali</td>
 </tr>
 <tr>
 <td>⌫</td>
@@ -124,7 +136,15 @@ vestibolare.</p>
 <td>annulla l&#39;ultima azione (anche più volte)</td>
 </tr>
 </tbody></table>
-</div><p><strong>Saltare e ripristinare un dente.</strong> Con <strong>X</strong> il dente diventa «non rilevato» e il cursore passa al
+</div><p><strong>Sanguinamento, placca, essudato.</strong> I tasti valgono per il sito evidenziato, prima o dopo averci
+scritto il numero, e non spostano il cursore: per esempio sul 16 MV premi Spazio e poi 5, oppure 5 (il
+cursore passa al sito dopo) e poi torni indietro con ←. Puoi anche <strong>cliccare (o toccare) la
+casellina</strong> dello stato sotto il sito: il primo clic lo segna, il secondo lo toglie, e il cursore resta
+dov&#39;era, pronto per il numero successivo.</p>
+<p><strong>Le frecce seguono lo schermo.</strong> Nelle righe palatali e linguali i numeri avanzano verso sinistra, ma
+→ va sempre alla casella a destra e ← a quella a sinistra; per andare avanti o indietro nell&#39;ordine di
+sondaggio usa Tab e Maiusc+Tab. Lo stesso vale per la riga del margine.</p>
+<p><strong>Saltare e ripristinare un dente.</strong> Con <strong>X</strong> il dente diventa «non rilevato» e il cursore passa al
 dente dopo; in basso compare per qualche secondo «Dente 16 saltato — <strong>Annulla</strong>». I valori già
 scritti su quel dente non si perdono: restano nascosti e tornano quando lo ripristini (X di nuovo,
 <strong>Annulla</strong>, oppure un clic sul dente saltato e <strong>Ripristina il dente</strong>). <strong>Ctrl+Z</strong>, o <strong>Annulla</strong>
@@ -170,7 +190,7 @@ apre e si chiude con il pulsante <strong>Tastierino</strong> in alto.</p>
 </tr>
 <tr>
 <td>Sanguina, Placca, Essudato</td>
-<td>sul sito appena scritto</td>
+<td>sul sito evidenziato, senza spostarlo</td>
 </tr>
 <tr>
 <td>Margine −</td>
@@ -194,7 +214,7 @@ apre e si chiude con il pulsante <strong>Tastierino</strong> in alto.</p>
 </tr>
 <tr>
 <td>‹ ›</td>
-<td>sito precedente o successivo</td>
+<td>il sito a sinistra o a destra sullo schermo</td>
 </tr>
 </tbody></table>
 </div><p>In alto a sinistra del tastierino c&#39;è scritto se stai compilando il <strong>Sondaggio</strong> o il <strong>Margine</strong>. La
@@ -222,8 +242,8 @@ di silenzio, chiudendo la scheda o quando la postazione si blocca.</li>
 <p>La dettatura ha una <strong>riga attiva</strong>: il <strong>sondaggio</strong> all&#39;inizio, oppure il <strong>margine</strong>. Di&#39; «margine»
 (o «recessione») per passare alla riga del margine sullo stesso sito, e «sondaggio» (o «profondità»,
 «tasca») per tornare: da lì i numeri e «vai al…» proseguono nella riga scelta, nell&#39;ordine di
-sondaggio, finché non la cambi di nuovo. La nuvoletta lo conferma («riga: margine»). Anche Tab e le
-frecce ↑↓ della tastiera cambiano la riga attiva; un clic su una casella sposta solo il cursore.</p>
+sondaggio, finché non la cambi di nuovo. La nuvoletta lo conferma («riga: margine»). Anche le frecce
+↑↓ della tastiera cambiano la riga attiva; un clic su una casella sposta solo il cursore.</p>
 <p>Le parole che capisce:</p>
 <div class="tabella"><table>
 <thead>
@@ -394,7 +414,8 @@ sparisce e torna aggiornata alla nuova chiusura. Nella stampa del diario è una 
 <p><strong>Stampa</strong> c&#39;è nella scheda aperta, accanto a ogni scheda dell&#39;elenco e nella vista del confronto: apre
 l&#39;anteprima del PDF, A4 verticale.</p>
 <ul>
-<li><strong>La scheda</strong> sta sempre in una pagina: testata, indici, diagnosi e le quattro strisce, ciascuna con
+<li><strong>La scheda</strong> sta sempre in una pagina: testata, indici, diagnosi e le quattro strisce (come sullo
+schermo: in ogni arcata il vestibolare sopra), ciascuna con
 il grafico (gli stessi denti dello schermo) e la griglia; le righe vuote (essudato, mobilità,
 forcazioni…) si omettono, le note troppo lunghe si accorciano con «…».</li>
 <li>Nell&#39;anteprima: <strong>Bianco e nero</strong> (di serie come la preferenza <strong>Piano di cura, scheda di visita e
@@ -447,6 +468,7 @@ fanno parte del modulo clinico del piano dello studio.</p>
 sondaggio è arancione e da quanti è rosso (di serie 4 e 5). Cambiano solo i colori della griglia e del
 grafico, anche delle schede già fatte; i valori restano gli stessi. Gli indici <strong>tasche ≥ 4 mm</strong> e
 <strong>tasche ≥ 6 mm</strong> restano fissi, perché servono a confrontare le schede tra loro.</p>
+<p class="versione">Guida aggiornata alla versione 2.0.31 di Enident.</p>
 </main>
 <footer>
   <span>© <span id="anno"></span> Francesco Paolo Enia</span>

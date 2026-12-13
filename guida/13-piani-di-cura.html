@@ -664,11 +664,21 @@ Vedi anche <a href="#salvare-il-piano">Salvare il piano</a>.</p>
 lo vedi, anche il costo di questa esecuzione) e conferma. La fase compare eseguita, con «non salvato».</li>
 <li>La prestazione resta <strong>in corso</strong> finché non sono eseguite tutte le fasi. Con l&#39;ultima diventa
 <strong>eseguita</strong>, e puoi aggiornare lo stato attuale dell&#39;odontogramma come sempre.</li>
+<li>Premi <strong>Fatto</strong>: la finestra si chiude e tiene le fasi cambiate. Accanto a «Fatto» un riepilogo
+ricorda cosa hai cambiato («1 fase segnata eseguita: resta da salvare il piano»). «Fatto» non
+cambia nient&#39;altro, e Invio in questa finestra non esegue nulla.</li>
 <li>Premi <strong>Salva</strong> del piano.</li>
 </ol>
-<p><strong>Tutte le fasi insieme.</strong> Se le fasi le ha fatte lo stesso collaboratore lo stesso giorno, nella
-stessa finestra scegli <strong>Eseguita tutta</strong> (sotto «Oppure tutta la prestazione»), poi il collaboratore
-e la data, premi <strong>Applica</strong> e poi <strong>Salva</strong> del piano:</p>
+<p><a class="img" href="img/piani-fasi-fatto.png"><img src="img/piani-fasi-fatto.png" alt="La finestra delle fasi: una fase segnata eseguita, «Segna tutta la prestazione» chiusa e «Fatto» con il riepilogo" loading="lazy"></a></p>
+<p><strong>Tutte le fasi insieme.</strong> Se le fasi le ha fatte lo stesso collaboratore lo stesso giorno:</p>
+<ol>
+<li>Nella stessa finestra premi <strong>Segna tutta la prestazione</strong>: si apre una sezione a parte, senza
+nulla di scelto.</li>
+<li>Scegli <strong>Eseguita tutta</strong>. La finestra elenca le fasi non ancora eseguite che verranno segnate.</li>
+<li>Scegli il collaboratore e la data.</li>
+<li>Premi <strong>Segna tutta eseguita</strong>, poi <strong>Salva</strong> del piano.</li>
+</ol>
+<p>Cosa succede:</p>
 <ul>
 <li>le fasi non ancora eseguite si segnano eseguite con quel collaboratore e quella data, con il costo
 standard e senza divisione;</li>
@@ -676,6 +686,9 @@ standard e senza divisione;</li>
 <li>per collaboratori o date diversi, esegui le fasi una per una.</li>
 </ul>
 <p>Lo stesso succede segnando eseguita la prestazione da <strong>Registra seduta</strong> dell&#39;appuntamento.</p>
+<p>Se dal menu della riga scegli direttamente uno stato (per esempio <strong>Eseguita</strong>), la sezione si apre con
+quello stato già scelto. Per riportare la prestazione da eseguire scegli <strong>Da eseguire</strong> nella sezione e
+premi <strong>Riporta a da eseguire</strong>: prima la finestra elenca le fasi eseguite che si annullano.</p>
 <p>Ogni fase eseguita compare nel <strong>diario</strong> con il suo nome e il collaboratore. Se hai segnato una fase
 per sbaglio, premi <strong>Annulla la fase</strong> e scrivi il motivo: resta nel diario, barrata, e la
 prestazione torna in corso.</p>
@@ -774,6 +787,11 @@ Come tutte le note cliniche non si modificano: si rettificano.</p>
 operatore, l&#39;account di chi l&#39;ha scritta. Passando sopra con il mouse si legge chi l&#39;ha scritta.
 Con <strong>Modifica</strong> (entro 24 ore, solo chi l&#39;ha scritta) e con <strong>Rettifica</strong> si cambiano anche
 l&#39;operatore, la data e la gravità, oltre al testo.</p>
+<p><strong>Le note sullo schema.</strong> Un pallino colorato con un numero segna le note cliniche: accanto al numero
+del dente quelle sul dente (a destra) e quelle sulle sue prestazioni (a sinistra), sulla linea di un
+quadrante, un sestante o un&#39;arcata quelle sulla zona; il colore è quello della nota più grave. Un
+clic apre le note. È così sia nella vista <strong>Disegni</strong> sia nella vista <strong>Sigle</strong>; le note generali e
+quelle sulle prestazioni della bocca stanno nella striscia <strong>Bocca/Generale</strong>.</p>
 <p>Le note di piani del vecchio gestionale che in Enident non ci sono (per esempio un piano fatto solo
 di annotazioni) sono note del paziente: sul dente, se ne avevano uno, altrimenti generali. Iniziano
 con «Dal vecchio gestionale (piano DOS …)» e si trovano nel <strong>Diario</strong> e sullo schema
@@ -832,6 +850,7 @@ dell&#39;annullamento: lo stesso stato, con le prestazioni, i preventivi e il pi
 <li><strong>Elimina</strong> si può solo per un piano in bozza, annullato o non accettato, senza prestazioni
 iniziate o eseguite e senza appuntamenti collegati.</li>
 </ul>
+<p class="versione">Guida aggiornata alla versione 2.0.31 di Enident.</p>
 </main>
 <footer>
   <span>© <span id="anno"></span> Francesco Paolo Enia</span>
