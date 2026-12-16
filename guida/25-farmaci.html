@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>25. Elenco dei farmaci – Guida di Enident</title>
+<meta name="description" content="Guida di Enident, l'agenda per studi dentistici: 25. Elenco dei farmaci.">
+<link rel="icon" type="image/svg+xml" href="/icona.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/stile.css">
+<style>
+main{max-width:52rem}
+.brand{max-width:52rem;display:flex;gap:.6rem;align-items:baseline}
+.brand .sez{font-weight:500;color:var(--ink)}
+footer{max-width:52rem}
+main img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:.5rem;box-shadow:0 1px 3px rgba(34,27,22,.08)}
+main p img{vertical-align:top;margin:0 .4rem .4rem 0}
+a.img{display:inline-block}
+main a{overflow-wrap:anywhere}
+code{background:#FFF4EC;border-radius:.25rem;padding:.05rem .3rem;font-size:.9em}
+pre{background:#FFF4EC;border-radius:.5rem;padding:.8rem 1rem;overflow-x:auto;white-space:pre-wrap}
+pre code{padding:0;background:none}
+blockquote{background:#FFF4EC;border-left:4px solid var(--brand);padding:.6rem 1rem;margin:1rem 0;border-radius:0 .5rem .5rem 0}
+blockquote p{margin:.3rem 0}
+.tabella{overflow-x:auto}
+h3{font-size:1.08rem;margin:1.6rem 0 .4rem}
+h4{font-size:1rem;margin:1.3rem 0 .3rem}
+hr{border:0;border-top:1px solid var(--line);margin:2.5rem 0 1rem}
+.versione{color:var(--ink-soft);font-size:.9rem}
+</style>
+</head>
+<body>
+<header><div class="brand"><a href="/">Enident</a><a class="sez" href="./">Guida</a></div></header>
+<main>
+<!-- flag: farmaci -->
+<h1 id="25-elenco-dei-farmaci">25. Elenco dei farmaci</h1>
+<p>L&#39;<strong>elenco dei farmaci</strong> raccoglie i farmaci che i pazienti dello studio assumono, uno per
+<strong>principio attivo</strong> (per esempio «Warfarin»). Per ogni principio attivo ci sono la <strong>famiglia</strong>
+(per esempio «Anticoagulanti orali»), i <strong>nomi commerciali</strong> («Coumadin»), i <strong>motivi
+dell&#39;assunzione</strong> più comuni («fibrillazione atriale», «protesi valvolare») e le note. Ogni studio
+ha il suo elenco.</p>
+<p>Le <strong>associazioni</strong> (due o più principi attivi nello stesso farmaco) sono una voce a sé, con i
+principi attivi uniti dal «+»: per esempio «Amoxicillina+Acido clavulanico», con il nome
+commerciale «Augmentin». La ricerca le trova anche scrivendo uno solo dei principi attivi
+(«clavulanico»).</p>
+<p>L&#39;elenco si usa nelle anamnesi, con la domanda di tipo <strong>Farmaci</strong>: vedi
+<a href="#i-farmaci-nellanamnesi">I farmaci nell&#39;anamnesi</a>.</p>
+<h2 id="il-livello-di-attenzione">Il livello di attenzione</h2>
+<p>Ogni famiglia ha un <strong>livello</strong>: <em>Nessuno</em>, <em>Attenzione</em> o <em>Grave</em> (per esempio <em>Grave</em> per gli
+anticoagulanti e i bifosfonati, <em>Attenzione</em> per gli antiaggreganti). Il livello della famiglia vale
+per tutti i suoi principi attivi; a un singolo principio attivo puoi darne uno diverso, che
+nell&#39;elenco ha un asterisco accanto. Nell&#39;anamnesi il livello fa partire già spuntato l&#39;avviso sotto
+il farmaco.</p>
+<h2 id="chi-lo-modifica">Chi lo modifica</h2>
+<p>L&#39;elenco lo vede chi legge la cartella clinica. Lo modificano il <strong>titolare</strong> e gli
+<strong>amministratori</strong>, come il listino e i questionari dell&#39;anamnesi; agli altri membri il titolare può
+dare, in <strong>Impostazioni → Membri → Permessi</strong>, «Gestire l&#39;elenco dei farmaci dello studio».</p>
+<p>Chi compila un&#39;anamnesi può aggiungere al volo un farmaco che manca: arriva nell&#39;elenco con
+l&#39;etichetta <strong>Da controllare</strong>, finché chi lo gestisce non lo conferma o non lo unisce a un farmaco
+che c&#39;è già.</p>
+<h2 id="la-sezione-farmaci">La sezione Farmaci</h2>
+<p><a class="img" href="img/farmaci-elenco.png"><img src="img/farmaci-elenco.png" alt="Impostazioni → Farmaci: la ricerca, i filtri e l'elenco con un farmaco da controllare in cima e i livelli dei principi attivi" loading="lazy"></a></p>
+<p>Si apre da <strong>Impostazioni → Farmaci</strong>. In alto ci sono:</p>
+<ul>
+<li><strong>Cerca</strong>: trova per principio attivo o per nome commerciale, senza badare a maiuscole e accenti
+(«coumadin» trova il Warfarin, «clavulanico» l&#39;Amoxicillina+Acido clavulanico);</li>
+<li><strong>Famiglia</strong>: mostra solo i principi attivi di una famiglia;</li>
+<li><strong>Solo da controllare</strong>: mostra solo i farmaci aggiunti dalle anamnesi, con quanti sono.</li>
+</ul>
+<p>Ogni riga mostra il principio attivo, il livello (se non è <em>Nessuno</em>), la famiglia e i nomi
+commerciali. Un clic sul principio attivo apre la sua scheda.</p>
+<h3 id="il-primo-elenco">Il primo elenco</h3>
+<p>Per non partire da zero:</p>
+<ol>
+<li>Premi <strong>Carica l&#39;elenco di partenza</strong>.</li>
+<li>Conferma.</li>
+</ol>
+<p>Enident aggiunge quasi 300 voci che contano in uno studio dentistico (anticoagulanti,
+antiaggreganti, bifosfonati, cortisonici, antidiabetici, antibiotici e così via, con le associazioni
+più comuni), con le famiglie e il loro livello. Quello che hai già non cambia: i principi attivi che
+ci sono prendono solo i nomi commerciali e i motivi che mancano. Puoi ripeterlo quando vuoi: non
+crea doppioni.</p>
+<h3 id="aggiungere-o-modificare-un-farmaco">Aggiungere o modificare un farmaco</h3>
+<ol>
+<li>Premi <strong>Nuovo farmaco</strong>, oppure fai clic su un principio attivo dell&#39;elenco.</li>
+<li>Scrivi il <strong>principio attivo</strong> (per un&#39;associazione i principi attivi uniti dal «+») e scegli la
+<strong>famiglia</strong>.</li>
+<li>In <strong>Livello</strong> lascia «Come la famiglia», oppure scegline uno per questo principio attivo.</li>
+<li>In <strong>Nomi commerciali</strong> scrivi un nome e premi <strong>Aggiungi</strong> (o Invio); fai lo stesso in <strong>Motivi
+dell&#39;assunzione</strong>. La × accanto a una voce la toglie.</li>
+<li>Premi <strong>Salva</strong>.</li>
+</ol>
+<p><a class="img" href="img/farmaci-molecola.png"><img src="img/farmaci-molecola.png" alt="La scheda di un principio attivo: famiglia, livello come la famiglia, nomi commerciali e motivi da aggiungere e togliere, note" loading="lazy"></a></p>
+<p>Due farmaci con lo stesso principio attivo non possono esserci: Enident lo dice e non salva. <strong>Elimina</strong>,
+nella scheda, toglie il farmaco dall&#39;elenco.</p>
+<h3 id="i-farmaci-da-controllare">I farmaci da controllare</h3>
+<p>Un farmaco aggiunto da un&#39;anamnesi ha accanto <strong>Conferma</strong> e <strong>Unisci</strong>:</p>
+<ul>
+<li><strong>Conferma</strong> lo tiene così com&#39;è;</li>
+<li><strong>Unisci</strong> lo toglie e lo porta dentro un farmaco che c&#39;è già: scegli quale, e quello prende come
+nomi commerciali il nome scritto nell&#39;anamnesi e i suoi motivi. Così la prossima volta lo stesso
+nome porta al farmaco giusto.</li>
+</ul>
+<h3 id="le-famiglie">Le famiglie</h3>
+<p><strong>Famiglie</strong> apre l&#39;elenco delle famiglie, con quanti principi attivi hanno. Puoi cambiare il
+<strong>livello</strong> di una famiglia dalla sua tendina, <strong>Rinominarla</strong>, <strong>Eliminarla</strong> (i suoi principi attivi
+restano, senza famiglia) e aggiungerne una nuova in fondo.</p>
+<h3 id="copiare-in-un-altro-studio">Copiare in un altro studio</h3>
+<p>Se gestisci più studi dello stesso titolare:</p>
+<ol>
+<li>Premi <strong>Copia in un altro studio</strong>.</li>
+<li>Scegli lo studio e premi <strong>Copia</strong>.</li>
+</ol>
+<p>Si copiano le famiglie e i farmaci, non quelli ancora da controllare. Come per l&#39;elenco di partenza,
+si aggiunge solo quello che manca: ciò che l&#39;altro studio ha già resta com&#39;è.</p>
+<h3 id="excel">Excel</h3>
+<p><strong>Esporta in Excel</strong> salva l&#39;elenco in un file con due fogli: i farmaci (principio attivo, famiglia,
+livello, nomi commerciali, motivi, note) e le famiglie.</p>
+<h2 id="i-farmaci-nellanamnesi">I farmaci nell&#39;anamnesi</h2>
+<h3 id="la-domanda-farmaci-nel-questionario">La domanda «Farmaci» nel questionario</h3>
+<ol>
+<li>Apri <strong>Impostazioni → Anamnesi</strong> e il questionario.</li>
+<li>Premi <strong>Nuova domanda</strong> (o <strong>Modifica</strong> su una domanda che c&#39;è già, per esempio «Assume farmaci?»).</li>
+<li>Scrivi il testo e in <strong>Tipo</strong> scegli <strong>Farmaci</strong>.</li>
+<li>Premi <strong>Salva</strong>.</li>
+</ol>
+<p><a class="img" href="img/farmaci-domanda.png"><img src="img/farmaci-domanda.png" alt="Una domanda di tipo Farmaci nel questionario dell'anamnesi" loading="lazy"></a></p>
+<p>Una domanda «Farmaci» non ha l&#39;avviso automatico: gli avvisi si mettono sotto ogni farmaco, durante
+la compilazione.</p>
+<h3 id="compilare-la-domanda">Compilare la domanda</h3>
+<p><a class="img" href="img/farmaci-compilazione.png"><img src="img/farmaci-compilazione.png" alt="La domanda Farmaci nella compilazione: i farmaci con il motivo e l'avviso sotto ciascuno, e la ricerca" loading="lazy"></a></p>
+<ol>
+<li>Nella casella <strong>Cerca un farmaco</strong> scrivi il principio attivo o il nome commerciale: Enident
+propone i farmaci dell&#39;elenco dello studio. Fai clic su quello giusto (o premi Invio per il
+primo).</li>
+<li>Scrivi il <strong>Motivo</strong>, oppure scegline uno tra quelli già noti per quel farmaco. Un motivo nuovo
+entra da solo tra i motivi del farmaco nell&#39;elenco, senza doppioni.</li>
+<li>Controlla l&#39;avviso sotto il farmaco:<ul>
+<li>se il farmaco, o la sua famiglia, ha il livello <em>Attenzione</em> o <em>Grave</em>, <strong>Rischio</strong> è già
+spuntato, con la stessa gravità e un testo proposto (per esempio «Anticoagulanti: Coumadin
+(warfarin)»). Puoi cambiare la gravità e il testo, oppure togliere la spunta: il farmaco resta
+nell&#39;anamnesi, ma non diventa un avviso;</li>
+<li>se il farmaco non ha un livello, <strong>Rischio</strong> è spento e puoi spuntarlo a mano.</li>
+</ul>
+</li>
+<li>Aggiungi gli altri farmaci allo stesso modo. Le frecce <strong>↑</strong> e <strong>↓</strong> cambiano l&#39;ordine, la <strong>✕</strong>
+toglie un farmaco.</li>
+</ol>
+<p>Se il paziente non prende farmaci, spunta <strong>Nessun farmaco</strong>.</p>
+<p>Se un farmaco non c&#39;è nell&#39;elenco, sotto le proposte compare <strong>Aggiungi «…» all&#39;elenco dei
+farmaci</strong>: il farmaco entra nell&#39;elenco come <strong>Da controllare</strong> e nella risposta.</p>
+<p>Gli avvisi dei farmaci compaiono dove compaiono gli altri avvisi dell&#39;anamnesi: in testa alla scheda
+del paziente, nei PDF del piano di cura e della scheda di visita e nel documento da firmare, uno per
+farmaco. Nel documento la domanda ha l&#39;elenco «farmaco — motivo».</p>
+<h3 id="le-anamnesi-compilate-prima">Le anamnesi compilate prima</h3>
+<p>Le anamnesi già compilate restano come sono. Se una domanda aperta diventa «Farmaci», nella nuova
+anamnesi il testo scritto prima resta visibile sopra la ricerca, come promemoria (<strong>Risposta scritta
+prima</strong>): scegli i farmaci dall&#39;elenco e poi premi <strong>Togli</strong> per toglierlo. Un&#39;anamnesi firmata non
+cambia se poi cambia l&#39;elenco dei farmaci: i nomi restano quelli scelti allora.</p>
+</main>
+<footer>
+  <span>© <span id="anno"></span> Francesco Paolo Enia</span>
+  <a href="./">Indice della guida</a>
+  <a href="/download/">Scarica l'app</a>
+  <a href="/termini">Termini di servizio</a>
+  <a href="/privacy">Informativa privacy</a>
+</footer>
+<script>document.getElementById('anno').textContent=new Date().getFullYear();</script>
+</body>
+</html>
