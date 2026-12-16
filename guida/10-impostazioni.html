@@ -52,7 +52,8 @@ La scheda <strong>Importa pazienti</strong> (solo il proprietario) è spiegata i
 <h2 id="studio">Studio</h2>
 <p><a class="img" href="img/impostazioni-studio.png"><img src="img/impostazioni-studio.png" alt="Impostazioni → Studio" loading="lazy"></a></p>
 <ol>
-<li><strong>Nome, indirizzo, telefono, email, PEC, partita IVA:</strong> telefono, indirizzo ed email compaiono nei
+<li><strong>Nome e nome sui documenti:</strong> due nomi diversi (vedi <a href="#nome-sui-documenti">Nome sui documenti</a>).</li>
+<li><strong>Indirizzo, telefono, email, PEC, partita IVA:</strong> telefono, indirizzo ed email compaiono nei
 promemoria ai pazienti, in fondo alle email e nei documenti stampati. La <strong>PEC</strong> è facoltativa e
 serve ai modelli di consenso (la variabile «Studio: PEC»).<ul>
 <li>L&#39;<strong>indirizzo</strong> si scrive in campi, come la residenza dei pazienti: via, numero civico,
@@ -73,6 +74,20 @@ apertura</strong> Enident avvisa se fissi fuori orario.</li>
 <a href="02-agenda.html#chiusure-ferie-e-festività">Agenda</a>).</li>
 <li>Premi <strong>Salva</strong>.</li>
 </ol>
+<h3 id="nome-sui-documenti">Nome sui documenti</h3>
+<p>Lo studio ha due nomi:</p>
+<ul>
+<li>il <strong>nome</strong>, solo per la gestione nell&#39;app: compare nella scelta dello studio, nei titoli, negli
+elenchi, nei report e nelle esportazioni. Può essere anche «Studio 1» o «Studio 2»;</li>
+<li>il <strong>nome sui documenti</strong>, quello ufficiale: compare su tutto ciò che esce dallo studio, cioè i
+PDF (prescrizioni e ordini, preventivi, fatture, consensi, anamnesi, piani di cura, schede, diario,
+liste…), i promemoria e i messaggi ai pazienti (SMS, WhatsApp, email, anche come mittente), la
+pagina della prenotazione online e le pagine che si aprono dai link delle email.</li>
+</ul>
+<p>Se il nome sui documenti resta vuoto vale la <strong>denominazione</strong> dei Dati fiscali; se mancano anche
+quelli, sui documenti compare il nome: in questo caso sotto il campo compare l&#39;avviso «Manca il nome
+sui documenti». Il nome scelto per il mittente delle email (Impostazioni → Promemoria → Email), se
+c&#39;è, resta quello. Copiando le impostazioni in un altro studio il nome sui documenti non si copia.</p>
 <h3 id="logo-dello-studio">Logo dello studio</h3>
 <p>Sotto i dati dello studio, solo per proprietario e amministratori, il riquadro <strong>Logo</strong>: il logo
 compare in alto, accanto all&#39;intestazione, nei documenti stampati dai modelli con <strong>Mostra il logo</strong>
@@ -183,7 +198,10 @@ altre.</p>
 numero successivo;</li>
 <li>nel modello del preventivo, <strong>Quando si genera il preventivo</strong>: come partono le caselle <strong>Mostra
 solo il totale e lo sconto</strong> e <strong>Aggiungi lo schema dentale</strong> (vedi
-<a href="13-piani-di-cura.html#preventivo">Preventivo</a>).</li>
+<a href="13-piani-di-cura.html#preventivo">Preventivo</a>);</li>
+<li>nei modelli di <strong>Fattura</strong> (anche ricevute e note di credito) e <strong>Prescrizione al laboratorio</strong>
+non ci sono le righe dell&#39;intestazione: nome, indirizzo e recapiti dello studio sono già nel
+riquadro <strong>Emittente</strong> o <strong>Mittente</strong> del documento. Resta <strong>Mostra il logo dello studio</strong>.</li>
 </ul>
 <h2 id="applicazione-le-preferenze-di-questo-computer">Applicazione: le preferenze di questo computer</h2>
 <p><a class="img" href="img/impostazioni-applicazione.png"><img src="img/impostazioni-applicazione.png" alt="Impostazioni → Applicazione" loading="lazy"></a></p>
@@ -329,7 +347,7 @@ studio sui dati dei pazienti.</p>
 elimina i calendari «Enident – …» dal tuo Google Calendar.</p>
 <hr>
 <p><a href="09-abbonamento-e-piani.html">← Abbonamento e piani</a> · <a href="index.html">Indice</a> · <a href="11-web-e-telefono.html">Versione web e telefono →</a></p>
-<p class="versione">Guida aggiornata alla versione 2.0.31 di Enident.</p>
+<p class="versione">Guida aggiornata alla versione 2.0.32 di Enident.</p>
 </main>
 <footer>
   <span>© <span id="anno"></span> Francesco Paolo Enia</span>

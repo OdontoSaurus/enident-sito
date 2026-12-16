@@ -391,8 +391,11 @@ direttamente nell&#39;account giusto.</p>
 <li><p>Nelle credenziali di Impostazioni → Promemoria → WhatsApp, con il provider Meta WhatsApp Cloud API, compila
 Phone Number ID e WhatsApp Business Account ID (passo 3), Token di accesso permanente (passo 4)
 e App secret (passo 2), poi premi «Salva e verifica»: le credenziali si controllano con Meta e,
-se tutto risponde, compaiono l&#39;<strong>URL del webhook</strong> e il <strong>token di verifica</strong> da copiare. Infine
-spunta «Invia i WhatsApp con Meta» e salva.</p>
+se tutto risponde, sotto le credenziali compaiono lo <strong>stato del numero</strong> (per esempio
+«collegato») e, in un riquadro, l&#39;<strong>URL del webhook</strong> e il <strong>token di verifica</strong> da copiare al
+passo 6 (sono anche nel passo 5 della guida dentro la pagina). Se lo stato è «in sospeso» vedi
+<a href="#numero-in-sospeso-registrarlo">Numero in sospeso: registrarlo</a>. Infine spunta «Invia i
+WhatsApp con Meta» e salva.</p>
 </li>
 <li><p>Impostazioni → Promemoria → Template → WhatsApp → Nuovo modello: nome (minuscole, numeri e _, es.
 promemoria_appuntamento), lingua it, testo con i segnaposto cliccabili ({nome}, {studio},
@@ -475,6 +478,47 @@ dell&#39;appuntamento, scegliendo canale WhatsApp e il modello).</li>
 diventa confermato; rispondi NO a un altro: viene segnato da richiamare. In Comunicazioni vedi
 invio, consegna, lettura e risposta.</li>
 </ol>
+<h4 id="stato-del-numero">Stato del numero</h4>
+<p>Sotto «Numero collegato», nella pagina WhatsApp, Enident legge ogni volta da Meta lo stato del
+numero: <strong>Stato</strong> (collegato, in sospeso, scollegato…), <strong>Verifica del numero</strong> (verificato o no),
+<strong>Nome visualizzato</strong> (approvato, in revisione…) e <strong>Qualità</strong> (alta, media, bassa). Se Meta non
+risponde la pagina si apre lo stesso, con «Stato del numero non disponibile».</p>
+<h4 id="numero-in-sospeso-registrarlo">Numero in sospeso: registrarlo</h4>
+<p>Un numero aggiunto e verificato da WhatsApp Manager (invece che dal pannello dell&#39;app) resta «in
+sospeso»: è verificato ma non è registrato sulla Cloud API, e i messaggi non partono. In quel caso
+nella pagina compare un avviso con il pulsante <strong>Registra il numero</strong> (titolare e amministratori):</p>
+<ol>
+<li>Premi <strong>Registra il numero</strong>.</li>
+<li>Scegli un <strong>PIN di 6 cifre</strong> e scrivilo due volte. È il PIN della verifica in due passaggi di quel
+numero WhatsApp: se il numero ne ha già uno (impostato in WhatsApp Manager), scrivi quello.
+Enident non lo salva: conservalo tu, WhatsApp lo chiede per spostare o registrare di nuovo il
+numero.</li>
+<li>Premi <strong>Registra il numero</strong>: lo stato diventa «collegato».</li>
+</ol>
+<p>Se Meta rifiuta, compare il suo errore per intero con una frase in italiano: PIN sbagliato (il
+numero ne ha già uno), numero non verificato, troppi tentativi. Se il numero <strong>non è verificato</strong> il
+pulsante non c&#39;è: in WhatsApp Manager → Numeri di telefono apri il numero e completa la verifica
+con il codice (SMS o chiamata), poi riapri la pagina.</p>
+<p>Il <strong>WhatsApp di prova</strong> con Meta parte con il modello preferito approvato: finché non ce n&#39;è uno
+(Impostazioni → Promemoria → Template → WhatsApp → Segna come preferito) o il numero non è
+collegato, il pulsante è spento e sotto c&#39;è il motivo. I modelli si vedono e si aggiornano anche con
+«Invia i WhatsApp con Meta» spento: in quel caso nessun messaggio parte verso i pazienti.</p>
+<h4 id="un-secondo-numero-nello-stesso-account-whatsapp">Un secondo numero nello stesso account WhatsApp</h4>
+<p>Per un altro studio dello stesso titolare (per esempio una seconda sede) si può usare un secondo
+numero nello stesso account WhatsApp Business, con la stessa app Meta:</p>
+<ol>
+<li>Aggiungi il numero dal pannello dell&#39;app (Configurazione API → Aggiungi numero di telefono) o da
+WhatsApp Manager → Numeri di telefono, e verificalo con il codice.</li>
+<li>Nell&#39;altro studio, in Impostazioni → Promemoria → WhatsApp, scrivi il <strong>Phone Number ID</strong> del
+nuovo numero. Cambia solo quello: WhatsApp Business Account ID, token di accesso permanente e App
+secret sono gli stessi del primo studio. Premi «Salva e verifica».</li>
+<li>Se il numero risulta «in sospeso», registralo con il pulsante (vedi sopra).</li>
+<li>Il <strong>webhook è unico</strong> per l&#39;app e non va toccato: Enident riconosce lo studio dal numero.</li>
+<li>In Impostazioni → Promemoria → Template → WhatsApp premi <strong>Aggiorna</strong>: arrivano i modelli
+dell&#39;account (sono in comune). Ogni studio segna il <strong>suo</strong> preferito.</li>
+</ol>
+<p>La fatturazione di Meta resta sull&#39;account WhatsApp Business, per tutti i numeri. All&#39;inizio il
+portfolio ha un limite di 2 numeri di telefono; Meta lo alza dopo la verifica dell&#39;azienda.</p>
 <h4 id="problemi-comuni-whatsapp-con-meta">Problemi comuni (WhatsApp con Meta)</h4>
 <div class="tabella"><table>
 <thead>
@@ -530,6 +574,11 @@ invio, consegna, lettura e risposta.</li>
 <td>Controlla «Campi webhook» e il valore nel campo App secret della pagina</td>
 </tr>
 <tr>
+<td>Numero in sospeso su Meta (lo stato sotto «Numero collegato» dice «in sospeso»)</td>
+<td>Numero aggiunto e verificato da WhatsApp Manager, ma non registrato sulla Cloud API</td>
+<td>Premi <strong>Registra il numero</strong> nella pagina WhatsApp e scegli il PIN di 6 cifre (vedi <a href="#numero-in-sospeso-registrarlo">Numero in sospeso</a>)</td>
+</tr>
+<tr>
 <td>Verifica dell&#39;azienda rifiutata</td>
 <td>Dati del profilo diversi dal documento</td>
 <td>Correggi ragione sociale e indirizzo in Informazioni business, ricarica un documento con gli stessi dati</td>
@@ -565,7 +614,7 @@ un altro studio. I messaggi già inviati restano in Comunicazioni; quelli ancora
 partono.</p>
 <hr>
 <p><a href="05-promemoria-e-comunicazioni.html">← Promemoria e comunicazioni</a> · <a href="index.html">Indice</a> · <a href="07-prenotazione-online.html">Prenotazione online →</a></p>
-<p class="versione">Guida aggiornata alla versione 2.0.31 di Enident.</p>
+<p class="versione">Guida aggiornata alla versione 2.0.32 di Enident.</p>
 </main>
 <footer>
   <span>© <span id="anno"></span> Francesco Paolo Enia</span>

@@ -58,6 +58,11 @@ allo stato compare <strong>Saldato</strong> quando il piano ha un totale e non r
 torna qualcosa da pagare, per esempio aggiungendo una prestazione o annullando un incasso. «Saldato»
 lo vede solo chi vede la contabilità, e compare anche nel piano aperto e nella finestra
 <strong>Contabilità</strong>.</p>
+<p>Nell&#39;elenco, accanto allo stato compare anche l&#39;etichetta gialla <strong>Da incassare</strong> quando il paziente
+deve ancora pagare qualcosa per le prestazioni già eseguite. L&#39;importo si legge sotto, in <strong>Da pagare
+sull&#39;eseguito</strong>. L&#39;etichetta non compare se non resta nulla da pagare sull&#39;eseguito o se il paziente ha
+pagato in anticipo, e la vede solo chi vede gli importi del piano. Non compare nel piano aperto né
+nella scheda del paziente.</p>
 <ul>
 <li><strong>Ordina per</strong> cambia l&#39;ordine dell&#39;elenco (data di creazione o ultima modifica, dai più recenti
 o dai più vecchi); la scelta vale finché resti nella scheda.</li>
@@ -462,7 +467,11 @@ raggiungere da quello attuale (da <strong>Da eseguire</strong>: In corso, Esegui
 apre la stessa finestra di <strong>Cambia</strong> con lo stato già scelto: controlli medico e data e premi
 <strong>Applica</strong>. Nel piano aperto lo stesso vale con il tasto destro su un dente o una zona del disegno
 (viste Disegni e Sigle): compare una sezione per ogni prestazione del piano disegnata in quel punto,
-una sotto l&#39;altra, e sotto le voci di sempre. Chi non può cambiare lo stato vede solo il nome. Segnando una prestazione
+una sotto l&#39;altra, e sotto le voci di sempre. Chi non può cambiare lo stato vede solo il nome. Sotto
+gli stati di ogni prestazione c&#39;è anche <strong>Aggiungi nota alla prestazione</strong>, che apre la stessa
+finestra della nota del menu della riga, già legata a quella prestazione (con il diario clinico; la
+voce resta disattivata per chi non può scrivere le note). Sul telefono e sul tablet lo stesso menu si
+apre tenendo premuto il dente. Segnando una prestazione
 eseguita puoi scegliere di aggiornare anche la situazione dell&#39;odontogramma (per esempio un dente
 otturato).</p>
 <p><strong>Una prestazione sulle superfici che è sul dente intero</strong> (succede con alcune otturazioni portate
@@ -772,6 +781,10 @@ situazione attuale, sotto il disegno compare l&#39;avviso; in <strong>Gestione f
 <h2 id="prenotare-dalle-righe">Prenotare dalle righe</h2>
 <p>Dalle righe si prenota anche l&#39;appuntamento: selezionale e premi <strong>Prenota</strong>, poi scegli lo spazio
 libero in agenda.</p>
+<p>Nella scheda dell&#39;appuntamento le prestazioni collegate sono sotto <strong>Prestazioni del piano</strong>: un clic
+sul nome di una prestazione (o su <strong>Apri il piano</strong>) porta al piano di cura che la contiene. Nella
+scheda del paziente, tab <strong>Appuntamenti</strong>, gli appuntamenti con prestazioni collegate hanno l&#39;icona
+del dente con il loro numero e, passandoci sopra, l&#39;elenco.</p>
 <h2 id="note-del-piano">Note del piano</h2>
 <p><a class="img" href="img/diario.png"><img src="img/diario.png" alt="La scheda Diario del paziente: note generali, una nota sul dente 36 e una seduta" loading="lazy"></a></p>
 <p>Sotto i preventivi c&#39;è il campo <strong>Note del piano</strong>: si salvano con <strong>Salva</strong> (o Ctrl+S), come il
@@ -850,7 +863,7 @@ dell&#39;annullamento: lo stesso stato, con le prestazioni, i preventivi e il pi
 <li><strong>Elimina</strong> si può solo per un piano in bozza, annullato o non accettato, senza prestazioni
 iniziate o eseguite e senza appuntamenti collegati.</li>
 </ul>
-<p class="versione">Guida aggiornata alla versione 2.0.31 di Enident.</p>
+<p class="versione">Guida aggiornata alla versione 2.0.32 di Enident.</p>
 </main>
 <footer>
   <span>© <span id="anno"></span> Francesco Paolo Enia</span>
