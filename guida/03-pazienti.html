@@ -48,6 +48,9 @@ Con più parole («leo ros») ognuna deve essere l&#39;inizio di una parola del 
 accenti e apostrofi non contano («niccolo» trova Niccolò, «ami» trova D&#39;Amico).</li>
 <li>Clic sul paziente per aprire la scheda. L&#39;elenco va a pagine; usa le frecce in fondo.</li>
 </ol>
+<p>Il simbolo del <strong>filtro</strong> (un imbuto) sopra l&#39;elenco mostra solo i pazienti di alcune liste o che
+rispettano alcune condizioni (età, ultimo appuntamento, prestazioni, …): vedi
+<a href="24-liste.html#filtrare-lelenco-dei-pazienti">Filtrare l&#39;elenco dei pazienti</a>.</p>
 <h2 id="creare-un-paziente">Creare un paziente</h2>
 <p><a class="img" href="img/pazienti-nuovo.png"><img src="img/pazienti-nuovo.png" alt="La scheda vuota di un nuovo paziente, con la barra del Salva in alto" loading="lazy"></a></p>
 <ol>
@@ -212,8 +215,16 @@ Su una finestra stretta o sul telefono la barra scorre di lato.</p>
 <p>Nel tab <strong>Appuntamenti</strong> ci sono gli appuntamenti del paziente, dal più recente, con lo stato. Un clic
 porta all&#39;agenda su quel giorno con l&#39;appuntamento aperto. Se il paziente ha attese misurate
 compare anche la riga «Attesa in studio: in media … su … visite».</p>
-<p>Sulla riga ci sono anche le <strong>note</strong> dell&#39;appuntamento, in grigio dopo gli altri dati: se sono
-lunghe vanno a capo sotto la riga, sempre intere.</p>
+<p>Ogni appuntamento sta su una riga sola:</p>
+<ul>
+<li><strong>a sinistra</strong> la data e l&#39;ora, l&#39;operatore (e il tipo, se c&#39;è) e le <strong>note</strong> dell&#39;appuntamento,
+in grigio. Le note restano su una riga: se sono lunghe finiscono con «…» e il testo intero si legge
+passandoci sopra con il mouse; se hanno più righe si leggono una di seguito all&#39;altra;</li>
+<li><strong>a destra</strong>, sempre in fondo alla riga, l&#39;icona delle prestazioni collegate (se ci sono),
+l&#39;<strong>attesa</strong> in studio (se è stata misurata) e lo <strong>stato</strong>.</li>
+</ul>
+<p>Sul telefono la riga si divide in due: sopra data, ora e operatore; sotto le note, a sinistra, e a
+destra prestazioni, attesa e stato.</p>
 <p>Se all&#39;appuntamento sono collegate prestazioni di un piano di cura, sulla riga c&#39;è l&#39;icona del dente
 con il loro numero: passandoci sopra con il mouse si leggono nome, dente o zona e stato di ognuna
 (vedi <a href="13-piani-di-cura.html#prenotare-dalle-righe">Prenotare dalle righe</a>). Un clic, come sulla riga,
@@ -371,6 +382,7 @@ stanze, messaggi, relazioni e richieste online in formato CSV (si apre con Excel
 48 ore.</p>
 <hr>
 <p><a href="02-agenda.html">← Agenda</a> · <a href="index.html">Indice</a> · <a href="04-in-sospeso.html">In sospeso →</a></p>
+<p class="versione">Guida aggiornata alla versione 2.1.0 di Enident.</p>
 </main>
 <footer>
   <span>© <span id="anno"></span> Francesco Paolo Enia</span>

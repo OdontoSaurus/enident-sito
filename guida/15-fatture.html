@@ -51,7 +51,11 @@ commercialista</strong>: Enident applica quelle che imposti.</p>
 nessuna.</li>
 <li><strong>Emetti la fattura solo dopo il pagamento</strong> (acceso all&#39;inizio): la fattura si emette solo con
 un incasso collegato o registrato insieme.</li>
-<li>Le <strong>diciture</strong> stampate in fondo alla fattura (da cambiare solo se serve).</li>
+<li>Le <strong>diciture</strong> stampate in fondo alla fattura non si cambiano più qui ma nel modello della
+fattura: vedi <a href="#le-diciture-del-pdf">Le diciture del PDF</a>.</li>
+<li><strong>Copie da stampare</strong> (da 1 a 5, all&#39;inizio 2): quante copie identiche escono premendo
+<strong>Stampa</strong> su una fattura, una ricevuta occasionale o una nota di credito (vedi
+<a href="#stampare-la-fattura">Stampare la fattura</a>).</li>
 <li>La <strong>numerazione</strong>: se avevi già emesso fatture con un altro programma, scrivi l&#39;ultimo numero
 usato quest&#39;anno, così Enident continua da lì.</li>
 </ol>
@@ -212,6 +216,17 @@ un file da aprire con Excel.</p>
 </li>
 </ol>
 <p>Il PDF di ogni fattura si salva anche nei documenti del paziente.</p>
+<h2 id="stampare-la-fattura">Stampare la fattura</h2>
+<ol>
+<li>Nell&#39;elenco delle fatture premi <strong>PDF</strong> sulla fattura (vale anche per ricevute occasionali e note
+di credito): si apre la finestra con il documento.</li>
+<li>Accanto a <strong>Stampa</strong> è scritto quante copie usciranno («2 copie»), come scelto in
+<strong>Impostazioni → Dati fiscali → Copie da stampare</strong>.</li>
+<li>Premi <strong>Stampa</strong>: escono tutte le copie, identiche, una dopo l&#39;altra. Se il numero di copie è
+uno, la scritta non c&#39;è.</li>
+</ol>
+<p>Le copie valgono solo per la stampa: il PDF salvato nei documenti del paziente, quello scaricato con
+<strong>Scarica</strong> e quello mandato al paziente restano sempre una copia sola.</p>
 <h3 id="filtrare-per-tipologia-di-piano">Filtrare per tipologia di piano</h3>
 <p>Se lo studio ha delle tipologie dei piani, accanto al periodo c&#39;è il filtro <strong>Tipologia</strong>: una o più
 tipologie, più <strong>Senza tipologia</strong> (piani che non ne hanno) e <strong>Senza piano</strong> (fatture e incassi non
@@ -258,6 +273,24 @@ della fattura;</li>
 <p>Con la casella spuntata compare il luogo con la data (per esempio «Palermo, lì 24/10/2026»): è il
 comune della sede fiscale, oppure quello scritto nel campo <strong>Luogo</strong> del modello (vuoto vuol dire il
 comune). I PDF delle fatture già generati e salvati non cambiano.</p>
+<h2 id="le-diciture-del-pdf">Le diciture del PDF</h2>
+<p>Le diciture sono i testi stampati in fondo a fatture, ricevute occasionali e note di credito secondo
+il caso: l&#39;esenzione IVA, il regime forfettario, l&#39;imposta di bollo, la marca da bollo, la
+prestazione occasionale, la ritenuta d&#39;acconto, più la descrizione della riga delle fatture di
+acconto. Valgono per tutti i modelli della fattura dello studio. Per cambiarle:</p>
+<ol>
+<li>apri <strong>Impostazioni → Modulistica documenti → Documenti</strong> e premi <strong>Modifica</strong> sul modello
+della fattura;</li>
+<li>apri <strong>Diciture del PDF</strong>: sotto ogni testo una nota grigia dice quando compare nella fattura
+(per esempio «solo se il totale esente supera 77,47 € e l&#39;imposta di bollo è addebitata»);</li>
+<li>cambia i testi che servono (svuotato, un testo torna quello proposto);</li>
+<li>premi <strong>Anteprima PDF</strong> per vederle tutte nella fattura di esempio, ognuna con la sua nota
+grigia (nella fattura vera la nota non c&#39;è e compaiono solo le diciture del caso);</li>
+<li>premi <strong>Salva</strong>.</li>
+</ol>
+<p>Le diciture le cambiano il titolare e gli amministratori che emettono le fatture, dopo aver salvato
+i <strong>Dati fiscali</strong>. Contano per le fatture emesse dopo: quelle già emesse restano come erano.</p>
+<p class="versione">Guida aggiornata alla versione 2.1.0 di Enident.</p>
 </main>
 <footer>
   <span>© <span id="anno"></span> Francesco Paolo Enia</span>

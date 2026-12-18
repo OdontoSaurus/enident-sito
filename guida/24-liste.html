@@ -108,8 +108,8 @@ condizione non conta.</p>
 conferma: resta fuori dalla lista finché non lo rimetti dentro. Premi <strong>Esclusi</strong> sotto l&#39;elenco per
 vederli; <strong>Rimetti nella lista</strong> lo fa tornare (se rispetta ancora le condizioni).</p>
 <p>Le liste con filtri si esportano in Excel, si stampano e ricevono il messaggio a tutta la lista come
-quelle a mano; non hanno l&#39;etichetta nella scheda del paziente e non compaiono nel filtro
-dell&#39;elenco dei pazienti.</p>
+quelle a mano; non hanno l&#39;etichetta nella scheda del paziente. Nel filtro dell&#39;elenco dei pazienti
+si possono spuntare come quelle a mano (vedi <a href="#filtrare-lelenco-dei-pazienti">Filtrare l&#39;elenco dei pazienti</a>).</p>
 <h2 id="aggiungere-e-togliere-i-pazienti">Aggiungere e togliere i pazienti</h2>
 <p>Vale per le liste a mano.</p>
 <p>Dalla pagina della lista:</p>
@@ -127,10 +127,29 @@ relazioni).</li>
 <li>Spunta le liste in cui deve stare, togli la spunta da quelle da cui deve uscire e premi <strong>Salva</strong>.</li>
 </ol>
 <h2 id="filtrare-lelenco-dei-pazienti">Filtrare l&#39;elenco dei pazienti</h2>
-<p><a class="img" href="img/liste-filtro.png"><img src="img/liste-filtro.png" alt="Il filtro per liste sopra l'elenco dei pazienti" loading="lazy"></a></p>
-<p>Sopra l&#39;elenco dei pazienti, in <strong>Liste</strong>, premi una o più etichette: l&#39;elenco mostra solo i pazienti
-che sono in almeno una delle liste scelte, e la ricerca funziona come sempre. <strong>Tutti i pazienti</strong>
-toglie il filtro.</p>
+<p>Sopra l&#39;elenco dei pazienti, accanto a <strong>Tutti</strong> / <strong>Da completare</strong>, c&#39;è il simbolo del <strong>filtro</strong>
+(un imbuto).</p>
+<ol>
+<li>Premi il simbolo del filtro: si apre il pannello <strong>Filtra i pazienti</strong> (sul telefono a tutto
+schermo).</li>
+<li>In <strong>Liste</strong> spunta una o più liste, a mano o con filtri: il paziente deve essere <strong>in almeno una
+delle liste scelte</strong>.</li>
+<li>In <strong>Condizioni</strong> scegli una condizione e premi <strong>Aggiungi condizione</strong>: sono le stesse delle
+<a href="#liste-con-filtri">liste con filtri</a>, con <strong>tutte</strong> oppure <strong>almeno una</strong>. Puoi aggiungerne più
+di una.</li>
+<li>Con liste e condizioni insieme il paziente deve essere in almeno una delle liste scelte <strong>e</strong>
+rispettare le condizioni.</li>
+<li>Sotto vedi <strong>Pazienti trovati</strong>; premi <strong>Chiudi</strong> per tornare all&#39;elenco.</li>
+</ol>
+<p>Con un filtro attivo il simbolo è colorato e mostra quanti filtri ci sono (liste spuntate più
+condizioni); sopra l&#39;elenco compare quanti pazienti trova. Il filtro vale insieme alla ricerca e a
+<strong>Tutti</strong> / <strong>Da completare</strong>, e resta finché non lo togli o non cambi studio. <strong>Togli i filtri</strong>, nel
+pannello, torna a tutti i pazienti.</p>
+<p><strong>Salva come lista</strong> (con il permesso di modificare le liste) crea una lista con filtri con le
+condizioni impostate: scrivi il nome e premi <strong>Salva</strong>. Una lista a mano spuntata entra come
+condizione «È nella lista …» quando il risultato resta lo stesso (una sola lista a mano con le
+condizioni in «tutte», oppure più liste a mano senza condizioni); negli altri casi la lista nuova ha
+solo le condizioni e la finestra lo dice.</p>
 <h2 id="mandare-un-messaggio-a-tutta-la-lista">Mandare un messaggio a tutta la lista</h2>
 <p><a class="img" href="img/liste-messaggio.png"><img src="img/liste-messaggio.png" alt="La finestra del messaggio alla lista: canale, modello e pazienti, con gli esclusi e il motivo" loading="lazy"></a></p>
 <p>Il testo è sempre un <strong>modello preparato prima</strong> in <strong>Impostazioni → Promemoria → Template →
@@ -159,6 +178,7 @@ aggiunta di tutti i pazienti della lista.</li>
 o salvare.</li>
 </ul>
 <p>Esportazioni e stampe restano nel registro delle attività dello studio.</p>
+<p class="versione">Guida aggiornata alla versione 2.1.0 di Enident.</p>
 </main>
 <footer>
   <span>© <span id="anno"></span> Francesco Paolo Enia</span>
