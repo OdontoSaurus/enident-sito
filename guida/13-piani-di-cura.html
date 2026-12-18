@@ -461,6 +461,14 @@ incassi già registrati vanno alle prime rate.</p>
 <p><a class="img" href="img/piano-stato-prestazione.png"><img src="img/piano-stato-prestazione.png" alt="Le prestazioni del piano e la finestra Stato della prestazione per una corona da eseguire" loading="lazy"></a></p>
 <p>Ogni riga ha lo stato: <strong>da eseguire</strong>, <strong>in corso</strong>, <strong>eseguita</strong>, <strong>non eseguire</strong>. Con
 <strong>Cambia</strong> scegli il nuovo stato, il medico e la data, poi <strong>Applica</strong>.</p>
+<p><strong>Nel piano in bozza</strong> le prestazioni non si eseguono, ma una prestazione da eseguire si può già
+segnare <strong>Non eseguire</strong> (con <strong>Cambia</strong>, dal tasto destro sulla riga o sul disegno), anche più righe
+una dopo l&#39;altra: tutte si scrivono al <strong>Salva</strong> del piano e escono dal totale da pagare. <strong>Ripristina</strong>
+la riporta da eseguire.</p>
+<p><strong>Nel piano accettato</strong> puoi segnare <strong>Non eseguire</strong> più prestazioni prima di salvare: al <strong>Salva</strong>
+Enident chiede una volta sola la conferma del preventivo, che diventa superato, e il piano torna in
+bozza («modificato») con tutte le rinunce insieme. Le esecuzioni vanno salvate prima delle rinunce
+(o in un salvataggio a parte), perché in bozza le prestazioni non si eseguono.</p>
 <p><strong>Dal tasto destro.</strong> Con il tasto destro su una riga (o con <strong>⋮</strong>) il menu mostra in alto il nome
 della prestazione con la sede e, sotto <strong>Cambia stato</strong>, un pulsante per ogni stato che si può
 raggiungere da quello attuale (da <strong>Da eseguire</strong>: In corso, Eseguita, Non eseguire). Il pulsante
@@ -779,8 +787,14 @@ ma si può salvare. <strong>Cambia divisione</strong> c&#39;è anche nel listino
 situazione attuale, sotto il disegno compare l&#39;avviso; in <strong>Gestione fasi</strong> puoi <strong>Togliere la fase</strong>
 (il suo importo va sulle altre) o <strong>Passare ai quadranti</strong>. Decidi tu.</p>
 <h2 id="prenotare-dalle-righe">Prenotare dalle righe</h2>
-<p>Dalle righe si prenota anche l&#39;appuntamento: selezionale e premi <strong>Prenota</strong>, poi scegli lo spazio
-libero in agenda.</p>
+<p>Dalle righe di un piano <strong>accettato</strong> si prenota anche l&#39;appuntamento: selezionale e premi
+<strong>Prenota</strong>, poi scegli lo spazio libero in agenda. Un piano in bozza o in attesa di accettazione non
+si prenota: prima va accettato.</p>
+<p>Anche <strong>Collega prestazioni</strong>, nella scheda dell&#39;appuntamento o mentre lo crei, propone solo le
+prestazioni dei piani accettati, ancora da eseguire o in corso: in cima alla finestra c&#39;è la riga «Si
+possono collegare solo le prestazioni dei piani accettati.» e, se il paziente non ha piani accettati,
+al posto dell&#39;elenco compare «Nessuna prestazione da collegare: il paziente non ha piani accettati.».
+Le prestazioni già collegate prima restano dove sono.</p>
 <p>Nella scheda dell&#39;appuntamento le prestazioni collegate sono sotto <strong>Prestazioni del piano</strong>: un clic
 sul nome di una prestazione (o su <strong>Apri il piano</strong>) porta al piano di cura che la contiene. Nella
 scheda del paziente, tab <strong>Appuntamenti</strong>, gli appuntamenti con prestazioni collegate hanno l&#39;icona
@@ -863,7 +877,7 @@ dell&#39;annullamento: lo stesso stato, con le prestazioni, i preventivi e il pi
 <li><strong>Elimina</strong> si può solo per un piano in bozza, annullato o non accettato, senza prestazioni
 iniziate o eseguite e senza appuntamenti collegati.</li>
 </ul>
-<p class="versione">Guida aggiornata alla versione 2.1.0 di Enident.</p>
+<p class="versione">Guida aggiornata alla versione 2.2.0 di Enident.</p>
 </main>
 <footer>
   <span>© <span id="anno"></span> Francesco Paolo Enia</span>

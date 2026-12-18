@@ -58,7 +58,29 @@ fattura: vedi <a href="#le-diciture-del-pdf">Le diciture del PDF</a>.</li>
 <a href="#stampare-la-fattura">Stampare la fattura</a>).</li>
 <li>La <strong>numerazione</strong>: se avevi già emesso fatture con un altro programma, scrivi l&#39;ultimo numero
 usato quest&#39;anno, così Enident continua da lì.</li>
+<li>Le <strong>serie delle fatture</strong>, se servono: vedi <a href="#serie-delle-fatture">Serie delle fatture</a>.</li>
 </ol>
+<h3 id="serie-delle-fatture">Serie delle fatture</h3>
+<p>Una serie serve per numerare le fatture con una lettera prima o dopo il numero («A220», «331P») o
+per tenere più numerazioni separate (i «sezionali»). Ogni serie ha il suo contatore, che riparte
+da 1 a ogni anno.</p>
+<ol>
+<li>In <strong>Impostazioni → Dati fiscali</strong>, sezione <strong>Serie delle fatture</strong>, premi <strong>Nuova serie</strong>.</li>
+<li>Scrivi il <strong>nome</strong> (per esempio «Palermo») e, se servono, il <strong>prefisso</strong> (prima del numero) e/o
+il <strong>suffisso</strong> (dopo il numero): lettere e cifre, al massimo 6.</li>
+<li>Nel <strong>prossimo numero</strong> scrivi da dove partire: per esempio 331 se l&#39;ultima fattura del
+gestionale di prima era la 330P. La finestra mostra come sarà scritta la prossima («331P»).</li>
+<li>Spunta <strong>Predefinita</strong> se deve essere proposta per le fatture nuove (la prima serie lo è da
+sola), poi <strong>Salva</strong>.</li>
+</ol>
+<p>Con <strong>Modifica</strong> si cambiano il nome, la serie predefinita e il prossimo numero (solo in avanti);
+prefisso e suffisso solo finché la serie non ha fatture. Una serie che non serve più si
+<strong>disattiva</strong> togliendo la spunta <strong>Attiva</strong>: non si elimina, e le sue fatture restano.</p>
+<p>Una fattura in una serie si scrive senza l&#39;anno, con la data: «Fattura n. 331P del 18/12/2026» sul
+PDF, «331P» negli elenchi, nelle ricerche, nelle esportazioni e nell&#39;invio al Sistema TS. Le fatture
+senza serie restano «n/anno». Le serie valgono solo per le fatture (anche con ritenuta): ricevute
+occasionali e note di credito restano nella numerazione di sempre. Le fatture già emesse e quelle
+del vecchio gestionale non cambiano numero.</p>
 <h2 id="il-referente-per-le-fatture">Il referente per le fatture</h2>
 <p>Se le fatture di un paziente vanno intestate a un&#39;altra persona (un genitore, il coniuge), nella
 scheda del paziente, sezione <strong>Amministrazione</strong>, scegli il <strong>Referente per le fatture</strong>: una persona
@@ -125,7 +147,10 @@ finestra aperta senza consumare numeri; <strong>Registra comunque</strong> la em
 per una nota di credito uguale sulla stessa fattura e per un pagamento uguale (importo e metodo)
 aggiunto alla stessa fattura.</p>
 <h3 id="numero-e-salto-di-numero">Numero e salto di numero</h3>
-<p>Il numero proposto è il prossimo della serie. Se ne scrivi uno più alto l&#39;app avvisa del salto e
+<p>Il numero proposto è il prossimo della serie. Se lo studio ha delle
+<a href="#serie-delle-fatture">serie delle fatture</a> è proposta la predefinita; con più serie attive il
+menu <strong>Serie</strong> permette di sceglierne un&#39;altra, e sotto il numero si vede come sarà scritto
+(«Sulla fattura: n. 331P»). Se ne scrivi uno più alto l&#39;app avvisa del salto e
 chiede conferma; un numero già usato non è ammesso, e la data deve essere coerente con le fatture
 prima e dopo.</p>
 <h3 id="numeri-mancanti">Numeri mancanti</h3>
@@ -144,7 +169,9 @@ resta <strong>non pagata</strong>. Nella Contabilità del piano c&#39;è l&#39;e
 <strong>Registra pagamento</strong>. Registrando un incasso su quelle prestazioni l&#39;app propone di usarlo per
 pagarle.</p>
 <h2 id="note-di-credito">Note di credito</h2>
-<p>Per correggere una fattura già emessa: nell&#39;elenco delle fatture, <strong>Nota di credito</strong>. Può essere
+<p>Per correggere una fattura già emessa: nell&#39;elenco delle fatture, <strong>Nota di credito</strong>. La nota
+riporta la fattura rettificata con il numero completo e la data («rettifica della fattura n. 331P
+del 18/12/2026»). Può essere
 <strong>totale</strong> (annulla tutta la fattura) o <strong>parziale</strong> (scrivi le righe da stornare). Una fattura si
 elimina solo se è l&#39;ultima della serie, senza note di credito e non inviata al Sistema TS.</p>
 <h3 id="il-proprietario-dello-studio">Il proprietario dello studio</h3>
@@ -290,7 +317,7 @@ grigia (nella fattura vera la nota non c&#39;è e compaiono solo le diciture del
 </ol>
 <p>Le diciture le cambiano il titolare e gli amministratori che emettono le fatture, dopo aver salvato
 i <strong>Dati fiscali</strong>. Contano per le fatture emesse dopo: quelle già emesse restano come erano.</p>
-<p class="versione">Guida aggiornata alla versione 2.1.0 di Enident.</p>
+<p class="versione">Guida aggiornata alla versione 2.2.0 di Enident.</p>
 </main>
 <footer>
   <span>© <span id="anno"></span> Francesco Paolo Enia</span>

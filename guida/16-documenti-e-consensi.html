@@ -141,9 +141,12 @@ anamnesi</strong>;</li>
 </ol>
 <p>Il modulo usa il modello <strong>Anamnesi</strong> di <strong>Impostazioni → Modulistica documenti</strong> (intestazione,
 logo, testi e grandezza del testo) e ha già scritti nome, cognome, data di nascita e codice fiscale
-(se c&#39;è) del paziente e la data di oggi. Sotto ogni domanda ci sono le caselle <strong>Sì</strong> e <strong>No</strong>, le
-righe per scrivere o, per la domanda dei farmaci, una tabellina con <strong>Farmaco</strong> e <strong>Motivo</strong>; in fondo
-la data e la firma. Non si salva nessuna anamnesi: le risposte scritte a penna si riportano poi con
+(se c&#39;è) del paziente e la data di oggi. Accanto a ogni domanda ci sono le caselle <strong>Sì</strong> e <strong>No</strong>,
+sulla stessa riga; sotto, una riga per scrivere le note (con il testo iniziale, per esempio «Allergia
+a:»), due righe per le domande aperte o, per la domanda dei farmaci, una tabellina di tre righe con
+<strong>Farmaco</strong> e <strong>Motivo</strong>; in fondo la data e la firma. Un questionario di una ventina di domande sta in
+una sola pagina; uno più lungo continua sulle pagine seguenti, e la data e la firma non restano mai da
+sole su una pagina nuova. Non si salva nessuna anamnesi: le risposte scritte a penna si riportano poi con
 <strong>Nuova anamnesi</strong>. Il pulsante lo vede chi può compilare un&#39;anamnesi.</p>
 <p>La prima volta, in <strong>Consensi</strong> ci sono tre modelli d&#39;esempio non attivi: informativa privacy,
 consenso informato alle cure e consenso all&#39;implantologia. Il loro testo è neutro: va completato e
@@ -172,6 +175,10 @@ Nell&#39;editor la parte ha un riquadro tratteggiato con la condizione; per togl
 metti il cursore dentro) e premi <strong>＋ Testo sopra</strong> o <strong>＋ Testo sotto</strong>: si apre una riga vuota
 subito prima o subito dopo, con il cursore già lì. I pulsanti compaiono solo nell&#39;editor, non
 nel PDF.</li>
+<li><strong>Righe vuote:</strong> ogni volta che vai a capo su una riga vuota, nel PDF resta una riga di spazio,
+anche in cima alla pagina (per esempio per scrivere più in basso sulla carta intestata del
+ricettario) e dopo un&#39;interruzione di pagina. Le righe vuote che vedi nell&#39;editor sono quelle del
+PDF.</li>
 <li><strong>Tab:</strong> come in Word, inserisce uno spazio fisso di circa 1,25 cm, uguale nel PDF; Backspace
 lo toglie. Nelle tabelle Tab passa alla cella dopo e negli elenchi cambia il livello della voce.
 Per uscire dall&#39;editor con la tastiera premi <strong>Esc</strong> e poi <strong>Tab</strong> (Esc nell&#39;editor non chiude
@@ -402,7 +409,7 @@ variabili, così vale per tutti i pazienti. Controllalo poi in <strong>Impostazi
 <p>Un consenso salvato così è un PDF tra i documenti del paziente: non compare tra i consensi da
 firmare della scheda <strong>Consensi</strong>. Per seguirne la firma e la scadenza, salvalo come modello e
 generalo da lì.</p>
-<p class="versione">Guida aggiornata alla versione 2.1.0 di Enident.</p>
+<p class="versione">Guida aggiornata alla versione 2.2.0 di Enident.</p>
 </main>
 <footer>
   <span>© <span id="anno"></span> Francesco Paolo Enia</span>
