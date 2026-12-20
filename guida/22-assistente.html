@@ -548,7 +548,8 @@ paziente.</p>
 <p><strong>Annulla.</strong> «Annulla» o «torna indietro» annullano l&#39;ultima cosa che l&#39;assistente ha fatto in questa
 conversazione, solo se l&#39;app ha già il modo di farlo: un appuntamento appena creato si elimina, uno
 spostato torna all&#39;orario di prima, un cambio di stato torna indietro quando l&#39;agenda lo permette, un
-richiamo chiuso si riapre, i richiami messi in blocco si chiudono come annullati, un piano annullato
+richiamo chiuso si riapre, uno riaperto si richiude com&#39;era, un richiamo modificato torna ai valori di
+prima, i richiami messi in blocco si chiudono come annullati, un piano annullato
 si ripristina, un passaggio di laboratorio si annulla entro 24 ore, una nota del giorno si elimina.
 Prima ti mostra cosa annulla e aspetta la tua conferma. Se nel frattempo la cosa è stata cambiata,
 anche da un&#39;altra postazione, non la tocca e te lo dice.</p>
@@ -557,6 +558,38 @@ credito dall&#39;app, un incasso si annulla dall&#39;app, un messaggio inviato n
 modifiche non salvate nella pagina del piano si tolgono con <strong>Annulla modifiche</strong>.</p>
 <p>Puoi anche chiedere «riapri il richiamo di Rossi» o «ripristina il piano di Rossi», come i pulsanti
 dell&#39;app.</p>
+<h2 id="richiami-a-voce">Richiami a voce</h2>
+<p>L&#39;assistente lavora sulla scheda <a href="04-in-sospeso.html#da-richiamare">Da richiamare</a> come faresti tu.
+Puoi dire «richiami», «da richiamare», «le richiamate» o «chi devo chiamare».</p>
+<p><strong>Vedere i richiami.</strong> Chiedi per esempio:</p>
+<ul>
+<li>«aprimi i richiami» (apre la scheda <strong>Da richiamare</strong>);</li>
+<li>«chi devo chiamare oggi?», «i miei richiami», «i richiami non assegnati»;</li>
+<li>«i richiami di questa settimana di chi non si è presentato», «chi ha risposto no al promemoria»;</li>
+<li>«i richiami futuri», «i richiami con priorità alta», «i richiami già fatti».</li>
+</ul>
+<p>L&#39;assistente ti risponde con quanti sono e i primi nomi (al massimo 15, poi «e altri …») e apre la
+scheda <strong>Da richiamare</strong> con gli stessi filtri, così li hai davanti. La scheda non filtra per
+priorità: in quel caso l&#39;elenco per priorità è solo nella risposta.</p>
+<p><strong>Lavorare su un richiamo.</strong> Nomina il paziente; se ha più richiami aperti, o ci sono due pazienti
+con lo stesso nome, l&#39;assistente ti chiede quale. Poi puoi dire:</p>
+<ul>
+<li>«apri il richiamo di Rossi» (si apre la sua finestra);</li>
+<li>«scrivi sul richiamo di Rossi: non risponde» (una nota con la data di oggi);</li>
+<li>«richiamalo tra una settimana», «richiamalo domani», «mettilo a priorità alta», «assegnalo a me»,
+oppure cambia il motivo o l&#39;appuntamento desiderato (tipo, durata, operatore, note);</li>
+<li>«segna fatto il richiamo di Rossi, ha preso appuntamento per conto suo» oppure «non serve più»
+(il richiamo si chiude come annullato);</li>
+<li>«riapri il richiamo di Rossi»;</li>
+<li>«metti un richiamo di igiene a 6 mesi a Rossi» (con il modello dello studio, se c&#39;è: motivo, data e
+note come nel menu <strong>Modello</strong>); senza una data il richiamo è da fare oggi;</li>
+<li>«prendi appuntamento per il richiamo di Rossi» o «mettilo in lista d&#39;attesa» (il richiamo si
+chiude come fatto, come con il pulsante della finestra).</li>
+</ul>
+<p>Come sempre, ogni modifica ti viene proposta e la fai tu con <strong>Conferma</strong>. Valgono le stesse regole
+dell&#39;app: chi non è titolare o segreteria scrive note, chiude e riapre solo i richiami assegnati a
+lui, e non cambia data, priorità o assegnatario. Le note dei richiami non si tolgono nemmeno
+dall&#39;app: se ne scrivi una sbagliata, aggiungine un&#39;altra.</p>
 <h2 id="scheda-parodontale-a-voce">Scheda parodontale a voce</h2>
 <p>Se lo studio ha le schede cliniche, durante il sondaggio puoi dettare i valori e l&#39;assistente li
 scrive nella <strong>scheda parodontale in bozza</strong> del paziente, con la conferma. Se il paziente non ha una
@@ -589,7 +622,7 @@ definitivamente i dati, <strong>non</strong> cambia i permessi dei membri o le i
 firma al posto del paziente (registra solo che il paziente ha firmato su carta). Se glielo chiedi, te lo dice e non lo fa. Non risponde a domande che non
 riguardano lo studio.</p>
 <!-- fine-flag -->
-<p class="versione">Guida aggiornata alla versione 2.3.0 di Enident.</p>
+<p class="versione">Guida aggiornata alla versione 2.4.0 di Enident.</p>
 </main>
 <footer>
   <span>© <span id="anno"></span> Francesco Paolo Enia</span>

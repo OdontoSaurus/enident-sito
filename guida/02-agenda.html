@@ -188,8 +188,9 @@ frecce; il motivo si legge passandoci sopra. Compare nella scheda <strong>Da spo
 promemoria resta quello dell&#39;orario attuale.</p>
 <p>Il segno sparisce da solo quando l&#39;appuntamento cambia <strong>data o ora</strong> (trascinandolo, incollandolo
 o dal dettaglio), o viene <strong>annullato</strong>, segnato <strong>non presentato</strong> o <strong>completato</strong>. Cambiare solo
-operatore, stanza, durata o note non lo toglie. Per toglierlo a mano: <strong>Non serve più</strong> nel menu,
-nel dettaglio o nella scheda.</p>
+operatore, stanza, durata o note non lo toglie. Per toglierlo a mano: <strong>Non spostare più</strong> nel
+menu, nel dettaglio o nella scheda. Se il segno l&#39;aveva messo un blocco o una chiusura, puoi
+toglierlo anche insieme al blocco (vedi <a href="#togliere-o-accorciare-un-blocco">Togliere o accorciare un blocco</a>).</p>
 <h3 id="copia-taglia-e-incolla">Copia, taglia e incolla</h3>
 <ol>
 <li>Clic destro sull&#39;appuntamento → <strong>Copia</strong> (o <strong>Taglia</strong> per spostarlo), oppure selezionalo e
@@ -327,6 +328,24 @@ elenco senza casella.</li>
 blocco non si salva, nessun appuntamento viene segnato. Gli appuntamenti restano comunque in agenda:
 il blocco impedisce solo di prenderne di nuovi. Per modificare o eliminare un blocco aprilo con un
 doppio clic o con il clic destro.</p>
+<h3 id="togliere-o-accorciare-un-blocco">Togliere o accorciare un blocco</h3>
+<p>Se elimini un blocco che aveva segnato appuntamenti <a href="#da-spostare">da spostare</a>, e quegli
+appuntamenti sono ancora da spostare, Enident te li mostra al posto della solita conferma, giorno
+per giorno, ognuno con una casella già spuntata:</p>
+<ul>
+<li><strong>Elimina il blocco e non spostare più gli appuntamenti</strong> (la scelta proposta): il blocco sparisce
+e agli appuntamenti spuntati si toglie il segno, perché ormai possono restare dove sono. Togli la
+spunta a quelli che vuoi spostare comunque.</li>
+<li><strong>Elimina il blocco</strong>: il blocco sparisce e i segni restano.</li>
+<li><strong>Annulla</strong>: non si elimina nulla.</li>
+</ul>
+<p>Lo stesso se accorci o sposti un blocco e alcuni appuntamenti che aveva segnato ne restano fuori:
+i pulsanti dicono <strong>Salva il blocco e non spostare più gli appuntamenti</strong> e <strong>Salva il blocco</strong>.
+Gli appuntamenti che restano dentro il blocco non compaiono e tengono il segno. In elenco ci sono
+solo gli appuntamenti segnati da quel blocco: non quelli segnati a mano o da un altro blocco, né
+quelli già spostati (il loro segno è già sparito). Blocco e segni si salvano insieme.</p>
+<p>Vale anche per le chiusure e le assenze (vedi qui sotto) e per i giorni riaperti nel calendario
+annuale.</p>
 <h2 id="chiusure-ferie-e-festività">Chiusure, ferie e festività</h2>
 <p>Per le giornate intere (ferie estive, ponti, chiusure, malattia di un operatore) c&#39;è un calendario
 apposito:</p>
@@ -355,6 +374,11 @@ dell&#39;operatore» per le assenze), seguito dal motivo della chiusura se c&#39
 elenco senza casella. In ogni caso restano in agenda: la chiusura impedisce solo di prenderne
 di nuovi.</p>
 </li>
+<li><p>Per togliere una chiusura premi <strong>Elimina</strong> accanto. Se aveva segnato appuntamenti ancora da
+spostare, Enident te li mostra e puoi togliere loro il segno, come per i
+<a href="#togliere-o-accorciare-un-blocco">blocchi</a>: <strong>Elimina il blocco e non spostare più gli
+appuntamenti</strong>, <strong>Elimina il blocco</strong> o <strong>Annulla</strong>.</p>
+</li>
 </ol>
 <p>Le giornate chiuse in agenda sono grigie con il motivo, e non si possono prenotare.</p>
 <p><strong>Festività nazionali.</strong> Con «Chiudi nelle festività nazionali» (Impostazioni → Studio, attivo di
@@ -374,6 +398,10 @@ festività; un pallino indica i giorni con blocchi di qualche ora.</p>
 giorno, come nel modulo qui sopra: <strong>Salva e segna da spostare</strong>, <strong>Salva senza segnare</strong>,
 <strong>Togli quei giorni</strong> (quei giorni restano aperti, gli altri si salvano) o <strong>Annulla</strong> (torni al
 calendario con le modifiche ancora da salvare). Gli altri giorni scelti sono già salvati.</li>
+<li>Se riapri giorni chiusi che avevano segnato appuntamenti ancora da spostare, prima di salvare
+Enident li elenca tutti insieme, giorno per giorno: <strong>Elimina il blocco e non spostare più gli
+appuntamenti</strong>, <strong>Elimina il blocco</strong> (i segni restano) o <strong>Annulla</strong> (torni al calendario con le
+modifiche ancora da salvare).</li>
 </ol>
 <h2 id="orari-di-lavoro-degli-operatori">Orari di lavoro degli operatori</h2>
 <p>Se un operatore non lavora sempre negli orari dello studio, in Impostazioni → Operatori → apri
@@ -488,7 +516,7 @@ destra</strong> per cambiare colonna.</li>
 <p>Le scorciatoie non valgono mentre scrivi in un campo o con una finestra aperta.</p>
 <hr>
 <p><a href="01-primi-passi.html">← Primi passi</a> · <a href="index.html">Indice</a> · <a href="03-pazienti.html">Pazienti →</a></p>
-<p class="versione">Guida aggiornata alla versione 2.3.0 di Enident.</p>
+<p class="versione">Guida aggiornata alla versione 2.4.0 di Enident.</p>
 </main>
 <footer>
   <span>© <span id="anno"></span> Francesco Paolo Enia</span>
