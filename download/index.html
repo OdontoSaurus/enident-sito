@@ -3,177 +3,99 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Enident – Scarica l'agenda per il tuo studio dentistico</title>
-<meta name="description" content="Enident è l'agenda desktop per studi dentistici: appuntamenti per operatore e stanza, promemoria ai pazienti via email, SMS e WhatsApp, aggiornamenti automatici.">
+<title>Scarica Enident per Windows – il gestionale per lo studio dentistico</title>
+<meta name="description" content="Scarica Enident per Windows: agenda, cartella clinica, preventivi, fatture e messaggi ai pazienti in un solo programma, che si aggiorna da solo.">
+<link rel="canonical" href="https://enident.it/download/">
 <link rel="icon" type="image/svg+xml" href="/icona.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --brand: #FF7A1A;
-    --brand-deep: #B5470B;
-    --brand-deeper: #8F3806;
-    --ink: #221B16;
-    --ink-soft: #5F554E;
-    --paper: #FFFFFF;
-    --paper-warm: #FFF4EC;
-    --line: #EAD9CC;
-    box-sizing: border-box;
-  }
-  *, *::before, *::after { box-sizing: inherit; }
-  html { font-size: 17px; }
-  body {
-    margin: 0;
-    font-family: "Figtree", "Segoe UI", system-ui, sans-serif;
-    color: var(--ink);
-    background: var(--paper);
-    line-height: 1.5;
-  }
-  a { color: var(--brand-deep); }
-  a:focus-visible, button:focus-visible { outline: 3px solid var(--brand); outline-offset: 3px; }
-
-  header {
-    background: var(--brand);
-    color: var(--ink);
-    padding: 1rem 1.25rem;
-  }
-  .brand {
-    max-width: 44rem; margin: 0 auto;
-    display: flex; align-items: center; gap: .75rem;
-    font-weight: 700; font-size: 1.1rem;
-  }
-  .brand svg { width: 2.2rem; height: 2.2rem; flex: none; border-radius: .5rem; }
-
-  main { max-width: 44rem; margin: 0 auto; padding: 3.5rem 1.25rem 4rem; }
-
-  h1 {
-    font-size: clamp(2rem, 5vw, 2.9rem);
-    line-height: 1.1; font-weight: 700;
-    letter-spacing: -0.01em; margin: 0 0 1rem;
-    max-width: 18ch; color: var(--brand-deep);
-  }
-  .tagline { font-size: clamp(1.25rem, 3vw, 1.6rem); font-weight: 500; margin: 0 0 .75rem; line-height: 1.25; }
-  .lead { font-size: 1.15rem; color: var(--ink-soft); margin: 0 0 2.25rem; max-width: 36rem; }
-
-  .download {
-    display: inline-flex; flex-direction: column; align-items: flex-start; gap: .2rem;
-    background: var(--brand-deep); color: #fff; text-decoration: none;
-    padding: 1rem 1.5rem; border-radius: .6rem; font-weight: 700; font-size: 1.15rem;
-  }
-  .download:hover { background: var(--brand-deeper); }
-  .download small { font-weight: 400; font-size: .85rem; opacity: .9; }
-  .alt { margin: .9rem 0 0; font-size: .95rem; color: var(--ink-soft); }
-
-  section { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--line); }
-  h2 { font-size: 1.3rem; margin: 0 0 .75rem; }
-  ul { padding-left: 1.2rem; margin: 0; }
-  li + li { margin-top: .4rem; }
-
-  .note {
-    background: var(--paper-warm); border-left: 4px solid var(--brand);
-    padding: 1rem 1.1rem; border-radius: 0 .5rem .5rem 0;
-  }
-  .note p { margin: 0; }
-  .note p + p { margin-top: .5rem; }
-  ol { padding-left: 1.2rem; margin: .5rem 0 0; }
-
-  footer {
-    max-width: 44rem; margin: 0 auto; padding: 1.5rem 1.25rem 3rem;
-    font-size: .9rem; color: var(--ink-soft);
-    display: flex; flex-wrap: wrap; gap: 1rem 1.5rem;
-  }
-  @media (prefers-reduced-motion: no-preference) {
-    .download { transition: background .15s; }
-  }
-</style>
+<meta name="theme-color" content="#ff7a1a">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="Enident">
+<meta property="og:url" content="https://enident.it/download/">
+<meta property="og:title" content="Scarica Enident per Windows">
+<meta property="og:description" content="Il gestionale per lo studio dentistico: agenda, cartella clinica, preventivi, fatture e messaggi ai pazienti.">
+<meta property="og:image" content="https://enident.it/condivisione.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/font/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/home.css">
 </head>
 <body>
-<header>
-  <div class="brand">
-    <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg"  viewBox="0 0 1254 1254">
-  <rect width="1254" height="1254" rx="255" fill="#FF7A1A"/>
-  <!-- il disegno (coordinate originali) ingrandito di 1,45 attorno al centro del riquadro, perché
-       riempia l'icona e si legga anche piccolo (es. nell'intestazione dell'app, a 28 px) -->
-  <g transform="translate(627 627) scale(1.45) translate(-627 -620.5)">
-  <g fill="#ffffff">
-    <!-- la C: braccio in alto e in basso tagliati in diagonale -->
-    <path d="M564 284 H822 L750 381 H555 A120 120 0 0 0 435 500 V750 A105 105 0 0 0 540 855 H924 L840 957 H540 A210 197 0 0 1 330 760 V506 A234 222 0 0 1 564 284 Z"/>
-    <!-- anelli del calendario -->
-    <rect x="587" y="436" width="46" height="107" rx="23"/>
-    <rect x="784" y="436" width="46" height="107" rx="23"/>
-    <!-- giorni -->
-    <rect x="578" y="575" width="65" height="66" rx="12"/>
-    <rect x="675" y="575" width="65" height="66" rx="12"/>
-    <rect x="771" y="575" width="65" height="66" rx="12"/>
-    <rect x="578" y="664" width="65" height="66" rx="12"/>
-    <rect x="675" y="664" width="65" height="66" rx="12"/>
-    <rect x="771" y="664" width="65" height="66" rx="12"/>
-  </g>
-  <!-- cornice del calendario, interrotta dove passano gli anelli -->
-  <g fill="none" stroke="#ffffff" stroke-width="38">
-    <path d="M572.5 496 A50 50 0 0 0 522.5 546 V728.5 A50 50 0 0 0 572.5 778.5 H844 A50 50 0 0 0 894 728.5 V546 A50 50 0 0 0 844 496 H846"/>
-    <path d="M649 496 H768"/>
-  </g>
-  </g>
-</svg>
-    Enident
-  </div>
+<a class="salta" href="#principale">Vai al contenuto</a>
+
+<header class="testata">
+<div class="contenuto">
+<a class="marchio" href="/"><img src="/icona.svg" alt="" width="40" height="40">Enident</a>
+<nav class="menu" aria-label="Menu">
+<a href="/">Pagina iniziale</a>
+<a href="/guida/">Guida</a>
+</nav>
+<a class="bottone scuro piccolo" href="mailto:info@enident.it?subject=Vorrei%20vedere%20Enident">Contattaci</a>
+</div>
 </header>
 
-<main>
-  <h1>Enident</h1>
-  <p class="tagline">L'agenda che tiene in ordine lo studio dentistico.</p>
-  <p class="lead">Appuntamenti per operatore e per stanza, lista d'attesa, chiusure e ferie, promemoria ai pazienti via email, SMS e WhatsApp. Si aggiorna da sola.</p>
+<main id="principale">
 
-  <a class="download" id="download" href="https://github.com/OdontoSaurus/enident-releases/releases/latest">
-    Scarica per Windows
-    <small id="versione">Ultima versione</small>
-  </a>
-  <p class="alt">Serve Windows 10 o 11 a 64 bit.</p>
+<section class="apertura scarica">
+<div class="contenuto">
+<div class="apertura-testi">
+<h1>Scarica Enident per Windows</h1>
+<div class="apertura-lato">
+<p>Agenda, cartella clinica, preventivi, fatture e messaggi ai pazienti in un solo programma. Si installa in pochi minuti e si aggiorna da solo.</p>
+<a class="download" id="download" href="https://github.com/OdontoSaurus/enident-releases/releases/latest">
+Scarica per Windows
+<small id="versione">Ultima versione</small>
+</a>
+<p class="requisiti">Serve Windows 10 o 11 a 64 bit.</p>
+</div>
+</div>
+<div class="schermo-grande">
+<picture>
+<source srcset="/img/agenda.webp" type="image/webp">
+<img src="/img/agenda.png" width="1440" height="860" fetchpriority="high" alt="L'agenda di Enident con tre operatori, gli appuntamenti colorati per tipo e la lista d'attesa a destra">
+</picture>
+</div>
+<p class="nota-esempio">La schermata mostra uno studio di esempio con dati inventati.</p>
+</div>
+</section>
 
-  <section>
-    <h2>Dopo il download</h2>
-    <div class="note">
-      <p>Al primo avvio Windows può mostrare l'avviso "PC protetto da Windows", perché l'installer non è ancora firmato con un certificato commerciale. Per proseguire:</p>
-      <ol>
-        <li>clicca <strong>Ulteriori informazioni</strong>,</li>
-        <li>poi <strong>Esegui comunque</strong>.</li>
-      </ol>
-    </div>
-  </section>
+<section class="sezione">
+<div class="contenuto colonne">
+<div class="avviso">
+<h2>Dopo il download</h2>
+<p>Al primo avvio Windows può mostrare l'avviso "PC protetto da Windows", perché l'installer non è ancora firmato con un certificato commerciale. Per proseguire:</p>
+<ol>
+<li>clicca <strong>Ulteriori informazioni</strong>,</li>
+<li>poi <strong>Esegui comunque</strong>.</li>
+</ol>
+</div>
+<div>
+<h2>Come funziona</h2>
+<ul>
+<li>Crei un account e il tuo studio direttamente dall'app: i primi 14 giorni includono tutte le funzioni del piano Studio.</li>
+<li>Puoi condividere lo studio con colleghi e segreteria, ognuno con il proprio accesso e il proprio ruolo.</li>
+<li>Gli aggiornamenti arrivano da soli: l'app ti avvisa quando c'è una versione nuova.</li>
+<li>I dati sono conservati su server in Europa, con backup notturni cifrati.</li>
+</ul>
+<p class="requisiti">Per i primi passi c'è la <a href="/guida/">guida di Enident</a>.</p>
+</div>
+</div>
+</section>
 
-  <section>
-    <h2>Come funziona</h2>
-    <ul>
-      <li>Crei un account e il tuo studio direttamente dall'app: i primi 14 giorni includono tutte le funzioni del piano Studio.</li>
-      <li>Puoi condividere lo studio con colleghi e segreteria, ognuno con il proprio accesso e il proprio ruolo.</li>
-      <li>Gli aggiornamenti arrivano da soli: l'app ti avvisa quando c'è una versione nuova.</li>
-      <li>I dati sono conservati su server in Europa, con backup notturni cifrati.</li>
-    </ul>
-  </section>
 </main>
 
-<footer>
-  <span>© <span id="anno"></span> Enident</span>
-  <a href="/termini">Termini di servizio</a>
-  <a href="/privacy">Privacy</a>
-  <a href="mailto:info@enident.it">info@enident.it</a>
+<footer class="piede">
+<div class="contenuto">
+<span>© <span id="anno">2026</span> Enident</span>
+<a href="/">Pagina iniziale</a>
+<a href="/guida/">Guida</a>
+<a href="/privacy">Privacy</a>
+<a href="/termini">Termini di servizio</a>
+<a href="mailto:info@enident.it">info@enident.it</a>
+</div>
 </footer>
 
-<script>
-  document.getElementById('anno').textContent = new Date().getFullYear();
-  fetch('https://api.github.com/repos/OdontoSaurus/enident-releases/releases/latest')
-    .then(r => r.ok ? r.json() : null)
-    .then(rel => {
-      if (!rel || !rel.assets) return;
-      // l'installer della release più recente (Enident_<versione>_x64-setup.exe), mai la firma .sig;
-      // se non c'è, il link resta la pagina della release
-      var exe = rel.assets.find(a => /-setup\.exe$/i.test(a.name));
-      if (exe) document.getElementById('download').href = exe.browser_download_url;
-      if (rel.tag_name) document.getElementById('versione').textContent = 'Versione ' + rel.tag_name.replace(/^v/, '');
-    })
-    .catch(function () {});
-</script>
+<script src="/download/scarica.js" defer></script>
 </body>
 </html>
