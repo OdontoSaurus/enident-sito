@@ -6,9 +6,6 @@
 <title>16. Documenti e consensi – Guida di Enident</title>
 <meta name="description" content="Guida di Enident, l'agenda per studi dentistici: 16. Documenti e consensi.">
 <link rel="icon" type="image/svg+xml" href="/icona.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/stile.css">
 <style>
 main{max-width:52rem}
@@ -63,7 +60,9 @@ predefinito (prima stavano in una sezione a parte delle impostazioni, <strong>An
 più). In <strong>Scadenza dopo la firma (mesi)</strong> scrivi dopo quanti mesi dalla firma l&#39;anamnesi va
 rifatta, per esempio 12; lascia vuoto se non scade;</li>
 <li><strong>Documento stampato</strong>: i modelli del foglio dell&#39;anamnesi da stampare e far firmare. In ogni
-modello <strong>Dimensione del testo</strong> sceglie il corpo del foglio: <strong>Piccolo</strong>, <strong>Normale</strong> o <strong>Grande</strong>.
+modello <strong>Dimensione del testo</strong> sceglie il corpo del foglio: <strong>Molto piccolo</strong>, <strong>Piccolo</strong>,
+<strong>Normale</strong> o <strong>Grande</strong> (Molto piccolo fa stare più domande in un foglio; le scritte più piccole,
+come le etichette, restano comunque leggibili). Vale anche per preventivi, fatture e prescrizioni.
 <strong>Mostra le domande senza risposta</strong> c&#39;è solo nei modelli dell&#39;anamnesi (negli altri documenti non
 serve e non compare).</li>
 </ul>
@@ -121,8 +120,10 @@ dell&#39;operatore (facoltativo).</p>
 <ul>
 <li>Si risponde con il mouse oppure con la tastiera: fai clic su una domanda per selezionarla (resta
 bordata), poi <strong>freccia giù</strong> e <strong>freccia su</strong> passano alla domanda dopo o prima, <strong>S</strong> risponde
-Sì e <strong>N</strong> risponde No. Le domande da scrivere si compilano con il mouse; mentre scrivi in una
-casella di testo i tasti scrivono come sempre.</li>
+Sì e <strong>N</strong> risponde No. Nella domanda dei farmaci <strong>N</strong> spunta <strong>Nessun farmaco</strong> (se c&#39;è già un
+farmaco non toglie niente) e <strong>S</strong> toglie la spunta e porta alla ricerca del farmaco. Le domande
+da scrivere si compilano con il mouse; mentre scrivi in una casella di testo i tasti scrivono come
+sempre.</li>
 <li>Nelle domande Sì/No con note, note e rischio si aprono solo con la risposta scelta nel
 questionario. Se cambi risposta i campi si chiudono, ma il testo scritto resta finché il
 questionario è aperto; si salvano solo le note della risposta che le prevede.</li>
@@ -136,8 +137,14 @@ l&#39;anamnesi, il documento generato e la copia firmata restano nell&#39;archiv
 <p>Con l&#39;elenco dei farmaci dello studio, una domanda di tipo <strong>Farmaci</strong> si compila scegliendo i
 farmaci dall&#39;elenco, con il motivo e un avviso sotto ogni farmaco: vedi
 <a href="25-farmaci.html#i-farmaci-nellanamnesi">I farmaci nell&#39;anamnesi</a>.</p>
-<p>Nel PDF dell&#39;anamnesi, sotto le risposte che indicano un rischio, resta l&#39;evidenziazione colorata (e
-una legenda dei colori in fondo); non c&#39;è più la riga che ripeteva la gravità e la nota.</p>
+<p>Nel PDF dell&#39;anamnesi le risposte che indicano un rischio hanno la riga colorata (e una legenda dei
+colori in fondo, solo con i colori usati); il testo dell&#39;avviso è per lo studio e non si stampa, le
+note scritte come risposta sì. I farmaci stanno sulla stessa riga della domanda, separati da una
+virgola, con il motivo accanto al suo farmaco; il nome di un farmaco con l&#39;avviso è evidenziato con
+il colore della gravità e una sottolineatura diversa per gravità (si riconosce anche stampato in
+bianco e nero). Gli avvisi di gravità «Informazione» non si evidenziano nel PDF (né la riga né il
+nome del farmaco, e non entrano nella legenda): restano nell&#39;app. I PDF già creati e firmati non
+cambiano.</p>
 <h3 id="stampare-il-modulo-vuoto-da-compilare-a-penna">Stampare il modulo vuoto da compilare a penna</h3>
 <p>Se il paziente preferisce compilare il questionario a mano:</p>
 <ol>
@@ -243,6 +250,20 @@ con la data indicata.</li>
 </ul>
 <p>La scadenza parte dal giorno della firma, con i mesi del questionario. Un&#39;anamnesi firmata da più
 tempo risulta <strong>scaduta</strong> e va compilata di nuovo.</p>
+<h3 id="cambiare-gli-avvisi-dopo-la-firma">Cambiare gli avvisi dopo la firma</h3>
+<p>Le risposte di un&#39;anamnesi firmata non si cambiano, ma gli <strong>avvisi</strong> per lo studio sì (serve il
+permesso di scrivere i dati clinici):</p>
+<ol>
+<li>Apri l&#39;anamnesi firmata dalla scheda <strong>Anamnesi</strong> del paziente.</li>
+<li>Premi <strong>Modifica avvisi</strong>.</li>
+<li>Per ogni risposta e per ogni farmaco accendi o spegni <strong>Rischio</strong>, scegli la gravità, cambia il
+testo dell&#39;avviso e, se serve, <strong>Rischio parodontale</strong>.</li>
+<li>Premi <strong>Salva gli avvisi</strong>.</li>
+</ol>
+<p>L&#39;anamnesi resta firmata e valida e il PDF firmato non cambia. Sotto compare «Avvisi modificati il …
+da …». Gli avvisi nuovi si vedono subito ovunque (scheda del paziente, agenda, stampe cliniche,
+assistente, altre postazioni) e una nuova anamnesi riparte da questi. Se intanto un&#39;altra postazione
+li ha cambiati, Enident lo dice e non salva: riapri l&#39;anamnesi e ripeti la modifica.</p>
 <h2 id="la-scheda-consensi-del-paziente">La scheda Consensi del paziente</h2>
 <p><a class="img" href="img/consensi-paziente.png"><img src="img/consensi-paziente.png" alt="La scheda Consensi: due consensi firmati e uno da firmare" loading="lazy"></a></p>
 <p>L&#39;elenco ha i modelli attivi, ognuno con il suo stato:</p>
@@ -417,7 +438,7 @@ variabili, così vale per tutti i pazienti. Controllalo poi in <strong>Impostazi
 <p>Un consenso salvato così è un PDF tra i documenti del paziente: non compare tra i consensi da
 firmare della scheda <strong>Consensi</strong>. Per seguirne la firma e la scadenza, salvalo come modello e
 generalo da lì.</p>
-<p class="versione">Guida aggiornata alla versione 2.5.0 di Enident.</p>
+<p class="versione">Guida aggiornata alla versione 2.6.0 di Enident.</p>
 </main>
 <footer>
   <span>© <span id="anno"></span> Francesco Paolo Enia</span>

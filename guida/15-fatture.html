@@ -6,9 +6,6 @@
 <title>15. Fatture – Guida di Enident</title>
 <meta name="description" content="Guida di Enident, l'agenda per studi dentistici: 15. Fatture.">
 <link rel="icon" type="image/svg+xml" href="/icona.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/stile.css">
 <style>
 main{max-width:52rem}
@@ -124,22 +121,46 @@ stampate sulla fattura.</li>
 «Anteprima» e la scritta «ANTEPRIMA – NON VALIDA». Non consuma numeri e non salva nulla.</li>
 <li>Premi <strong>Emetti fattura</strong>.</li>
 </ol>
-<p><strong>Il bollo addebitato al paziente.</strong> L&#39;incasso si registra con l&#39;importo delle <strong>prestazioni</strong>
-(per esempio 150 €). Se la fattura addebita al paziente il bollo (2 € sopra 77,47 € esenti) e
-l&#39;incasso collegato non lo comprende, alla pressione di <strong>Emetti fattura</strong> Enident chiede:
-«Il bollo di 2,00 € è a carico del paziente: l&#39;incasso diventa 152,00 €?».</p>
+<p><strong>Il bollo addebitato al paziente.</strong> Se il paziente paga anche il bollo, il modo più semplice è
+spuntare <strong>L&#39;importo comprende 2,00 € di bollo</strong> quando registri l&#39;incasso: 502 € sono 500 € di
+prestazioni e 2 € di bollo, e la fattura esce da sola da 500 € + 2 € = 502 €, senza domande.</p>
+<p>La casella è descritta in <a href="14-contabilita.html#registrare-un-incasso">Registrare un incasso</a>.</p>
+<p>Se invece l&#39;incasso collegato è stato registrato senza quella casella, e la fattura addebita al
+paziente il bollo (2 € sopra 77,47 € esenti) che l&#39;incasso non comprende, <strong>in alto nella finestra</strong>,
+prima dell&#39;anteprima e dell&#39;emissione, compare la scelta, con il totale che cambia subito:</p>
 <ul>
-<li><strong>Sì</strong>: l&#39;incasso sale di 2 €, che vanno sul bollo; la fattura è di 152 € ed è pagata.</li>
-<li><strong>No, il bollo è già nell&#39;incasso</strong> (solo con una riga, per esempio un acconto): l&#39;incasso resta
-com&#39;è e 2 € passano dalle prestazioni al bollo; la riga della fattura scende di 2 €.</li>
-<li><strong>Emetti senza incassare il bollo</strong>: come prima, la fattura resta da pagare per 2 €.</li>
+<li><strong>Il bollo è già compreso: 500,00 € + 2,00 €, totale 502,00 €</strong>: l&#39;incasso resta com&#39;è; i 2 €
+escono dalla prestazione con l&#39;importo più alto, dalla sua riga e dall&#39;incasso, al centesimo
+(anche con più righe, con gli importi per prestazione e con più incassi collegati).</li>
+<li><strong>Il bollo si aggiunge: il paziente paga altri 2,00 €, totale 504,00 €</strong>: l&#39;incasso sale di 2 €,
+che vanno sul bollo.</li>
+<li><strong>Emetti senza incassare il bollo</strong>: la fattura resta da pagare per 2 €.</li>
 </ul>
-<p>Un incasso registrato con il bollo dentro non fa domande, sia con 2 € rimasti credito sia con
-tutti i 152 € sulle prestazioni: i 2 € vanno da soli sul bollo, le prestazioni restano pagate per
-150 € e la fattura è pagata. Lo stesso quando paghi una fattura già emessa con un incasso già
-registrato (<strong>Paga</strong>, «paga le fatture» o <strong>Abbina</strong>): se l&#39;incasso paga tutta la fattura, il bollo
-esce dalle prestazioni. Un pagamento parziale non tocca il bollo. Con il bollo a carico dello studio (marca sull&#39;originale) o sotto la soglia nulla
-cambia. Le fatture già emesse restano come sono.</p>
+<p>Enident propone la prima quando l&#39;importo incassato non è un multiplo di 5 € ma lo diventa togliendo
+2 € (502 €), altrimenti la seconda. Se però l&#39;incasso ha saldato esattamente quanto restava da pagare
+delle sue prestazioni, o una o più rate intere (per esempio 152 € su 152 € da pagare), è il prezzo vero
+e propone «Il bollo si aggiunge». Controlla sempre la scelta prima di emettere. Con «già compreso» la
+riga della fattura e la prestazione mostrano già l&#39;importo senza il bollo (500,00 invece di 502,00), e
+tornano piene se cambi scelta; puoi correggerle a mano come sempre. Anteprima e PDF mostrano la stessa
+cifra della fattura che verrà emessa. Se, tolti i 2 €, l&#39;importo non supererebbe
+più 77,47 €, «già compreso» non si può e la finestra lo dice.</p>
+<p>Altri casi:</p>
+<ul>
+<li><strong>Più incassi con il bollo nella stessa fattura</strong>: la fattura ne vuole uno. Gli altri 2 € tornano
+sulle prestazioni (e sulle righe proposte); se il piano non ha più posto restano <strong>credito del
+paziente</strong>. La finestra lo dice prima di emettere.</li>
+<li><strong>Un incasso con il bollo fatturato in più volte</strong>: la prima fattura usa il suo bollo; le altre, se
+ne devono uno, lo chiedono come sopra.</li>
+<li><strong>Marca da bollo o senza bollo</strong>: la fattura non chiede il bollo al paziente e i 2 € compresi
+tornano sulle prestazioni (o restano credito).</li>
+<li><strong>Fattura eliminata</strong>: il bollo resta all&#39;incasso per la fattura successiva. <strong>Nota di credito</strong>:
+l&#39;incasso non perde niente.</li>
+</ul>
+<p>Un incasso con i 152 € tutti sulle prestazioni e senza la casella, collegato a una fattura di 150 € +
+2 €, non fa domande: i 2 € vanno da soli sul bollo. Lo stesso quando paghi una fattura già emessa con
+un incasso già registrato (<strong>Paga</strong>, «paga le fatture» o <strong>Abbina</strong>): se l&#39;incasso paga tutta la
+fattura, il bollo esce dalle prestazioni. Un pagamento parziale non tocca il bollo. Gli incassi e le
+fatture già registrati restano come sono.</p>
 <p><strong>«Sembra un doppione».</strong> Se negli ultimi 10 minuti è già stata emessa una fattura con lo stesso
 intestatario, lo stesso totale e la stessa data, magari da un&#39;altra postazione, Enident lo dice
 prima di emettere (con l&#39;ora, chi l&#39;ha emessa, l&#39;importo e il numero). <strong>Annulla</strong> lascia la
@@ -217,25 +238,43 @@ annullati):</p>
 </ul>
 <p>I totali sono gli stessi della Contabilità dei piani; l&#39;imposta di bollo delle fatture è compresa.</p>
 </li>
-<li><p>Sotto ci sono quattro schede:</p>
+<li><p>Sotto ci sono le schede (per <strong>Sistema TS</strong> vedi <a href="#inviare-le-spese-al-sistema-ts">Inviare le spese al Sistema TS</a>):</p>
 <ul>
-<li><strong>Da fatturare</strong>: gli incassi senza fattura, per emettere la fattura da uno o più incassi dello
+<li><p><strong>Da fatturare</strong>: gli incassi senza fattura, per emettere la fattura da uno o più incassi dello
 stesso paziente. Gli incassi si vedono 50 per volta con <strong>‹ ›</strong>; quelli scelti restano scelti
-cambiando pagina;</li>
-<li><strong>Fatture emesse</strong> nel periodo, per tipo, con <strong>Solo le non pagate</strong>, 50 per volta con il totale
+cambiando pagina;</p>
+</li>
+<li><p><strong>Fatture emesse</strong> nel periodo, per tipo, con <strong>Solo le non pagate</strong>, 50 per volta con il totale
 («1–50 di 120») e <strong>‹ ›</strong> per le altre. Per ogni fattura: PDF,
 modifica, nota di credito, elimina (se si può) e, con le credenziali impostate, l&#39;invio al
 <strong>Sistema Tessera Sanitaria</strong> con il protocollo. Se il paziente ha un codice STP o ENI (invece
 del codice fiscale), l&#39;invio al Sistema TS è disattivato: queste fatture non si comunicano finché
-non lo decide il commercialista;</li>
-<li><strong>Incassi</strong> del periodo: data, paziente, piano, metodo, importo (con «di cui bollo» se c&#39;è) e la
+non lo decide il commercialista. Prima di inviare, Enident controlla la fattura e, se qualcosa
+manca, non la invia e spiega cosa fare:</p>
+<ul>
+<li>la fattura deve essere <strong>pagata per intero</strong>;</li>
+<li>va indicato se il pagamento è <strong>tracciabile</strong> (contanti no; carta, bancomat, bonifico sì):
+senza, il Sistema TS la considera pagata in contanti;</li>
+<li>serve il <strong>codice fiscale</strong> valido dell&#39;intestatario, salvo l&#39;opposizione del paziente;</li>
+<li>l&#39;intestatario deve essere una <strong>persona</strong>: le fatture a società, ditte o enti non si comunicano;</li>
+<li>nei dati fiscali serve la <strong>partita IVA</strong> dello studio;</li>
+<li>il <strong>numero</strong> della fattura può avere solo lettere, cifre e i segni «/ . _ -», al massimo 20
+caratteri.</li>
+</ul>
+<p>La cancellazione di una fattura già inviata non si blocca per questi controlli. Le prestazioni si
+comunicano con il tipo di spesa «SR», quello degli odontoiatri, e l&#39;imposta di bollo addebitata
+in una voce a parte;</p>
+</li>
+<li><p><strong>Incassi</strong> del periodo: data, paziente, piano, metodo, importo (con «di cui bollo» se c&#39;è) e la
 fattura, oppure «da fatturare» o «annullato». Filtra per <strong>Metodo</strong> e <strong>Solo da fatturare</strong>; un
-clic sul paziente o sul piano li apre;</li>
-<li><strong>Preventivi</strong> dello studio con la data nel periodo: data, numero (se c&#39;è), paziente, piano con
+clic sul paziente o sul piano li apre;</p>
+</li>
+<li><p><strong>Preventivi</strong> dello studio con la data nel periodo: data, numero (se c&#39;è), paziente, piano con
 la tipologia, totale, stato (in attesa, accettato, rifiutato, superato) e scadenza, in rosso se
 un preventivo in attesa è scaduto. Filtra per <strong>Stato</strong> e per <strong>Paziente</strong> (cognome e nome);
 un clic sul paziente apre la scheda, uno sul piano apre il piano. I preventivi cancellati non ci
-sono.</li>
+sono.</p>
+</li>
 </ul>
 </li>
 <li><p><strong>Esporta CSV</strong>, nelle schede Incassi e Preventivi, scarica le stesse righe (periodo e filtri) in
@@ -252,6 +291,8 @@ di credito): si apre la finestra con il documento.</li>
 <li>Premi <strong>Stampa</strong>: escono tutte le copie, identiche, una dopo l&#39;altra. Se il numero di copie è
 uno, la scritta non c&#39;è.</li>
 </ol>
+<p>Ogni pagina del PDF esce su un foglio, senza fogli bianchi in mezzo: con 2 copie di una fattura di
+una pagina escono 2 fogli. Il foglio ha il formato del documento (A4).</p>
 <p>Le copie valgono solo per la stampa: il PDF salvato nei documenti del paziente, quello scaricato con
 <strong>Scarica</strong> e quello mandato al paziente restano sempre una copia sola.</p>
 <h3 id="filtrare-per-tipologia-di-piano">Filtrare per tipologia di piano</h3>
@@ -274,13 +315,202 @@ tipologia: la parte sulle prestazioni con la tipologia del piano di quelle prest
 (credito, imposta di bollo) con il piano dell&#39;incasso, o in «Senza piano». Nell&#39;elenco degli incassi,
 sotto l&#39;importo, «di cui … nelle tipologie scelte»; il CSV ha la colonna «Tipologia».</li>
 </ul>
+<h2 id="inviare-le-spese-al-sistema-ts">Inviare le spese al Sistema TS</h2>
+<p>Le spese sanitarie delle fatture vanno comunicate al <strong>Sistema Tessera Sanitaria</strong> (Sistema TS). Il
+Sistema TS le usa per la dichiarazione dei redditi precompilata dei pazienti. Puoi mandarle una per
+una dalla fattura, oppure tutte insieme dalla scheda <strong>Sistema TS</strong> della pagina Contabilità.</p>
+<h3 id="prima-di-iniziare">Prima di iniziare</h3>
+<ol>
+<li>Apri <strong>Impostazioni → Dati fiscali</strong>, sezione <strong>Sistema Tessera Sanitaria</strong>.</li>
+<li>Scrivi <strong>utente</strong>, <strong>password</strong> e <strong>PIN</strong> che ti ha dato il Sistema TS e il <strong>codice fiscale del
+titolare dei dati</strong>. Password e PIN si salvano cifrati e non si vedono più.</li>
+<li>Scegli l&#39;<strong>ambiente</strong>:<ul>
+<li><strong>Prova</strong>: non parte nessuna fattura;</li>
+<li><strong>Produzione</strong>: le fatture vanno al Sistema TS vero.</li>
+</ul>
+</li>
+<li>Premi <strong>Salva</strong>. Sotto c&#39;è anche la data di scadenza del certificato del Sistema TS.</li>
+</ol>
+<h4 id="studio-accreditato-o-convenzionato-con-il-ssn">Studio accreditato o convenzionato con il SSN</h4>
+<p>Se lo studio è accreditato o convenzionato con il Servizio Sanitario Nazionale, le spese si inviano
+come <strong>struttura sanitaria</strong>. Se non sei sicuro, lascia tutto com&#39;è.</p>
+<ol>
+<li>Nella stessa sezione accendi <strong>Studio accreditato o convenzionato con il SSN</strong>.</li>
+<li>Scrivi <strong>Codice Regione</strong> (3 caratteri), <strong>Codice ASL</strong> (3 caratteri) e <strong>Codice struttura</strong> (5 o
+6 caratteri). Li trovi nella lettera che accompagna le credenziali del Sistema TS.</li>
+<li>Premi <strong>Salva</strong>.</li>
+</ol>
+<p>Cosa cambia:</p>
+<ul>
+<li>le fatture partono come struttura, con i tre codici;</li>
+<li>il modo di pagamento (tracciato o no) non si comunica al Sistema TS. Resta comunque scritto nelle
+fatture, e una fattura senza il pagamento indicato non è più esclusa per questo;</li>
+<li>sulle fatture emesse da quel momento compare la dicitura dello studio accreditato (vedi <a href="#le-diciture-del-pdf">Le
+diciture del PDF</a>).</li>
+</ul>
+<p>Se spegni l&#39;interruttore, i codici restano salvati ma non si usano più. Se il Sistema TS ha già
+registrato qualche fattura, Enident chiede una conferma prima di cambiare: le correzioni e le
+cancellazioni di quelle fatture partirebbero sotto un altro soggetto e potrebbero essere scartate.
+Cambia solo se i dati di prima erano sbagliati.</p>
+<p>La scheda <strong>Sistema TS</strong> si vede solo con il permesso <strong>Inviare le fatture al Sistema TS in
+blocco</strong>: di serie ce l&#39;hanno il proprietario e gli amministratori. Negli studi copia la scheda non
+c&#39;è.</p>
+<h3 id="la-scheda-sistema-ts">La scheda Sistema TS</h3>
+<ol>
+<li><p>Apri <strong>Contabilità</strong> e la scheda <strong>Sistema TS</strong>.</p>
+</li>
+<li><p>In alto scegli l&#39;<strong>anno di pagamento</strong>. Il Sistema TS guarda la data del pagamento, non quella
+della fattura: una fattura del 2026 pagata nel 2025 sta nel 2025. Di serie c&#39;è l&#39;anno con la
+scadenza più vicina.</p>
+</li>
+<li><p>Accanto vedi la <strong>scadenza dell&#39;invio</strong> e quella delle <strong>correzioni</strong>, con i giorni che mancano.
+Sotto c&#39;è scritto come partono le fatture: <strong>come struttura accreditata</strong>, con il codice della
+struttura, oppure <strong>come professionista</strong>.</p>
+</li>
+<li><p>Se mancano le credenziali o l&#39;ambiente è «Prova», un avviso te lo dice, con il pulsante <strong>Vai ai
+Dati fiscali</strong>.</p>
+</li>
+<li><p>I <strong>riquadri</strong> contano le fatture dell&#39;anno. Con un clic su un riquadro l&#39;elenco mostra solo
+quelle:</p>
+<ul>
+<li><strong>Pronte</strong>: si possono inviare;</li>
+<li><strong>In coda</strong>: aspettano il loro turno;</li>
+<li><strong>In attesa della risposta</strong>: sono partite e il Sistema TS non ha ancora risposto;</li>
+<li><strong>Accolte</strong>: registrate. Quelle con il segno ⚠ sono accolte con una segnalazione: non c&#39;è nulla
+da correggere;</li>
+<li><strong>Scartate</strong>: il Sistema TS non le ha registrate;</li>
+<li><strong>Da verificare</strong>: non si sa se sono arrivate, per esempio perché la connessione è caduta.
+Rimandale: se il Sistema TS le aveva già, risultano accolte;</li>
+<li><strong>Da aggiornare</strong>: accolte e poi modificate; va mandata la variazione;</li>
+<li><strong>Escluse</strong>: non partono con l&#39;invio in blocco.</li>
+</ul>
+</li>
+<li><p>L&#39;<strong>elenco</strong> mostra per ogni fattura:</p>
+<ul>
+<li>numero, data e data di pagamento;</li>
+<li>intestatario e importo;</li>
+<li>se il pagamento è tracciato;</li>
+<li>lo stato.</li>
+</ul>
+<p>Cerca per numero o per nome. Un clic sul numero apre la fattura.</p>
+</li>
+</ol>
+<h3 id="inviare">Inviare</h3>
+<ol>
+<li><p>Scegli cosa inviare:</p>
+<ul>
+<li>per alcune fatture, spuntale: in basso vedi quante sono e il totale. Poi premi <strong>Invia le
+selezionate</strong>;</li>
+<li>per tutte quelle pronte, premi <strong>Invia tutte le pronte</strong>.</li>
+</ul>
+</li>
+<li><p>Nella finestra controlla:</p>
+<ul>
+<li>quante fatture e il totale;</li>
+<li>quante hanno il pagamento tracciato;</li>
+<li>il nome dello studio.</li>
+</ul>
+<p>La finestra ricorda che <strong>partono verso il Sistema Tessera Sanitaria vero</strong>. Se il Sistema TS non
+ha ancora accolto nessuna fattura dello studio, consiglia di cominciare con poche: mandane due o
+tre, aspetta che risultino accolte, poi manda le altre.</p>
+</li>
+<li><p>Con <strong>Invia tutte le pronte</strong>, scrivi il numero delle fatture per confermare.</p>
+</li>
+<li><p>Premi <strong>Invia</strong>.</p>
+</li>
+<li><p>Le fatture partono una alla volta, circa sei al minuto. La barra mostra quante sono partite,
+quante sono state accolte e quante scartate, e il tempo che manca. <strong>Puoi chiudere l&#39;app</strong>:
+l&#39;invio continua sul server e i risultati restano.</p>
+</li>
+<li><p>La risposta del Sistema TS arriva di solito dopo mezzo minuto, a volte più tardi. La pagina si
+aggiorna da sola.</p>
+</li>
+<li><p>Per fermare l&#39;invio premi <strong>Ferma</strong> e conferma:</p>
+<ul>
+<li>le fatture non ancora partite tornano da inviare;</li>
+<li>quelle già partite aspettano la loro risposta.</li>
+</ul>
+</li>
+</ol>
+<h3 id="quando-linvio-si-ferma-da-solo">Quando l&#39;invio si ferma da solo</h3>
+<p>Il riquadro rosso <strong>Invio fermato</strong> dice il motivo e cosa fare. L&#39;invio si ferma da solo in tre
+casi:</p>
+<div class="tabella"><table>
+<thead>
+<tr>
+<th>Cosa è successo</th>
+<th>Cosa fare</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Il Sistema TS <strong>rifiuta utente, password o PIN</strong></td>
+<td>Correggili nei Dati fiscali <strong>prima</strong> di premere <strong>Riprendi</strong>: altri tentativi con le credenziali sbagliate possono bloccare l&#39;utenza</td>
+</tr>
+<tr>
+<td>Il Sistema TS non risponde o dà errore tre volte di seguito</td>
+<td>Riprova più tardi</td>
+</tr>
+<tr>
+<td>Cinque fatture di seguito sono scartate con lo stesso motivo</td>
+<td>Correggi quel problema prima di riprendere</td>
+</tr>
+</tbody></table>
+</div><p>Dopo aver sistemato, premi <strong>Riprendi</strong>.</p>
+<h3 id="fatture-scartate">Fatture scartate</h3>
+<ol>
+<li>Premi il riquadro <strong>Scartate</strong>.</li>
+<li>Sotto lo stato di ogni fattura leggi il motivo, con il codice del Sistema TS accanto. I motivi più
+frequenti sono scritti in parole semplici, per esempio: «Il codice fiscale del paziente non è
+scritto correttamente (codice S011)».</li>
+<li>Premi <strong>Apri la fattura</strong>, correggi quello che dice il motivo e salva.</li>
+<li>La fattura torna <strong>pronta</strong>: inviala di nuovo.</li>
+</ol>
+<h3 id="fatture-escluse">Fatture escluse</h3>
+<ol>
+<li>Premi il riquadro <strong>Escluse</strong>. Le fatture sono raggruppate per motivo, ognuno con cosa fare.</li>
+<li>Premi un motivo per vedere solo le sue fatture.</li>
+<li>Fai quello che dice il motivo. Alcuni casi:</li>
+</ol>
+<div class="tabella"><table>
+<thead>
+<tr>
+<th>Motivo</th>
+<th>Cosa fare</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Il codice fiscale manca nella fattura, ma c&#39;è nella scheda del paziente</td>
+<td>Premi <strong>Copia il codice fiscale dalla scheda</strong></td>
+</tr>
+<tr>
+<td>Intestata a una persona diversa dal paziente (genitore, tutore o altro)</td>
+<td>La riga mostra chi è il paziente, chi è l&#39;intestatario e il codice fiscale che partirebbe. Se è giusto, premi <strong>Invia questa</strong> e conferma</td>
+</tr>
+<tr>
+<td>Pagamenti in due anni diversi, oppure pagata in un anno diverso da quello della fattura</td>
+<td>Chiedi al commercialista, poi inviala da sola con <strong>Invia questa</strong></td>
+</tr>
+<tr>
+<td>Fattura con ritenuta, oppure fattura del vecchio gestionale pagata prima del 2026</td>
+<td>Nulla: queste fatture non vanno al Sistema TS</td>
+</tr>
+</tbody></table>
+</div><h3 id="fatture-pagate-in-un-altro-anno">Fatture pagate in un altro anno</h3>
+<p>In fondo alla pagina, chiuse, ci sono le <strong>fatture con la data in quest&#39;anno ma pagate in un altro
+anno</strong>. Per inviarle, scegli in alto l&#39;anno del pagamento.</p>
+<h3 id="nella-fattura">Nella fattura</h3>
+<p>Aprendo una fattura vedi il suo stato al Sistema TS: in coda, in attesa della risposta, accolta,
+accolta con segnalazioni, scartata con il motivo, da verificare.</p>
+<p>Premi <strong>Invii al Sistema TS</strong> per vedere ogni invio, con data e ora.</p>
 <h2 id="le-fatture-del-vecchio-gestionale">Le fatture del vecchio gestionale</h2>
 <p>Se lo studio è passato a Enident dal vecchio gestionale, le sue fatture sono state importate con i
 pagamenti.</p>
 <ul>
 <li>Nell&#39;elenco hanno l&#39;etichetta <strong>vecchio gestionale</strong>, con il numero, l&#39;anno e la data di allora.</li>
-<li>Non hanno un PDF: al posto del pulsante c&#39;è «Fattura emessa con il vecchio gestionale: nessun PDF».
-Non si inviano al Sistema Tessera Sanitaria, perché le ha già comunicate il vecchio gestionale.</li>
+<li>Non hanno un PDF: al posto del pulsante c&#39;è «Fattura emessa con il vecchio gestionale: nessun PDF».</li>
+<li>Quelle <strong>pagate prima del 2026</strong> non si inviano al Sistema Tessera Sanitaria, perché le ha già
+comunicate il vecchio gestionale. Quelle <strong>pagate dal 1° gennaio 2026</strong> si inviano come le altre,
+con il numero e la data del vecchio gestionale (vedi <a href="#inviare-le-spese-al-sistema-ts">Inviare le spese al Sistema TS</a>).</li>
 <li>Si possono modificare e stornare con una nota di credito come le altre, con l&#39;avviso «Emessa con il
 vecchio gestionale»; non si possono eliminare.</li>
 <li>Nella Contabilità del piano la fattura compare accanto al suo pagamento, con «(vecchio gestionale)».</li>
@@ -317,7 +547,21 @@ grigia (nella fattura vera la nota non c&#39;è e compaiono solo le diciture del
 </ol>
 <p>Le diciture le cambiano il titolare e gli amministratori che emettono le fatture, dopo aver salvato
 i <strong>Dati fiscali</strong>. Contano per le fatture emesse dopo: quelle già emesse restano come erano.</p>
-<p class="versione">Guida aggiornata alla versione 2.5.0 di Enident.</p>
+<h3 id="la-dicitura-dello-studio-accreditato-con-il-ssn">La dicitura dello studio accreditato con il SSN</h3>
+<p>Con lo studio accreditato o convenzionato con il SSN (vedi <a href="#studio-accreditato-o-convenzionato-con-il-ssn">Studio accreditato o convenzionato con
+il SSN</a>), nelle <strong>Diciture del PDF</strong> c&#39;è anche il
+riquadro <strong>Studio accreditato con il SSN</strong>. Di serie la dicitura è accesa e dice «Struttura sanitaria
+privata accreditata con il Servizio Sanitario Nazionale – Codice struttura» seguito dal codice.</p>
+<ol>
+<li>Togli la spunta da <strong>Mostra la dicitura sull&#39;accreditamento</strong> se non la vuoi.</li>
+<li>Cambia il testo se serve: <code>{codice}</code> diventa il codice della struttura.</li>
+<li>In <strong>Dove compare</strong> scegli <strong>Sotto i dati dello studio</strong> (di serie) oppure <strong>In fondo, con le
+altre diciture</strong>.</li>
+<li>Premi <strong>Anteprima PDF</strong> per vederla nella fattura di esempio, poi <strong>Salva</strong>.</li>
+</ol>
+<p>Vale per le fatture e le note di credito emesse da quel momento. Quelle già emesse restano come
+sono, anche se le ristampi.</p>
+<p class="versione">Guida aggiornata alla versione 2.6.0 di Enident.</p>
 </main>
 <footer>
   <span>© <span id="anno"></span> Francesco Paolo Enia</span>

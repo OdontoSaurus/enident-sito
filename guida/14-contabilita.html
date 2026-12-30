@@ -6,9 +6,6 @@
 <title>14. Contabilità – Guida di Enident</title>
 <meta name="description" content="Guida di Enident, l'agenda per studi dentistici: 14. Contabilità.">
 <link rel="icon" type="image/svg+xml" href="/icona.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/stile.css">
 <style>
 main{max-width:52rem}
@@ -95,7 +92,25 @@ modalità di pagamento.</p>
 <td>Soldi pagati che non sono ancora andati su nessuna prestazione, se ce ne sono</td>
 </tr>
 </tbody></table>
-</div><h3 id="le-prestazioni">Le prestazioni</h3>
+</div><h3 id="cambiare-il-totale-da-qui">Cambiare il totale da qui</h3>
+<p>Accanto alle cifre c&#39;è il pulsante <strong>Cambia totale</strong> (con la matita). Fa la stessa cosa di
+<strong>Modifica il piano → Cambia totale</strong>: si apre la stessa finestra, con le stesse regole.</p>
+<ol>
+<li>Premi <strong>Cambia totale</strong>.</li>
+<li>Scrivi il nuovo totale (oppure lo sconto in percentuale) e guarda l&#39;anteprima.</li>
+<li>Premi <strong>Applica</strong>. Il totale non può scendere sotto quanto è già pagato o fatturato: in quel caso
+la finestra lo dice e non applica.</li>
+<li>Nella finestra «Contabilità» compare un avviso arancione: il piano ha modifiche <strong>non ancora
+salvate</strong>, e totale, rate e residuo cambiano solo dopo il salvataggio.</li>
+<li>Premi <strong>Salva</strong> nell&#39;avviso (è lo stesso «Salva» del piano: salva anche le altre modifiche in
+sospeso, che non si perdono). Le cifre si aggiornano subito.</li>
+</ol>
+<p>Se il piano ha già un piano di pagamento, le rate si sistemano da sole al salvataggio: un aumento va
+sull&#39;ultima rata; una riduzione si toglie dalle ultime rate, partendo dall&#39;ultima, senza toccare
+quanto è già pagato (quello che non si può togliere diventa credito del paziente).</p>
+<p>Il pulsante è grigio, con il motivo scritto sotto, quando il piano non si può modificare (per
+esempio un piano annullato). Chi non può modificare i piani non lo vede.</p>
+<h3 id="le-prestazioni">Le prestazioni</h3>
 <p>La tabella <strong>Prestazioni</strong> ha tutte le prestazioni da pagare del piano, con la sede (i denti vicini
 in breve, per esempio «11–18, 21–22»), lo stato, il prezzo, il pagato, il fatturato, quanto resta da
 fatturare e il <strong>residuo</strong> da pagare (in arancione). Le prestazioni già pagate del tutto sono
@@ -129,7 +144,21 @@ il PDF segue il filtro per tipologia scelto.</li>
 <p><a class="img" href="img/contabilita-incasso.png"><img src="img/contabilita-incasso.png" alt="La finestra Registra incasso con le quote proposte sulle prestazioni" loading="lazy"></a></p>
 <ol>
 <li>Premi <strong>Registra incasso</strong>.</li>
-<li>Scrivi l&#39;<strong>importo</strong>, la <strong>data</strong> e il <strong>metodo</strong> (contanti, carta, bancomat, bonifico, …).</li>
+<li>Scrivi l&#39;<strong>importo</strong>, la <strong>data</strong> e il <strong>metodo</strong> (contanti, carta, bancomat, bonifico, …).<ul>
+<li>Con le fatture attive e il bollo <strong>addebitato al paziente</strong> (Dati fiscali), sotto l&#39;importo
+compare la casella <strong>L&#39;importo comprende 2,00 € di bollo</strong>. Spuntala quando il paziente ha
+pagato anche il bollo: per esempio 502 € diventano «500,00 € sulle prestazioni + 2,00 € di
+bollo». Alle prestazioni e alle rate vanno solo 500 €. La fattura di quell&#39;incasso esce poi da
+sola da 500 € più 2 € di bollo, 502 € in tutto, senza domande.</li>
+<li>Enident la spunta da solo quando l&#39;importo è quanto resta da pagare (delle prestazioni scelte,
+di una rata o delle prime rate) <strong>più 2 €</strong>, oppure quando non è un multiplo di 5 € ma lo diventa
+togliendo 2 € (502 €, 152 €). Non la spunta quando l&#39;importo è proprio quanto resta da pagare.
+Puoi sempre cambiarla tu: la tua scelta resta anche se poi cambi l&#39;importo.</li>
+<li>La casella non c&#39;è se, tolti i 2 €, l&#39;importo non supera 77,47 € (il bollo non è dovuto), con
+la marca da bollo o senza bollo, con prestazioni con l&#39;IVA e quando l&#39;incasso paga subito delle
+fatture («paga le fatture»): lì il bollo è già quello della fattura.</li>
+</ul>
+</li>
 <li>Se il paziente ha del credito puoi spuntare <strong>Usa anche il credito disponibile</strong> e scrivere
 quanto usarne.</li>
 <li><strong>Su quali rate</strong> (solo con un piano di pagamento): dalla rata più vecchia da pagare, sulle rate
@@ -160,7 +189,8 @@ fattura non si annulla.</p>
 gli incassi non fatturati», da Impostazioni → Membri → Permessi) ha anche <strong>Correggi</strong> ed
 <strong>Elimina</strong> sugli incassi che non sono in una fattura:</p>
 <ul>
-<li><strong>Correggi</strong> cambia importo, data e metodo, con il motivo. L&#39;incasso non risulta annullato: la
+<li><strong>Correggi</strong> cambia importo, data e metodo, con il motivo; con il bollo addebitato al paziente
+anche la casella <strong>L&#39;importo comprende 2,00 € di bollo</strong>, da accendere o spegnere. L&#39;incasso non risulta annullato: la
 ripartizione sulle prestazioni si rifà in proporzione, e con lei rate, credito e compensi (una
 liquidazione già chiusa riceve la rettifica, come sempre).</li>
 <li><strong>Elimina</strong> toglie l&#39;incasso del tutto, con il motivo: le prestazioni che pagava (anche dove era
@@ -221,7 +251,7 @@ incassare</strong>.</p>
 <h2 id="da-abbinare">Da abbinare</h2>
 <p>Se ci sono incassi senza fattura e fatture non pagate sulle stesse prestazioni, compare il riquadro
 <strong>Da abbinare</strong> con <strong>Abbina</strong>: l&#39;app collega gli incassi alle fatture, dalla più vecchia.</p>
-<p class="versione">Guida aggiornata alla versione 2.5.0 di Enident.</p>
+<p class="versione">Guida aggiornata alla versione 2.6.0 di Enident.</p>
 </main>
 <footer>
   <span>© <span id="anno"></span> Francesco Paolo Enia</span>
